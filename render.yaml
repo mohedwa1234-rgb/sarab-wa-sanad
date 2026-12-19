@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sarab-wa-sanad
+    runtime: python
+    plan: free
+    branch: main
+    autoDeployTrigger: "off"
+    buildCommand: python -m compileall -q sarab
+    startCommand: python -m sarab.web
+    healthCheckPath: /health
