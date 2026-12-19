@@ -1,0 +1,20 @@
+{
+  "checked": {},
+  "episodes": [],
+  "feed": {},
+  "listings": [],
+  "pulses": [],
+  "runs": [],
+  "seen": {},
+  "start": null,
+  "total": 0,
+  "totals": {
+    "examined": 0,
+    "new": 0,
+    "pulses": 0,
+    "qualified": 0,
+    "sweeps": 0
+  },
+  "updated": null,
+  "version": 1
+}
