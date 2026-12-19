@@ -1,0 +1,159 @@
+name: Lighthouse clock
+on:
+  schedule:
+    - cron: '19 * * * *' # UTC heartbeat
+    # Exactly one candidate in each pair is valid for Asia/Jerusalem on a given day.
+    - cron: '43 5 * * *'
+    - cron: '43 6 * * *'
+    - cron: '43 17 * * *'
+    - cron: '43 18 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Manual (no Gemini): publish, heartbeat, morning, evening'
+        required: true
+        default: publish
+        type: choice
+        options: [publish, heartbeat, morning, evening]
+
+permissions: {}
+concurrency:
+  group: lighthouse-main
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: read
+    outputs:
+      base: ${{ steps.run.outputs.base }}
+      outcome: ${{ steps.run.outputs.outcome }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Determine slot and stage exactly one sanitized snapshot
+        id: run
+        env:
+          CLOCK: ${{ github.event.schedule }}
+          MANUAL: ${{ inputs.slot }}
+          EVENT: ${{ github.event_name }}
+          ATTEMPT: ${{ github.run_attempt }}
+          SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
+          GEMINI_API_KEY: ${{ github.event_name == 'schedule' && github.event.schedule != '19 * * * *' && secrets.GEMINI_API_KEY || '' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if [[ ! -f KILL_SWITCH || $(<KILL_SWITCH) != RUN ]]; then
+            echo 'Lighthouse paused'; echo 'outcome=paused' >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          case "$EVENT:$CLOCK:$MANUAL" in
+            'schedule:19 * * * *:') slot=heartbeat;;
+            'schedule:43 5 * * *:') slot=$(python -m sarab.run scheduled-slot 5);;
+            'schedule:43 6 * * *:') slot=$(python -m sarab.run scheduled-slot 6);;
+            'schedule:43 17 * * *:') slot=$(python -m sarab.run scheduled-slot 17);;
+            'schedule:43 18 * * *:') slot=$(python -m sarab.run scheduled-slot 18);;
+            'workflow_dispatch::publish') slot=publish;;
+            'workflow_dispatch::heartbeat') slot=heartbeat;;
+            'workflow_dispatch::morning') slot=morning;;
+            'workflow_dispatch::evening') slot=evening;;
+            *) echo 'Unsupported slot'; exit 1;;
+          esac
+          if [[ "$slot" == skipped ]]; then
+            echo 'Inactive DST candidate or delayed beyond catch-up window.'
+            echo 'outcome=skipped' >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [[ "$EVENT" == schedule && "$ATTEMPT" != 1 ]]; then
+            echo 'Schedule rerun skipped; use manual dispatch for deterministic recovery.'
+            echo 'outcome=duplicate_or_older' >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [[ "$slot" == heartbeat ]]; then
+            result=$(python -m sarab.run heartbeat)
+          elif [[ "$slot" == publish ]]; then
+            result='{"status":"publish"}'
+          elif [[ "$EVENT" == schedule ]]; then
+            result=$(python -m sarab.run wake --slot "$slot" --scheduled-model)
+          else
+            result=$(python -m sarab.run wake --slot "$slot")
+          fi
+          printf '%s\n' "$result"
+          outcome=$(python -c 'import json,sys; print(json.load(sys.stdin)["status"])' <<< "$result")
+          if [[ "$outcome" == written || "$outcome" == publish ]]; then
+            python -m sarab.run stage "$RUNNER_TEMP/public-snapshot"
+          fi
+          echo "outcome=$outcome" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: steps.run.outputs.outcome == 'written' || steps.run.outputs.outcome == 'publish'
+        with:
+          name: validated-public-snapshot
+          path: ${{ runner.temp }}/public-snapshot/snapshot.json
+          if-no-files-found: error
+          retention-days: 1
+
+  persist-and-stage:
+    needs: observe
+    if: needs.observe.outputs.outcome == 'written' || needs.observe.outputs.outcome == 'publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: validated-public-snapshot
+          path: ${{ runner.temp }}/incoming-public
+      - name: Verify base, regenerate the file allowlist, persist with a non-force push
+        env:
+          BASE: ${{ needs.observe.outputs.base }}
+          OUTCOME: ${{ needs.observe.outputs.outcome }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ $(git rev-parse HEAD) == "$BASE" && -f KILL_SWITCH && $(<KILL_SWITCH) == RUN ]]
+          python -m sarab.run --store "$RUNNER_TEMP/incoming-public" stage "$RUNNER_TEMP/pages"
+          if [[ "$OUTCOME" == written ]]; then
+            for f in index.html style.css snapshot.json .nojekyll; do
+              test ! -L "public/$f"
+              install -m644 "$RUNNER_TEMP/pages/$f" "public/$f"
+            done
+            git add -- public/index.html public/style.css public/snapshot.json public/.nojekyll
+            if ! git diff --cached --quiet; then
+              git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Record public lighthouse snapshot'
+              git push origin HEAD:refs/heads/main
+            fi
+          fi
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+        with:
+          path: ${{ runner.temp }}/pages
+          retention-days: 1
+
+  deploy-pages:
+    needs: persist-and-stage
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Recheck current switch before deploying
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+          persist-credentials: false
+      - run: test -f KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+      - name: Deploy public artifact only
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
