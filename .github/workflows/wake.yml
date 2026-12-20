@@ -45,6 +45,8 @@ jobs:
           ATTEMPT: ${{ github.run_attempt }}
           SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
           GEMINI_API_KEY: ${{ github.event_name == 'schedule' && github.event.schedule != '19 * * * *' && secrets.GEMINI_API_KEY || '' }}
+          GROQ_API_KEY: ${{ github.event_name == 'schedule' && github.event.schedule != '19 * * * *' && secrets.GROQ_API_KEY || '' }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
         shell: bash
         run: |
           set -euo pipefail

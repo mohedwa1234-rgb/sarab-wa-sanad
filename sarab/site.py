@@ -34,7 +34,9 @@ def art(glyph):
 
 MODES={'deterministic':('قوالب حتمية · بدون نموذج','Deterministic · no model'),
        'gemini_assisted':('اختيار ومراجعة بمساعدة Gemini','Gemini-assisted selection and critique'),
-       'gemini_partial':('مساعدة جزئية من Gemini','Partial Gemini assistance')}
+       'gemini_partial':('مساعدة جزئية من Gemini','Partial Gemini assistance'),
+       'mind_assisted':('عقل مشترك: Groq للشغل وGemini للحكم','Shared mind: Groq works, Gemini judges'),
+       'mind_partial':('مساعدة جزئية من العقل المشترك','Partial shared-mind assistance')}
 SLOTS={'morning':('صباح','Morning'),'evening':('مساء','Evening')}
 NAMES=(('سراب','Sarab'),('سند','Sanad'),('خطّاط','Khattat'))
 CATS={'contests':('مسابقة','Competition'),'grants':('منحة','Grant'),
