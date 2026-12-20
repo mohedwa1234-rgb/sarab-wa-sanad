@@ -3,12 +3,12 @@
     {
       "id": "first-batch-test",
       "title": "اختبار أول دفعة: مراجعة فرص اليوم وترتيبها بالقيمة",
-      "status": "pending",
+      "status": "done",
       "created": "2026-12-20"
     }
   ],
   "meta": {
-    "day": null,
-    "batches": 0
+    "day": "2026-12-20",
+    "batches": 1
   }
 }
