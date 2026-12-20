@@ -17,7 +17,7 @@ MAX_RUNS = 180
 MAX_PULSES = 768
 MAX_SEEN = 1000
 MAX_EPISODES = 24
-MODES = {'deterministic','gemini_assisted','gemini_partial'}
+MODES = {'deterministic','gemini_assisted','gemini_partial','mind_assisted','mind_partial'}
 VAR_MAX = 2_000_000
 
 
@@ -70,7 +70,7 @@ def canon_state(d):
             raise ValueError('pulse')
         datetime.fromisoformat(e['id']); last_pulse=e['id']
         for v in e['sources'].values(): source_status(v)
-    seen=set(); verdicts={'selected','disabled_or_review_expired','unavailable_or_invalid','deterministic_only'}
+    seen=set(); verdicts={'selected','selected:groq','selected:gemini','disabled_or_review_expired','unavailable_or_invalid','deterministic_only'}
     for r in d['runs']:
         if set(r)!= {'id','n','utc','sources','critique','story','mode'} or not slot_key(r['id']) or r['id'] in seen or r['id'][:10]<d['start']:
             raise ValueError('run')

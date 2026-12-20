@@ -6,7 +6,7 @@ import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from . import gemini, radar, site, state, workqueue, world
+from . import mind, radar, site, state, workqueue, world
 
 ZONE=ZoneInfo('Asia/Jerusalem')
 CADENCE={'Devpost':4,'Grants.gov':6,'Grants.gov RSS':6,'Algora':4,'Remotive':6}
@@ -76,15 +76,15 @@ def editor(n, *, model, env, today, transport=None):
     context={'task':'Select lines for the founding atlas. Use different voices and a relevant dream.',
              'marker':n, 'landmark':world.LANDMARKS[(n-1)%len(world.LANDMARKS)],
              'options':{'sarab':world.SARAB,'sanad':world.SANAD,'cat':world.CAT,'dream':world.DREAMS}}
-    first, story=gemini.pick('story',bounds,context,env,today,**kw)
+    first, story=mind.pick('story',bounds,context,env,today,**kw)
     if first: choices=first
     context={'task':'Review the tone: Sarab is a dreamer; Sanad is precise; Khattat is blunt. Choose 0 accept, 1 choose alternate dream, 2 choose alternate cat remark.',
              'selection':[world.SARAB[choices['sarab']],world.SANAD[choices['sanad']],world.CAT[choices['cat']],world.DREAMS[choices['dream']]]}
-    verdict, critique=gemini.pick('critique',{'verdict':3},context,env,today,**kw)
+    verdict, critique=mind.pick('critique',{'verdict':3},context,env,today,**kw)
     if verdict:
         if verdict['verdict']==1: choices['dream']=(choices['dream']+1)%bounds['dream']
         if verdict['verdict']==2: choices['cat']=(choices['cat']+1)%bounds['cat']
-    mode='gemini_assisted' if first is not None and verdict is not None else ('gemini_partial' if first is not None or verdict is not None else 'deterministic')
+    mode='mind_assisted' if first is not None and verdict is not None else ('mind_partial' if first is not None or verdict is not None else 'deterministic')
     return choices,mode,story,critique
 
 

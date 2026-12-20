@@ -160,7 +160,7 @@ class Models(Tmp):
             if url==gemini.URLS['story']:return response({'sarab':1,'sanad':1,'cat':1,'dream':1})
             return response({'verdict':1})
         env={'GEMINI_API_KEY':'FIXTURE','SARAB_GEMINI_FREE_CONFIRMED':'yes'}
-        out=self.wake(model=True,env=env,model_transport=model); self.assertEqual(out['mode'],'gemini_assisted')
+        out=self.wake(model=True,env=env,model_transport=model); self.assertEqual(out['mode'],'mind_assisted')
         self.wake(model=True,env=env,model_transport=model)
         self.assertEqual(calls,list(gemini.URLS.values()));self.assertNotIn('FIXTURE',(self.store/'snapshot.json').read_text())
     def test_reject_model_output_injection_and_bool(self):
