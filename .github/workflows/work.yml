@@ -1,0 +1,35 @@
+name: Work queue wake
+on:
+  schedule:
+    - cron: '*/5 * * * *' # GitHub minimum is 5 minutes; local hook checks every 2 and dispatches sooner
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: lighthouse-main
+  cancel-in-progress: false
+jobs:
+  work:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+      - name: Cheap check, then one batch wake only if work is registered
+        run: |
+          set -euo pipefail
+          test -f KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+          python -m sarab.run work-check
+          result=$(python -m sarab.run work-run)
+          echo "$result"
+          if git diff --quiet && test -z "$(git status --porcelain work)"; then
+            echo 'No registered work; no wake, no model use.'
+            exit 0
+          fi
+          git add -- work/queue.json work/results
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Work registered queue batch'
+          git push origin HEAD:refs/heads/main

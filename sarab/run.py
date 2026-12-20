@@ -6,7 +6,7 @@ import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from . import gemini, radar, site, state, world
+from . import gemini, radar, site, state, workqueue, world
 
 ZONE=ZoneInfo('Asia/Jerusalem')
 CADENCE={'Devpost':4,'Grants.gov':6,'Grants.gov RSS':6,'Algora':4,'Remotive':6}
@@ -125,6 +125,8 @@ def main():
     parser.add_argument('--store',type=Path,default=state.DEFAULT_STORE)
     sub=parser.add_subparsers(dest='cmd',required=True)
     sub.add_parser('init')
+    sub.add_parser('work-check')
+    sub.add_parser('work-run')
     gate=sub.add_parser('scheduled-slot'); gate.add_argument('hour',type=int)
     stage=sub.add_parser('stage'); stage.add_argument('target',type=Path)
     for name in ('wake','heartbeat'):
@@ -132,6 +134,8 @@ def main():
         if name=='wake': cmd.add_argument('--slot',choices=world.SLOTS,required=True); cmd.add_argument('--scheduled-model',action='store_true')
     a=parser.parse_args()
     if a.cmd=='scheduled-slot': print(scheduled_slot(a.hour,datetime.now(timezone.utc)) or 'skipped'); return
+    if a.cmd=='work-check': print(json.dumps(workqueue.check())); return
+    if a.cmd=='work-run': print(json.dumps(workqueue.run_batch(),ensure_ascii=False)); return
     if a.cmd=='init': site.publish(a.store,state.load(a.store)); return
     if a.cmd=='stage': site.stage(a.store,a.target); return
     out=run(a.store,a.kill,now=datetime.now(timezone.utc),slot=getattr(a,'slot',None),pulse=a.cmd=='heartbeat',offline=a.offline, model=getattr(a,'scheduled_model',False),env=os.environ)

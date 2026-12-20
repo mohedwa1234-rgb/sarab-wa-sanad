@@ -246,3 +246,19 @@ class Serve(Tmp):
 
 
 if __name__=='__main__': unittest.main()
+
+class WorkQueue(Tmp):
+    def test_idle_check_and_batch_of_five_with_cap(self):
+        from sarab import workqueue
+        q=self.p/'queue.json'; r=self.p/'results'
+        q.write_text(json.dumps({'tasks':[],'meta':{'day':None,'batches':0}}))
+        self.assertEqual(workqueue.check(q),{'pending':0,'batch':[]})
+        self.assertEqual(workqueue.run_batch(q,r,now=NOW)['status'],'idle')
+        tasks=[{'id':f'task-{i}','title':f'Work item {i}','status':'pending','created':'2026-12-20'} for i in range(7)]
+        q.write_text(json.dumps({'tasks':tasks,'meta':{'day':None,'batches':0}}))
+        out=workqueue.run_batch(q,r,now=NOW)
+        self.assertEqual(len(out['processed']),5); self.assertEqual(out['pending'],2)
+        self.assertTrue((r/'task-0.md').exists())
+        out=workqueue.run_batch(q,r,now=NOW)
+        self.assertEqual(len(out['processed']),2)
+        self.assertEqual(workqueue.run_batch(q,r,now=NOW)['status'],'idle')
