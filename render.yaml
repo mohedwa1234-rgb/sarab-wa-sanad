@@ -8,3 +8,16 @@ services:
     buildCommand: python -m compileall -q sarab
     startCommand: python -m sarab.web
     healthCheckPath: /health
+  - type: web
+    name: sarab-wa-sanad-bot
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: python -m compileall -q bot
+    startCommand: python -m bot.main
+    healthCheckPath: /health
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: GITHUB_QUEUE_TOKEN
+        sync: false
