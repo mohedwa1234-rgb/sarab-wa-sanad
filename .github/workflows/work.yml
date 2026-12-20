@@ -1,7 +1,9 @@
-name: Work queue wake
+name: Half-hour work slot
 on:
   schedule:
-    - cron: '*/5 * * * *' # GitHub minimum is 5 minutes; local hook checks every 2 and dispatches sooner
+    # Avoid the start of the hour, the existing heartbeat (:19) and deep wakes (:43).
+    - cron: '7 * * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
 permissions: {}
 concurrency:
@@ -9,7 +11,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   work:
-    if: github.ref == 'refs/heads/main'
+    # Merging alone does not start recording. Neither trigger accepts work text or a backfill date.
+    if: github.ref == 'refs/heads/main' && vars.SARAB_WORK_SLOTS_ENABLED == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 4
     permissions:
@@ -18,18 +21,40 @@ jobs:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           ref: main
-      - name: Cheap check, then one batch wake only if work is registered
+      - name: Record only the current public evidence slot
+        env:
+          CLOCK: ${{ github.event.schedule }}
+          EVENT: ${{ github.event_name }}
+          ATTEMPT: ${{ github.run_attempt }}
+        shell: bash
         run: |
           set -euo pipefail
-          test -f KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
-          python -m sarab.run work-check
-          result=$(python -m sarab.run work-run)
-          echo "$result"
-          if git diff --quiet && test -z "$(git status --porcelain work)"; then
-            echo 'No registered work; no wake, no model use.'
-            exit 0
+          if [[ ! -f KILL_SWITCH || -L KILL_SWITCH || $(<KILL_SWITCH) != RUN ]]; then
+            echo 'Work slots paused'; exit 0
           fi
-          git add -- work/queue.json work/results
+          args=()
+          case "$EVENT:$CLOCK:$ATTEMPT" in
+            'schedule:7 * * * *:1') args=(--scheduled-minute 7);;
+            'schedule:37 * * * *:1') args=(--scheduled-minute 37);;
+            'workflow_dispatch::1') ;;
+            *) echo 'Unsupported event or repeated attempt; no catch-up.'; exit 0;;
+          esac
+          result=$(python -m sarab.run work-run --record "${args[@]}")
+          status=$(python -c 'import json,sys; print(json.load(sys.stdin)["status"])' <<< "$result")
+          if [[ "$status" == blocked_invalid_queue ]]; then
+            echo 'Queue invalid or over capacity; no write.'; exit 1
+          fi
+          if [[ "$status" != recorded ]]; then
+            echo "No ledger change: $status"; exit 0
+          fi
+          relative=$(python -c 'import json,sys; print(json.load(sys.stdin)["file"])' <<< "$result")
+          [[ "$relative" =~ ^slots/[0-9]{4}/(0[1-9]|1[0-2])/[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\.json$ ]]
+          path="work/$relative"
+          [[ -f "$path" && ! -L "$path" && -f KILL_SWITCH && ! -L KILL_SWITCH && $(<KILL_SWITCH) == RUN ]]
+          [[ $(git status --porcelain --untracked-files=all) == " M $path" || $(git status --porcelain --untracked-files=all) == "?? $path" ]]
+          git add -- "$path"
+          [[ $(git diff --cached --name-only) == "$path" ]]
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Work registered queue batch'
+            commit -m 'Record half-hour public evidence slot'
+          # A non-work writer advancing main (including STOP) rejects this push. No retry/force.
           git push origin HEAD:refs/heads/main
