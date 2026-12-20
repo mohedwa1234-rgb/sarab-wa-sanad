@@ -1,17 +1,17 @@
 {
   "checked": {
-    "Algora": "2026-12-20T08:10:02+00:00",
-    "Devpost": "2026-12-20T08:10:02+00:00",
-    "Grants.gov": "2026-12-20T08:10:02+00:00",
-    "Grants.gov RSS": "2026-12-20T08:10:02+00:00",
-    "Remotive": "2026-12-20T08:10:02+00:00"
+    "Algora": "2026-12-20T14:32:54+00:00",
+    "Devpost": "2026-12-20T14:32:54+00:00",
+    "Grants.gov": "2026-12-20T14:32:54+00:00",
+    "Grants.gov RSS": "2026-12-20T14:32:54+00:00",
+    "Remotive": "2026-12-20T14:32:54+00:00"
   },
   "episodes": [],
   "feed": {
     "Algora": {
       "examined": 0,
       "qualified": 0,
-      "reason": "HTTP 301",
+      "reason": "fetch_or_format",
       "status": "failed"
     },
     "Devpost": {
@@ -31,7 +31,7 @@
       "status": "failed"
     },
     "Remotive": {
-      "examined": 13,
+      "examined": 14,
       "qualified": 1,
       "status": "ok"
     }
@@ -200,6 +200,40 @@
           "status": "ok"
         }
       }
+    },
+    {
+      "day": "2026-12-20",
+      "id": "2026-12-20T14",
+      "new": 0,
+      "sources": {
+        "Algora": {
+          "examined": 0,
+          "qualified": 0,
+          "reason": "fetch_or_format",
+          "status": "failed"
+        },
+        "Devpost": {
+          "examined": 9,
+          "qualified": 8,
+          "status": "ok"
+        },
+        "Grants.gov": {
+          "examined": 25,
+          "qualified": 2,
+          "status": "ok"
+        },
+        "Grants.gov RSS": {
+          "examined": 0,
+          "qualified": 0,
+          "reason": "fetch_or_format",
+          "status": "failed"
+        },
+        "Remotive": {
+          "examined": 14,
+          "qualified": 1,
+          "status": "ok"
+        }
+      }
     }
   ],
   "runs": [],
@@ -219,12 +253,12 @@
   "start": "2026-12-20",
   "total": 0,
   "totals": {
-    "examined": 94,
+    "examined": 142,
     "new": 11,
-    "pulses": 3,
-    "qualified": 22,
-    "sweeps": 6
+    "pulses": 4,
+    "qualified": 33,
+    "sweeps": 9
   },
-  "updated": "2026-12-20T08:10:02+00:00",
+  "updated": "2026-12-20T14:32:54+00:00",
   "version": 1
 }
