@@ -1,0 +1,54 @@
+name: openrouter-key-check-temp
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe OpenRouter with free models only
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          key = os.environ.get("OPENROUTER_API_KEY", "")
+          print("secret_present:", bool(key), "len:", len(key))
+          models = [
+              "google/gemma-4-26b-a4b-it:free",
+              "nvidia/nemotron-3.5-lightning:free",
+              "liquid/lfm-3-1.7b:free",
+          ]
+          ok = False
+          for model in models:
+              assert model.endswith(":free"), model
+              body = json.dumps({
+                  "model": model,
+                  "messages": [{"role": "user", "content": "Reply with exactly: OK"}],
+                  "max_tokens": 8,
+              }).encode()
+              req = urllib.request.Request(
+                  "https://openrouter.ai/api/v1/chat/completions",
+                  data=body,
+                  headers={
+                      "Authorization": "Bearer " + key,
+                      "Content-Type": "application/json",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      data = json.load(r)
+                      msg = data["choices"][0]["message"]["content"]
+                      usage = data.get("usage", {})
+                      print("MODEL_OK", model, "reply:", repr(msg[:60]), "usage:", usage)
+                      ok = True
+                      break
+              except urllib.error.HTTPError as e:
+                  print("MODEL_HTTP", model, e.code, e.read()[:300].decode("utf-8", "replace"))
+              except Exception as e:
+                  print("MODEL_ERR", model, type(e).__name__, str(e)[:200])
+          print("RESULT", "OK" if ok else "FAILED")
+          raise SystemExit(0 if ok else 1)
+          PY
