@@ -1,5 +1,6 @@
 """Registered work queue: cheap check, batch of up to five per wake."""
 import json, re
+from . import team
 from datetime import datetime, timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -30,10 +31,9 @@ def run_batch(path=QUEUE, results=RESULTS, now=None):
     for t in batch:
         (Path(results)/f"{t['id']}.md").write_text(
             f"# {t['title']}\n\n- Task: `{t['id']}`\n- Registered: {t['created']}\n- Worked: {now.isoformat(timespec='seconds')}\n\n"
-            "## Sanad's plan\n1. Verify the opportunity and its rules from the original source.\n"
-            "2. Score expected value against effort and deadline; reject in writing if weak.\n"
-            "3. Draft the deliverable; no submission, contract, payment or account without the owner's tap.\n\n"
-            "## Sarab's note\nWorked in a batch wake; deep review happens at the next deep wake.\n")
+            f"قائد المهمة: {team.LEAD}، وسراب للزاوية الإبداعية.\n\n"
+            + '\n'.join(team.formal_section(m) for m in team.route(t['title']))
+            + "\n## Sarab's note\nWorked in a batch wake; deep review happens at the next deep wake.\n")
         t['status']='done'
     meta['batches']=meta.get('batches',0)+1
     Path(path).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')

@@ -262,3 +262,27 @@ class WorkQueue(Tmp):
         out=workqueue.run_batch(q,r,now=NOW)
         self.assertEqual(len(out['processed']),2)
         self.assertEqual(workqueue.run_batch(q,r,now=NOW)['status'],'idle')
+
+class Team(Tmp):
+    def test_three_specialists_route_by_need(self):
+        from sarab import team
+        self.assertEqual([m['name'] for m in team.TEAM],['راصد','صائغ','ميزان'])
+        self.assertEqual([m['id'] for m in team.route('مراجعة فرص اليوم')],['rasid','mizan'])
+        self.assertEqual([m['id'] for m in team.route('كتابة طلب لمنحة')],['rasid','saigh','mizan'])
+        self.assertEqual([m['id'] for m in team.route('ترتيب الملفات')],['mizan'])
+    def test_queue_result_names_invoked_team(self):
+        from sarab import workqueue
+        q=self.p/'queue.json'; r=self.p/'results'
+        q.write_text(json.dumps({'tasks':[{'id':'team-task','title':'مراجعة فرص وكتابة طلب','status':'pending','created':'2026-12-20'}],'meta':{'day':None,'batches':0}},ensure_ascii=False))
+        workqueue.run_batch(q,r,now=NOW)
+        text=(r/'team-task.md').read_text()
+        for name in ('راصد','صائغ','ميزان','قائد المهمة: سند'): self.assertIn(name,text)
+
+class FormalTeam(Tmp):
+    def test_official_handoff_validation(self):
+        from sarab import team
+        good={k:'x' for k in team.ARTIFACTS['rasid'][1]}
+        self.assertTrue(team.validate_handoff('rasid',good))
+        self.assertFalse(team.validate_handoff('rasid',{'المصدر الأصلي':'x'}))
+        self.assertFalse(team.validate_handoff('rasid',{**good,'زائد':'y'}))
+        self.assertIn('حق الرفض',team.formal_section(team.TEAM[2]))
