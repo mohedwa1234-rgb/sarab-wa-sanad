@@ -32,7 +32,7 @@ def run_batch(path=QUEUE, results=RESULTS, now=None):
         (Path(results)/f"{t['id']}.md").write_text(
             f"# {t['title']}\n\n- Task: `{t['id']}`\n- Registered: {t['created']}\n- Worked: {now.isoformat(timespec='seconds')}\n\n"
             f"قائد المهمة: {team.LEAD}، وسراب للزاوية الإبداعية.\n\n"
-            + '\n'.join(team.section(m) for m in team.route(t['title']))
+            + '\n'.join(team.formal_section(m) for m in team.route(t['title']))
             + "\n## Sarab's note\nWorked in a batch wake; deep review happens at the next deep wake.\n")
         t['status']='done'
     meta['batches']=meta.get('batches',0)+1

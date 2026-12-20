@@ -277,3 +277,12 @@ class Team(Tmp):
         workqueue.run_batch(q,r,now=NOW)
         text=(r/'team-task.md').read_text()
         for name in ('راصد','صائغ','ميزان','قائد المهمة: سند'): self.assertIn(name,text)
+
+class FormalTeam(Tmp):
+    def test_official_handoff_validation(self):
+        from sarab import team
+        good={k:'x' for k in team.ARTIFACTS['rasid'][1]}
+        self.assertTrue(team.validate_handoff('rasid',good))
+        self.assertFalse(team.validate_handoff('rasid',{'المصدر الأصلي':'x'}))
+        self.assertFalse(team.validate_handoff('rasid',{**good,'زائد':'y'}))
+        self.assertIn('حق الرفض',team.formal_section(team.TEAM[2]))

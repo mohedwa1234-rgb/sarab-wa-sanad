@@ -72,3 +72,41 @@ def section(member):
              f"- المخرجات: {member['outputs']}"]
     lines += [f"{i}. {c}" for i, c in enumerate(member['checklist'], 1)]
     return '\n'.join(lines) + '\n'
+
+# --- Formal operating system: one responsibility each, official handoffs ---
+# Every stage produces exactly one named artifact with required fields.
+# A stage may not start until the previous handoff validates. Mizan may
+# ACCEPT, or REJECT and return the work to a named earlier stage with
+# written reasons; rejected work is never presented as ready.
+ARTIFACTS = {
+    'rasid': ('تقرير أهلية', ('المصدر الأصلي', 'حكم الأهلية', 'الموعد النهائي',
+                              'القيمة المتوقعة', 'سبب القبول أو الرفض')),
+    'saigh': ('مسودة طلب', ('الجهة', 'معايير الجهة', 'النص المخصص',
+                             'الحقائق المستعملة ومصادرها')),
+    'mizan': ('قرار جودة', ('الحكم: قبول أو رفض وإرجاع', 'الأسباب',
+                             'الإصلاحات المطلوبة', 'المرحلة المرجوع إليها')),
+}
+STAGE_ORDER = ('rasid', 'saigh', 'mizan')
+MAX_RETURNS = 2  # after two rejections the task stops and is reported
+
+
+def validate_handoff(member_id, artifact):
+    """Official handoff check: exact artifact, every field present/non-empty."""
+    if member_id not in ARTIFACTS or not isinstance(artifact, dict):
+        return False
+    required = ARTIFACTS[member_id][1]
+    return set(artifact) == set(required) and all(
+        isinstance(artifact[k], str) and artifact[k].strip() for k in required)
+
+
+def formal_section(member):
+    name, fields = ARTIFACTS[member['id']]
+    lines = [f"## {member['name']} — {member['role']}",
+             f"- المسؤولية الوحدة: {member['role']}",
+             f"- المدخلات الرسمية: {member['inputs']}",
+             f"- التسليم الرسمي: {name} بحقول: {'، '.join(fields)}"]
+    lines += [f"{i}. {c}" for i, c in enumerate(member['checklist'], 1)]
+    if member['id'] == 'mizan':
+        lines.append(f"- حق الرفض: يرفض ويرجع الشغل لمرحلة مسماة بأسباب مكتوبة، "
+                     f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة وتُرفع لمحمد.")
+    return '\n'.join(lines) + '\n'
