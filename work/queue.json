@@ -15,12 +15,12 @@
     {
       "id": "mizan-decides",
       "title": "قرار ميزان: مراجعة طلب فرصة مؤهلة والحكم بالإرسال أو الرفض",
-      "status": "pending",
+      "status": "done",
       "created": "2026-12-20"
     }
   ],
   "meta": {
     "day": "2026-12-20",
-    "batches": 2
+    "batches": 3
   }
 }
