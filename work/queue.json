@@ -1,1 +1,14 @@
-{"tasks": [], "meta": {"day": null, "batches": 0}}
+{
+  "tasks": [
+    {
+      "id": "first-batch-test",
+      "title": "اختبار أول دفعة: مراجعة فرص اليوم وترتيبها بالقيمة",
+      "status": "pending",
+      "created": "2026-12-20"
+    }
+  ],
+  "meta": {
+    "day": null,
+    "batches": 0
+  }
+}
