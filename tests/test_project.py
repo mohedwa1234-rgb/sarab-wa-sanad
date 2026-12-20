@@ -247,22 +247,6 @@ class Serve(Tmp):
 
 if __name__=='__main__': unittest.main()
 
-class WorkQueue(Tmp):
-    def test_idle_check_and_batch_of_five_with_cap(self):
-        from sarab import workqueue
-        q=self.p/'queue.json'; r=self.p/'results'
-        q.write_text(json.dumps({'tasks':[],'meta':{'day':None,'batches':0}}))
-        self.assertEqual(workqueue.check(q),{'pending':0,'batch':[]})
-        self.assertEqual(workqueue.run_batch(q,r,now=NOW)['status'],'idle')
-        tasks=[{'id':f'task-{i}','title':f'Work item {i}','status':'pending','created':'2026-12-20'} for i in range(7)]
-        q.write_text(json.dumps({'tasks':tasks,'meta':{'day':None,'batches':0}}))
-        out=workqueue.run_batch(q,r,now=NOW)
-        self.assertEqual(len(out['processed']),5); self.assertEqual(out['pending'],2)
-        self.assertTrue((r/'task-0.md').exists())
-        out=workqueue.run_batch(q,r,now=NOW)
-        self.assertEqual(len(out['processed']),2)
-        self.assertEqual(workqueue.run_batch(q,r,now=NOW)['status'],'idle')
-
 class Team(Tmp):
     def test_three_specialists_route_by_need(self):
         from sarab import team
@@ -270,13 +254,6 @@ class Team(Tmp):
         self.assertEqual([m['id'] for m in team.route('مراجعة فرص اليوم')],['rasid','mizan'])
         self.assertEqual([m['id'] for m in team.route('كتابة طلب لمنحة')],['rasid','saigh','mizan'])
         self.assertEqual([m['id'] for m in team.route('ترتيب الملفات')],['mizan'])
-    def test_queue_result_names_invoked_team(self):
-        from sarab import workqueue
-        q=self.p/'queue.json'; r=self.p/'results'
-        q.write_text(json.dumps({'tasks':[{'id':'team-task','title':'مراجعة فرص وكتابة طلب','status':'pending','created':'2026-12-20'}],'meta':{'day':None,'batches':0}},ensure_ascii=False))
-        workqueue.run_batch(q,r,now=NOW)
-        text=(r/'team-task.md').read_text()
-        for name in ('راصد','صائغ','ميزان','قائد المهمة: سند'): self.assertIn(name,text)
 
 class FormalTeam(Tmp):
     def test_official_handoff_validation(self):

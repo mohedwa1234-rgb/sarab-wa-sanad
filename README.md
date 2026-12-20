@@ -20,6 +20,10 @@ Open `http://127.0.0.1:8000`. The two local wakes are real deterministic fixture
 
 For local Render-style testing: `SARAB_LOCAL_ONLY=1 PORT=10000 python -m sarab.web`. That serves the checked-in preview; it does not write to disk. `GET /health` checks the process, not whether GitHub ran. Render deployment remains a separate owner decision.
 
+## Half-hour work slots
+
+`python -m sarab.run work-check` inspects counts and the current UTC slot; `python -m sarab.run work-run` previews the current evidence report without writing. The optional GitHub writer supports up to 48 slots per UTC day, without catch-up, provider calls or Gemini. A slot can be accepted, blocked, or have no new work. The workflow is disabled until the owner opts in. See [the work slot runbook](docs/WORK_SLOTS.md) for timing, data boundaries and the local-worker cutover.
+
 ## Review before publishing
 
 The handoff has two sibling trees. Only `sarab-wa-sanad/` is intended for the public GitHub repository; `review-only/` is local. Keep applicant identity, contact details, estimates, evidence, private products and copies of reports outside the checkout. No workflow shares them or sends any message. The dashboard public numbers are about fictional wakes and public-feed work only. Private reports include actual money and real interest only when the owner explicitly records evidence. Read or draft locally; filing applications, opening accounts, product-store publishing, accepting contracts and payments are not implemented.

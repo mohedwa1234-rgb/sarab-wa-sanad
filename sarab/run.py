@@ -125,8 +125,13 @@ def main():
     parser.add_argument('--store',type=Path,default=state.DEFAULT_STORE)
     sub=parser.add_subparsers(dest='cmd',required=True)
     sub.add_parser('init')
-    sub.add_parser('work-check')
-    sub.add_parser('work-run')
+    for name in ('work-check', 'work-run', 'work-prune'):
+        cmd = sub.add_parser(name)
+        cmd.add_argument('--work-dir', type=Path, default=workqueue.QUEUE.parent)
+        if name in ('work-run', 'work-prune'):
+            cmd.add_argument('--record', action='store_true')
+        if name == 'work-run':
+            cmd.add_argument('--scheduled-minute', type=int, choices=(7, 37))
     gate=sub.add_parser('scheduled-slot'); gate.add_argument('hour',type=int)
     stage=sub.add_parser('stage'); stage.add_argument('target',type=Path)
     for name in ('wake','heartbeat'):
@@ -134,8 +139,15 @@ def main():
         if name=='wake': cmd.add_argument('--slot',choices=world.SLOTS,required=True); cmd.add_argument('--scheduled-model',action='store_true')
     a=parser.parse_args()
     if a.cmd=='scheduled-slot': print(scheduled_slot(a.hour,datetime.now(timezone.utc)) or 'skipped'); return
-    if a.cmd=='work-check': print(json.dumps(workqueue.check())); return
-    if a.cmd=='work-run': print(json.dumps(workqueue.run_batch(),ensure_ascii=False)); return
+    if a.cmd in ('work-check', 'work-run', 'work-prune'):
+        if a.cmd == 'work-check':
+            result = workqueue.check(a.work_dir/'queue.json')
+        elif a.cmd == 'work-run':
+            result = workqueue.run_slot(work=a.work_dir, record=a.record, scheduled_minute=a.scheduled_minute)
+        else:
+            result = workqueue.prune(work=a.work_dir, record=a.record)
+        print(json.dumps(result, ensure_ascii=False, sort_keys=True))
+        return
     if a.cmd=='init': site.publish(a.store,state.load(a.store)); return
     if a.cmd=='stage': site.stage(a.store,a.target); return
     out=run(a.store,a.kill,now=datetime.now(timezone.utc),slot=getattr(a,'slot',None),pulse=a.cmd=='heartbeat',offline=a.offline, model=getattr(a,'scheduled_model',False),env=os.environ)
