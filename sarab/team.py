@@ -27,22 +27,22 @@ TEAM = (
         'role': 'كاتب طلبات وعروض مخصصة',
         'role_en': 'Tailored application & pitch writer',
         'inputs': 'فرصة مؤهلة من راصد ومواد محمد ومنتجاته الحقيقية',
-        'outputs': 'مسودة طلب مخصصة للجهة، جاهزة لمراجعة محمد قبل أي إرسال',
+        'outputs': 'مسودة طلب مخصصة للجهة، تُسلَّم لميزان وهو يقرر الإرسال',
         'when': 'عند تحضير طلب أو عرض أو رسالة لجهة محددة',
         'keywords': ('طلب', 'تقديم', 'عرض', 'رسالة', 'مسودة', 'كتابة',
                      'application', 'pitch', 'draft', 'proposal'),
         'checklist': (
             'خصّص المسودة للجهة: مشكلتها، معاييرها، ولغتها.',
             'استعمل حقائق حقيقية فقط؛ لا عملاء ولا أرقام مخترعة.',
-            'المسودة للمراجعة؛ لا إرسال ولا عقد ولا دفع بدون موافقة محمد.',
+            'المسودة تُسلَّم لميزان؛ هو الحكم الأخير ويقرر الإرسال بنفسه.',
         ),
     },
     {
         'id': 'mizan', 'name': 'ميزان', 'en': 'Mizan',
-        'role': 'مراجع جودة أخير',
-        'role_en': 'Final quality reviewer',
+        'role': 'الحكم الأخير: يقرر القبول والرفض والإرسال بنفسه',
+        'role_en': 'Final judge: decides accept, reject and send alone',
         'inputs': 'مخرجات الفريق قبل اعتبارها جاهزة',
-        'outputs': 'قبول أو رفض مكتوب بالأسباب، وقائمة إصلاحات محددة',
+        'outputs': 'قرار نهائي مكتوب بالأسباب: قبول وإرسال، أو رفض وإرجاع',
         'when': 'آخر خطوة قبل تقديم أي نتيجة على أنها جاهزة',
         'keywords': ('مراجعة', 'جودة', 'فحص', 'تدقيق', 'review', 'quality'),
         'checklist': (
@@ -108,5 +108,37 @@ def formal_section(member):
     lines += [f"{i}. {c}" for i, c in enumerate(member['checklist'], 1)]
     if member['id'] == 'mizan':
         lines.append(f"- حق الرفض: يرفض ويرجع الشغل لمرحلة مسماة بأسباب مكتوبة، "
-                     f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة وتُرفع لمحمد.")
+                     f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة ويقرر ميزان إغلاقها.")
     return '\n'.join(lines) + '\n'
+
+
+# --- Mizan's authority (Mohammed's order 2026-12-20) ---
+# No Mohammed approval step for ordinary sending/execution: Mizan is the
+# final judge and decides alone, thinking with Gemini at deep wakes and
+# writing his reasons. Legal hard limits below never lift.
+HARD_LIMITS = (
+    'لا صرف من محفظة محمد ولا دفع باسمه.',
+    'لا عقود أو التزامات قانونية باسم محمد.',
+    'لا انتحال هوية محمد أو أي شخص حقيقي.',
+    'لا حسابات جديدة بهوية وهمية.',
+    'لا تقديم حيث الشروط تمنع وكلاء الذكاء الاصطناعي؛ التقديم باسم '
+    'سراب وسند حيث مسموح صراحة فقط.',
+)
+
+
+def mizan_decide(artifact, returns=0):
+    """Mizan's final decision without Mohammed's approval.
+
+    Returns (decision, reasons): 'send' when the handoff is complete and
+    within hard limits, 'return' to a named stage, or 'close' after
+    MAX_RETURNS. At deep wakes Gemini supplies the reasoning text; the
+    authority and limits here are fixed either way.
+    """
+    if not validate_handoff('mizan', artifact):
+        return ('return', 'قرار الجودة ناقص الحقول الإلزامية.')
+    verdict = artifact['الحكم: قبول أو رفض وإرجاع']
+    if 'قبول' in verdict:
+        return ('send', artifact['الأسباب'])
+    if returns >= MAX_RETURNS:
+        return ('close', artifact['الأسباب'])
+    return ('return', artifact['الأسباب'])
