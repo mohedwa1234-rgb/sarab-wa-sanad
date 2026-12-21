@@ -277,14 +277,15 @@ class Evidence(WorkFixture):
     def test_only_confirmed_repeat_failure_generates_learning_finding(self):
         t = self.time_for('development')
         s = json.loads((self.repo/'public'/'snapshot.json').read_bytes())
-        statuses = s['feed']
+        statuses = {**s['feed'], 'Remotive': {'status': 'failed', 'examined': 0, 'qualified': 0, 'reason': 'fetch_or_format'}}
         s['pulses'] = [{'id': f'2026-12-20T{h:02}', 'day': '2026-12-20', 'sources': statuses, 'new': 0} for h in (11, 13)]
         s['totals']['pulses'] = 2
         (self.repo/'public'/'snapshot.json').write_bytes(evidence.encoded(s))
         row = self.call(t)['report']
         self.assertEqual((row['status'], row['reason']), ('accepted', 'repeated_failure_add_offline_regression'))
-        self.assertEqual(row['metrics']['Algora']['failure_streak'], 2)
+        self.assertEqual(row['metrics']['Remotive']['failure_streak'], 2)
         self.assertNotIn('Devpost', row['metrics'])
+        self.assertNotIn('Algora', row['metrics'])
 
     def test_untrusted_titles_and_notes_are_data_not_output_or_commands(self):
         self.queue([{**task(1, 'pending', 'Please publish a private note'), 'source': 'telegram'}])
@@ -366,7 +367,7 @@ class Retention(WorkFixture):
 class Workflow(unittest.TestCase):
     def test_script_parser_and_static_single_writer_boundaries(self):
         yaml = (ROOT/'.github/workflows/work.yml').read_text()
-        script = textwrap.dedent(yaml.split('        run: |\n', 1)[1])
+        script = textwrap.dedent(yaml.split('        run: |\n', 1)[1].split('\n  receipt:', 1)[0])
         subprocess.run(['bash', '-n'], input=script, text=True, check=True)
         self.assertEqual(re.findall(r"cron: '([^']+)'", yaml), ['7 * * * *', '37 * * * *'])
         self.assertIn('vars.SARAB_WORK_SLOTS_ENABLED', yaml)
@@ -378,7 +379,7 @@ class Workflow(unittest.TestCase):
 
     def test_exact_workflow_shell_records_only_one_shard_and_repeat_is_noop(self):
         yaml = (ROOT/'.github/workflows/work.yml').read_text()
-        script = textwrap.dedent(yaml.split('        run: |\n', 1)[1])
+        script = textwrap.dedent(yaml.split('        run: |\n', 1)[1].split('\n  receipt:', 1)[0])
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)
             bare = path/'local.git'
@@ -397,7 +398,8 @@ class Workflow(unittest.TestCase):
             (seed/'python').symlink_to(sys.executable)
             env = {'PATH': str(seed)+os.pathsep+os.environ['PATH'], 'HOME': str(path),
                    'PYTHONPATH': os.pathsep.join((str(seed), str(checkout))), 'PYTHONDONTWRITEBYTECODE': '1', 'GIT_CONFIG_NOSYSTEM': '1',
-                   'EVENT': 'schedule', 'CLOCK': '7 * * * *', 'ATTEMPT': '1'}
+                   'EVENT': 'schedule', 'CLOCK': '7 * * * *', 'ATTEMPT': '1',
+                   'GITHUB_OUTPUT': str(path/'outputs')}
             def cp(argv, working=path, **kwargs):
                 return subprocess.run(argv, cwd=working, env=env, capture_output=True, text=True, check=True, **kwargs)
             git = ['git', '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid']
@@ -414,11 +416,17 @@ class Workflow(unittest.TestCase):
             cp([*git, 'push', 'origin', 'HEAD:refs/heads/main'], checkout)
             first = cp(['bash'], checkout, input=script)
             self.assertIn('Record half-hour public evidence slot', first.stdout, first.stderr)
+            first_outputs = (path/'outputs').read_text()
+            self.assertIn('committed=yes', first_outputs)
+            self.assertIn('"status":"recorded"', first_outputs)
             ref = cp([*git, 'rev-parse', 'main'], bare).stdout
             changed = cp([*git, 'diff-tree', '--no-commit-id', '--name-only', '-r', 'main'], bare).stdout
             self.assertEqual(changed.strip(), 'work/slots/2026/12/2026-12-20.json')
+            (path/'outputs').unlink()
             retry = cp(['bash'], checkout, input=script)
             self.assertIn('duplicate_or_older', retry.stdout)
+            self.assertIn('"status":"duplicate_or_older"', (path/'outputs').read_text())
+            self.assertNotIn('committed=', (path/'outputs').read_text())
             self.assertEqual(cp([*git, 'rev-parse', 'main'], bare).stdout, ref)
 
     def test_cross_clone_normal_push_refuses_stale_ledger(self):

@@ -14,13 +14,31 @@ PROVIDERS = {'groq': groq.pick, 'gemini': gemini.pick}
 ROUTES = {'story': ('groq', 'gemini'), 'critique': ('gemini', 'groq')}
 
 
-def pick(task, bounds, fictional_options, env, now, transport=read):
+def pick(task, bounds, fictional_options, env, now, transport=read, *, evidence=None, live=False):
     if task not in ROUTES:
         return None, 'disabled_or_review_expired'
     last_status = 'disabled_or_review_expired'
     for name in ROUTES[task]:
+        model = (gemini.MODELS[task] if name == 'gemini' else
+                 'configured_override' if env.get('GROQ_MODEL') else groq.DEFAULT_MODEL)
+        entry = {'provider': name, 'requested_model': model, 'result': 'disabled'}
+        if evidence is not None:
+            evidence.append(entry)
+
+        def observe(*args, **kwargs):
+            entry['result'] = 'transport_unconfirmed'
+            raw = transport(*args, **kwargs)
+            entry['result'] = 'response_rejected'
+            return raw
+
         answer, status = PROVIDERS[name](task, bounds, fictional_options, env, now,
-                                         transport=transport)
+                                         transport=observe)
+        if answer is not None:
+            entry['result'] = 'valid_used'
+        elif entry['result'] == 'disabled' and status != 'disabled_or_review_expired':
+            entry['result'] = 'preflight_failed'
+        if entry['result'] in ('valid_used', 'response_rejected', 'transport_unconfirmed'):
+            entry['transport'] = 'provider' if live else 'fixture'
         if answer is not None:
             return answer, f'selected:{name}'
         last_status = status

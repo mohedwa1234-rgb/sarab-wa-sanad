@@ -31,6 +31,7 @@ jobs:
     outputs:
       base: ${{ steps.run.outputs.base }}
       outcome: ${{ steps.run.outputs.outcome }}
+      observation: ${{ steps.run.outputs.observation }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -51,28 +52,32 @@ jobs:
         run: |
           set -euo pipefail
           echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-          if [[ ! -f KILL_SWITCH || $(<KILL_SWITCH) != RUN ]]; then
-            echo 'Lighthouse paused'; echo 'outcome=paused' >> "$GITHUB_OUTPUT"; exit 0
+          if [[ ! -f KILL_SWITCH || -L KILL_SWITCH || $(<KILL_SWITCH) != RUN ]]; then
+            echo 'Lighthouse paused'
+            observation=$(python -m sarab.scheduled observation lighthouse <<< '{"status":"paused"}')
+            echo "observation=$observation" >> "$GITHUB_OUTPUT"
+            echo 'outcome=paused' >> "$GITHUB_OUTPUT"; exit 0
           fi
           case "$EVENT:$CLOCK:$MANUAL" in
             'schedule:19 * * * *:') slot=heartbeat;;
-            'schedule:43 5 * * *:') slot=$(python -m sarab.run scheduled-slot 5);;
-            'schedule:43 6 * * *:') slot=$(python -m sarab.run scheduled-slot 6);;
-            'schedule:43 17 * * *:') slot=$(python -m sarab.run scheduled-slot 17);;
-            'schedule:43 18 * * *:') slot=$(python -m sarab.run scheduled-slot 18);;
+            'schedule:43 5 * * *:') slot=$(python -m sarab.run scheduled-slot 5 --explain);;
+            'schedule:43 6 * * *:') slot=$(python -m sarab.run scheduled-slot 6 --explain);;
+            'schedule:43 17 * * *:') slot=$(python -m sarab.run scheduled-slot 17 --explain);;
+            'schedule:43 18 * * *:') slot=$(python -m sarab.run scheduled-slot 18 --explain);;
             'workflow_dispatch::publish') slot=publish;;
             'workflow_dispatch::heartbeat') slot=heartbeat;;
             'workflow_dispatch::morning') slot=morning;;
             'workflow_dispatch::evening') slot=evening;;
             *) echo 'Unsupported slot'; exit 1;;
           esac
-          if [[ "$slot" == skipped ]]; then
-            echo 'Inactive DST candidate or delayed beyond catch-up window.'
-            echo 'outcome=skipped' >> "$GITHUB_OUTPUT"; exit 0
-          fi
           if [[ "$EVENT" == schedule && "$ATTEMPT" != 1 ]]; then
-            echo 'Schedule rerun skipped; use manual dispatch for deterministic recovery.'
-            echo 'outcome=duplicate_or_older' >> "$GITHUB_OUTPUT"; exit 0
+            echo 'Scheduled retry suppressed.'
+            exit 0
+          fi
+          if [[ "$slot" == inactive_dst || "$slot" == outside_window ]]; then
+            observation=$(printf '{"status":"%s"}\n' "$slot" | python -m sarab.scheduled observation lighthouse)
+            echo "observation=$observation" >> "$GITHUB_OUTPUT"
+            echo "outcome=$slot" >> "$GITHUB_OUTPUT"; exit 0
           fi
           if [[ "$slot" == heartbeat ]]; then
             result=$(python -m sarab.run heartbeat)
@@ -83,8 +88,12 @@ jobs:
           else
             result=$(python -m sarab.run wake --slot "$slot")
           fi
-          printf '%s\n' "$result"
           outcome=$(python -c 'import json,sys; print(json.load(sys.stdin)["status"])' <<< "$result")
+          if [[ "$EVENT" == schedule ]]; then
+            observation=$(python -m sarab.scheduled observation lighthouse <<< "$result")
+            echo "observation=$observation" >> "$GITHUB_OUTPUT"
+          fi
+          printf 'Lighthouse outcome: %s\n' "$outcome"
           if [[ "$outcome" == written || "$outcome" == publish ]]; then
             python -m sarab.run stage "$RUNNER_TEMP/public-snapshot"
           fi
@@ -99,11 +108,14 @@ jobs:
 
   persist-and-stage:
     needs: observe
-    if: needs.observe.outputs.outcome == 'written' || needs.observe.outputs.outcome == 'publish'
+    if: (github.event_name != 'schedule' || github.run_attempt == 1) && (needs.observe.outputs.outcome == 'written' || needs.observe.outputs.outcome == 'publish')
     runs-on: ubuntu-latest
     timeout-minutes: 4
     permissions:
       contents: write
+    outputs:
+      committed: ${{ steps.persist.outputs.committed }}
+      git_commit: ${{ steps.persist.outputs.git_commit }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -113,13 +125,14 @@ jobs:
           name: validated-public-snapshot
           path: ${{ runner.temp }}/incoming-public
       - name: Verify base, regenerate the file allowlist, persist with a non-force push
+        id: persist
         env:
           BASE: ${{ needs.observe.outputs.base }}
           OUTCOME: ${{ needs.observe.outputs.outcome }}
         shell: bash
         run: |
           set -euo pipefail
-          [[ $(git rev-parse HEAD) == "$BASE" && -f KILL_SWITCH && $(<KILL_SWITCH) == RUN ]]
+          [[ $(git rev-parse HEAD) == "$BASE" && -f KILL_SWITCH && ! -L KILL_SWITCH && $(<KILL_SWITCH) == RUN ]]
           python -m sarab.run --store "$RUNNER_TEMP/incoming-public" stage "$RUNNER_TEMP/pages"
           if [[ "$OUTCOME" == written ]]; then
             for f in index.html style.css snapshot.json .nojekyll; do
@@ -130,7 +143,12 @@ jobs:
             if ! git diff --cached --quiet; then
               git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
                 commit -m 'Record public lighthouse snapshot'
+              commit=$(git rev-parse HEAD)
               git push origin HEAD:refs/heads/main
+              echo "git_commit=$commit" >> "$GITHUB_OUTPUT"
+              echo 'committed=yes' >> "$GITHUB_OUTPUT"
+            else
+              echo 'committed=unchanged' >> "$GITHUB_OUTPUT"
             fi
           fi
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
@@ -140,6 +158,7 @@ jobs:
 
   deploy-pages:
     needs: persist-and-stage
+    if: github.event_name != 'schedule' || github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -155,7 +174,40 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - run: test -f KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+      - run: test -f KILL_SWITCH && test ! -L KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
       - name: Deploy public artifact only
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+
+  receipt:
+    # Preserve a row even for an operational skip or failure. A canceled or
+    # dropped workflow may never reach this job; absence is not success.
+    needs: [observe, persist-and-stage, deploy-pages]
+    if: always() && github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Write safe scheduled-attempt row and summary
+        env:
+          CLOCK: ${{ github.event.schedule }}
+          OBSERVATION: ${{ needs.observe.outputs.observation }}
+          EXECUTE: ${{ needs.observe.result }}
+          PERSIST: ${{ needs.persist-and-stage.result }}
+          DEPLOY: ${{ needs.deploy-pages.result }}
+          COMMITTED: ${{ needs.persist-and-stage.outputs.committed }}
+          GIT_COMMIT: ${{ needs.persist-and-stage.outputs.git_commit }}
+          SOURCE_SHA: ${{ needs.observe.outputs.base }}
+        shell: bash
+        run: python -m sarab.scheduled receipt lighthouse --output "$RUNNER_TEMP/scheduled-result.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sarab-lighthouse-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/scheduled-result.json
+          if-no-files-found: error
+          retention-days: 30

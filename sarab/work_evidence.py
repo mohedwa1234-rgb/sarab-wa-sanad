@@ -11,7 +11,7 @@ from . import state
 
 KINDS = ('corrections', 'build', 'opportunities', 'growth', 'development', 'content', 'conversion')
 # Existing snapshot rows only. Nothing in this module ever contacts a source.
-REVIEW_SOURCES = ('Algora', 'Grants.gov', 'Remotive')
+REVIEW_SOURCES = ('Grants.gov', 'Remotive')
 TEST_SOURCES = ('tests/test_project.py', 'tests/test_workqueue.py', 'bot/test_bot.py')
 
 

@@ -2,17 +2,23 @@
 import json
 import re
 from datetime import date, datetime
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 from .network import read
 
 SOURCES = {
- 'Devpost': 'https://devpost.com/api/hackathons?status=open',
  'Grants.gov': 'https://api.grants.gov/v1/api/search2',
- 'Grants.gov RSS': 'https://www.grants.gov/rss/GG_OppModByCategory.xml',
- 'Algora': 'https://console.algora.io/api/orgs/calcom/bounties?limit=15',
  'Remotive': 'https://remotive.com/api/remote-jobs?category=software-dev&limit=50',
 }
+# These names still decode historical snapshots. They have no transport URL.
+# Never merge them into the runtime request allowlist.
+HISTORICAL_ONLY = {
+ 'Devpost': ('متوقف: عزل القارئ القديم', 'Retired: legacy reader disabled'),
+ 'Algora': ('معزول: تحويل 301 ثم 404', 'Quarantined: redirect then HTTP 404'),
+ 'Grants.gov RSS': ('معزول: HTML بدل RSS', 'Quarantined: HTML instead of RSS'),
+}
+KNOWN_SOURCES = frozenset(SOURCES) | HISTORICAL_ONLY.keys()
 CHANNELS = ('contests','grants','maintenance','contract','remote')
 RISK = re.compile(r'exploit|vulnerab|pentest|(?:red|attack)\s*team|malware|payload|cve-?|bug\s*bount|zero.?day|ctf|xss|ssrf|bypass|offensive|security|hacking|phishing|defeat|cryptanaly|discrete\s+log|credential|weakness|reverse.engin|intrusion', re.I)
 AI = re.compile(r'agentic|\bagents?\b|machine learning|\bai\b|llm|arabic|language model|accessibility',re.I)
@@ -72,6 +78,7 @@ def require_rows(rows):
 
 
 def parse(source, raw, day):
+    # Legacy parsers remain usable on archived bytes and offline fixtures only.
     found=[]
     if source=='Grants.gov RSS':
         if b'<!' in raw.upper(): raise ValueError('XML declarations other than header forbidden')
@@ -141,5 +148,5 @@ def discover(day, offline=False, transport=read, selected=None):
             candidates.update((row['url'],row) for row in results)
         except Exception as exc:
             statuses[source]={'status':'failed','examined':0,'qualified':0,
-                'reason': (f'HTTP {exc.code}' if type(getattr(exc,'code',None)) is int else 'fetch_or_format')}
+                'reason': (f'HTTP {exc.code}' if isinstance(exc, HTTPError) and 100 <= exc.code <= 599 else 'fetch_or_format')}
     return list(candidates.values())[:45],statuses

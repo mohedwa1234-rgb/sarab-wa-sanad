@@ -17,11 +17,17 @@ jobs:
     timeout-minutes: 4
     permissions:
       contents: write
+    outputs:
+      observation: ${{ steps.record.outputs.observation }}
+      committed: ${{ steps.record.outputs.committed }}
+      git_commit: ${{ steps.record.outputs.git_commit }}
+      base: ${{ steps.record.outputs.base }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           ref: main
       - name: Record only the current public evidence slot
+        id: record
         env:
           CLOCK: ${{ github.event.schedule }}
           EVENT: ${{ github.event_name }}
@@ -29,8 +35,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           if [[ ! -f KILL_SWITCH || -L KILL_SWITCH || $(<KILL_SWITCH) != RUN ]]; then
-            echo 'Work slots paused'; exit 0
+            echo 'Work slots paused'
+            observation=$(python -m sarab.scheduled observation work <<< '{"status":"paused"}')
+            echo "observation=$observation" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           args=()
           case "$EVENT:$CLOCK:$ATTEMPT" in
@@ -41,6 +51,10 @@ jobs:
           esac
           result=$(python -m sarab.run work-run --record "${args[@]}")
           status=$(python -c 'import json,sys; print(json.load(sys.stdin)["status"])' <<< "$result")
+          if [[ "$EVENT" == schedule ]]; then
+            observation=$(python -m sarab.scheduled observation work <<< "$result")
+            echo "observation=$observation" >> "$GITHUB_OUTPUT"
+          fi
           if [[ "$status" == blocked_invalid_queue ]]; then
             echo 'Queue invalid or over capacity; no write.'; exit 1
           fi
@@ -57,4 +71,39 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
             commit -m 'Record half-hour public evidence slot'
           # A non-work writer advancing main (including STOP) rejects this push. No retry/force.
+          commit=$(git rev-parse HEAD)
           git push origin HEAD:refs/heads/main
+          echo "git_commit=$commit" >> "$GITHUB_OUTPUT"
+          echo 'committed=yes' >> "$GITHUB_OUTPUT"
+
+  receipt:
+    # Preserve a row even for an operational skip or failure. A canceled or
+    # dropped workflow may never reach this job; absence is not success.
+    needs: [work]
+    if: always() && github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Write safe scheduled-attempt row and summary
+        env:
+          CLOCK: ${{ github.event.schedule }}
+          OBSERVATION: ${{ needs.work.outputs.observation }}
+          EXECUTE: ${{ needs.work.result }}
+          COMMITTED: ${{ needs.work.outputs.committed }}
+          GIT_COMMIT: ${{ needs.work.outputs.git_commit }}
+          SOURCE_SHA: ${{ needs.work.outputs.base }}
+          WORK_ENABLED: ${{ vars.SARAB_WORK_SLOTS_ENABLED }}
+        shell: bash
+        run: python -m sarab.scheduled receipt work --output "$RUNNER_TEMP/scheduled-result.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sarab-work-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/scheduled-result.json
+          if-no-files-found: error
+          retention-days: 30

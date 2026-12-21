@@ -16,6 +16,7 @@ GOOD={'id':11,'title':'Open Agentic Web fixture','url':'https://fixture-web.devp
       'themes':[{'name':'Machine Learning/AI'}],'open_state':'open','invite_only':False,
       'submission_period_dates':'Dec 19, 2026 - Jan 19, 2027','prize_amount':'$ 120,000'}
 OUR_URL=GOOD['url']
+GRANT_URL='https://www.grants.gov/search-results-detail/212121'
 FIXTURES={
     'Devpost':{'hackathons':[GOOD]},
     'Grants.gov':{'errorcode':0,'token':'IGNORED','data':{'oppHits':[{'id':'212121','title':'AI agents public research fixture','oppStatus':'posted','closeDate':'01/19/2027'}]}},
@@ -28,7 +29,6 @@ FIXTURES={
 def feed(url,**kw):
     src=next(k for k,v in radar.SOURCES.items() if v==url)
     assert url in kw['allowed']
-    if src=='Grants.gov RSS': return b'<?xml version="1.0"?><rss><channel><item><title>AI update</title></item></channel></rss>'
     if src!='Grants.gov': assert kw['body'] is None
     return json.dumps(FIXTURES[src]).encode()
 
@@ -73,10 +73,10 @@ class Wakes(Tmp):
         self.assertTrue(self.kill.exists()); self.kill.write_text('STOP');self.assertEqual(self.wake()['status'],'paused')
         self.kill.unlink(); self.assertEqual(self.wake()['status'],'paused');self.assertFalse(self.store.exists())
     def test_sweeps_dedupe_and_throttle(self):
-        self.wake(); self.assertEqual(self.state()['totals']['new'],5)
+        self.wake(); self.assertEqual(self.state()['totals']['new'],3)
         p=self.wake(slot=None,pulse=True,now=NOW+timedelta(hours=1)); self.assertEqual(p['sources'],{});self.assertEqual(p['new'],0)
-        p=self.wake(slot=None,pulse=True,now=NOW+timedelta(hours=6));self.assertEqual(len(p['sources']),5); self.assertEqual(p['new'],0)
-        self.assertEqual(self.state()['totals']['new'],5)
+        p=self.wake(slot=None,pulse=True,now=NOW+timedelta(hours=6));self.assertEqual(len(p['sources']),2); self.assertEqual(p['new'],0)
+        self.assertEqual(self.state()['totals']['new'],3)
     def test_repeated_utc_pulse_does_not_repeat_model_or_scan(self):
         out=self.wake(slot=None,pulse=True,model=True,model_transport=lambda *a,**k:self.fail('pulse attempted model'))
         self.assertEqual(out['mode'],'rules_only');self.assertEqual(self.state()['total'],0)
@@ -91,14 +91,14 @@ class Wakes(Tmp):
         self.assertIsNone(run.scheduled_slot(6,datetime(2027,1,12,11,tzinfo=timezone.utc)))
     def test_held_sources_do_not_erase_current_listings(self):
         self.wake(); self.wake(slot=None,pulse=True,now=NOW+timedelta(hours=1))
-        self.assertEqual(len(self.state()['listings']),5)
+        self.assertEqual(len(self.state()['listings']),3)
     def test_failure_does_not_invent_or_retain_rechecked_rows(self):
         self.wake()
         def bad(url,**kw): raise HTTPError(url,429,'rate limit',{},None)
         self.wake(slot='evening',now=NOW+timedelta(hours=6),feed_transport=bad)
-        d=self.state(); self.assertFalse(d['listings']);self.assertEqual(len(d['feed']),5)
+        d=self.state(); self.assertFalse(d['listings']);self.assertEqual(len(d['feed']),2)
         self.assertTrue(all(r['status']=='failed' and r['reason']=='HTTP 429' for r in d['feed'].values()))
-        self.assertEqual(d['totals']['new'],5)
+        self.assertEqual(d['totals']['new'],3)
     def test_reject_malformed_fetched_snapshot(self):
         self.wake(); d=self.state(); d['owner_income']='private';
         with self.assertRaises(ValueError): state.decode(json.dumps(d).encode())
@@ -122,6 +122,49 @@ class Feeds(unittest.TestCase):
     def test_rss_html_and_dtd_denied(self):
         for raw in (b'<html>not a feed</html>',b'<!DOCTYPE rss [<!ENTITY x SYSTEM "file:///etc/passwd">]><rss/>'):
             with self.assertRaises(ValueError):radar.parse('Grants.gov RSS',raw,NOW.date())
+    def test_retired_and_quarantined_sources_have_no_runtime_routes(self):
+        historical = {'Devpost', 'Algora', 'Grants.gov RSS'}
+        self.assertEqual(set(radar.HISTORICAL_ONLY), historical)
+        self.assertEqual(set(run.CADENCE), set(radar.SOURCES))
+        self.assertEqual(set(radar.SOURCES), {'Grants.gov', 'Remotive'})
+        def forbidden(*args, **kwargs):
+            self.fail('legacy source reached the request transport')
+        self.assertEqual(radar.discover(NOW.date(), selected=historical, transport=forbidden), ([], {}))
+        observed = []
+        def collect(url, **kwargs):
+            observed.append(url)
+            self.assertEqual(kwargs['allowed'], frozenset(radar.SOURCES.values()))
+            return feed(url, **kwargs)
+        _, statuses = radar.discover(NOW.date(), selected=radar.KNOWN_SOURCES, transport=collect)
+        self.assertEqual(set(observed), set(radar.SOURCES.values()))
+        self.assertEqual(set(statuses), set(radar.SOURCES))
+
+    def test_existing_snapshot_valid_and_legacy_candidates_not_current(self):
+        d = state.load(state.DEFAULT_STORE)
+        historic = {k: v for k, v in d['checked'].items() if k in radar.HISTORICAL_ONLY}
+        history = (list(d['pulses']), list(d['runs']))
+        rendered = site.render(d)
+        self.assertIn('Quarantined: HTML instead of RSS', rendered)
+        self.assertIn('Retired: legacy reader disabled', rendered)
+        for row in d['listings']:
+            if row['source'] in radar.HISTORICAL_ONLY:
+                self.assertNotIn(row['url'], rendered)
+        now = datetime.fromisoformat(d['updated']) + timedelta(hours=7)
+        statuses, _ = run.scan(d, now, offline=False, transport=feed)
+        self.assertEqual(set(statuses), set(radar.SOURCES))
+        self.assertEqual({k: d['checked'][k] for k in historic}, historic)
+        self.assertEqual((d['pulses'], d['runs']), history)
+        self.assertTrue(all(row['source'] in radar.SOURCES for row in d['listings']))
+        state.canon_state(d)
+
+    def test_non_http_exception_code_is_not_http_status(self):
+        class Unexpected(Exception):
+            code = 4
+        def invalid(*args, **kwargs):
+            raise Unexpected()
+        _, statuses = radar.discover(NOW.date(), transport=invalid)
+        self.assertTrue(all(v['reason'] == 'fetch_or_format' for v in statuses.values()))
+
     def test_grants_bad_shape_is_failure(self):
         with self.assertRaises(ValueError):radar.parse('Grants.gov',b'{"errorcode":7}',NOW.date())
     def test_real_deadline_pool_is_not_individual_payout(self):
@@ -141,7 +184,7 @@ class Feeds(unittest.TestCase):
         result,n=radar.parse('Grants.gov',json.dumps(FIXTURES['Grants.gov']).encode(),NOW.date())
         self.assertEqual(n,1); self.assertNotIn('IGNORED',repr(result))
     def test_untrusted_text_escaped(self):
-        d=state.fresh(); d['listings']=[radar.listing('Devpost','<b>outside title</b>',OUR_URL,'contests')]
+        d=state.fresh(); d['listings']=[radar.listing('Grants.gov','<b>outside title</b>',GRANT_URL,'grants')]
         html=site.render(d)
         self.assertIn('&lt;b&gt;outside title',html);self.assertNotIn('<b>outside title',html);self.assertNotIn('<script',html)
     def test_remote_and_contract_separate(self):
@@ -187,7 +230,7 @@ class Private(Tmp):
         self.assertEqual(((self.private/'2026-12-19-plan.txt').stat().st_mode&0o777),0o600)
     def test_owner_score_verified_draft_and_receipt_only_private(self):
         self.wake()
-        self.private_file('estimates.json',{OUR_URL:{'eligibility_verified':True,'immediately_actionable':True,'evidence':'fixture rule',
+        self.private_file('estimates.json',{GRANT_URL:{'eligibility_verified':True,'immediately_actionable':True,'evidence':'fixture rule',
             'verified_deadline':DEADLINE,'currency':'USD','eligible_award':'200','probability':'0.25','hours':'5',
             'agent_eligibility':'expressly allowed','agent_rule_evidence':'test rule section 3'}})
         self.private_file('owner-events.json',[dict(id='event-fixture',kind='income',day='2026-12-19',verified=True,evidence='PRIVATE-RECEIPT',amount='30',currency='USD')])

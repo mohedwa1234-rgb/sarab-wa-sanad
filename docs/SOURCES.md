@@ -1,4 +1,13 @@
-# Sources checked on December 19, 2026
+# Radar sources
+
+## December 21, 2026: source-only stop and quarantine
+
+- Devpost: retire the automated reader. No network check was made to Devpost for this change. The legacy name and pure parser remain only for historical snapshots and offline tests, not in the network allowlist or cadence.
+- Algora: the [first-party bounty docs](https://api.docs.algora.io/bounties) still document a public organization endpoint. The configured `console.algora.io` route returned HTTP 301; its exact first-party redirect target on `algora.io` returned HTTP 404 (`application/json`). Do not follow redirects or add credentials as a repair. Quarantine until an authorized, documented compatible source has a successful response and fixtures.
+- Grants.gov RSS: the [official RSS help](https://grants.gov/connect/rss-feeds) still names [the exact configured example](https://www.grants.gov/rss/GG_OppModByCategory.xml); that URL returned HTTP 200 with an HTML body, not RSS. Also, modification headlines don't prove open status. Quarantine. Keep the independent [officially documented Search2](https://grants.gov/api/common/search2) adapter and posted-only filter unchanged. Search2 was not invoked for this patch.
+- Old statuses, timestamps, totals and run/pulse records remain readable. At the next scan, stale candidates from these sources are excluded from the current listing projection; the web view and local review already ignore them. No checked-in snapshot or historical ledger is changed by this patch. Prior committed snapshots are retained in Git.
+
+## Historical source notes from December 19, 2026 (before the changes above)
 
 Links are references for the human reviewer, not permission to act. Payable amounts, timing, geographic eligibility, AI agent eligibility, actual free resources and any active opportunity can change.
 
