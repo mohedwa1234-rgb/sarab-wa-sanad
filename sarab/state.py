@@ -55,7 +55,7 @@ def canon_state(d):
     if not iso_day(d['start']) or not stamp(d['updated']): raise ValueError('times')
     out=fresh(); out.update({k:d[k] for k in ('start','updated','total','totals','seen','pulses','feed','checked')})
     if not isinstance(d['seen'],dict) or not all(re.fullmatch(r'[a-f0-9]{64}', k) and iso_day(v) for k,v in d['seen'].items()): raise ValueError('dedupe schema')
-    if not isinstance(d['feed'],dict) or not set(d['feed']) <= set(radar.SOURCES): raise ValueError('feed schema')
+    if not isinstance(d['feed'],dict) or not set(d['feed']) <= radar.KNOWN_SOURCES: raise ValueError('feed schema')
     def source_status(s):
         if not {'status','examined','qualified'}<=set(s)<= {'status','examined','qualified','reason'} or s['status'] not in {'ok','failed','offline'} or not integer(s['examined'],0,50) or not integer(s['qualified'],0,s['examined']):
             raise ValueError('source')
@@ -66,7 +66,7 @@ def canon_state(d):
     for v in d['feed'].values(): source_status(v)
     last_pulse=''
     for e in d['pulses']:
-        if set(e)!={'id','day','sources','new'} or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}',e['id']) or e['id']<=last_pulse or not iso_day(e['day']) or not integer(e['new'],0,50) or not set(e['sources'])<=set(radar.SOURCES):
+        if set(e)!={'id','day','sources','new'} or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}',e['id']) or e['id']<=last_pulse or not iso_day(e['day']) or not integer(e['new'],0,50) or not set(e['sources'])<=radar.KNOWN_SOURCES:
             raise ValueError('pulse')
         datetime.fromisoformat(e['id']); last_pulse=e['id']
         for v in e['sources'].values(): source_status(v)
@@ -74,7 +74,7 @@ def canon_state(d):
     for r in d['runs']:
         if set(r)!= {'id','n','utc','sources','critique','story','mode'} or not slot_key(r['id']) or r['id'] in seen or r['id'][:10]<d['start']:
             raise ValueError('run')
-        if (not integer(r['n'],1,999999) or not stamp(r['utc']) or not set(r['sources'])<=set(radar.SOURCES)
+        if (not integer(r['n'],1,999999) or not stamp(r['utc']) or not set(r['sources'])<=radar.KNOWN_SOURCES
                 or r['mode'] not in MODES or r['critique'] not in verdicts or r['story'] not in verdicts):
             raise ValueError('run provenance')
         for s in r['sources'].values(): source_status(s)
@@ -90,7 +90,7 @@ def canon_state(d):
     urls=set()
     for row in d['listings']:
         if set(row)!={'source','title','url','category','deadline','advertised'}: raise ValueError('listing schema')
-        if row['source'] not in radar.SOURCES or d['feed'].get(row['source'],{}).get('status')!='ok' or row['url'] in urls:
+        if row['source'] not in radar.KNOWN_SOURCES or d['feed'].get(row['source'],{}).get('status')!='ok' or row['url'] in urls:
             raise ValueError('listing provenance')
         ad=row['advertised']
         if ad is not None and (row['source']!='Devpost' or not re.fullmatch(r'(?:[A-Z]{3}\s*)?[$€£]?\s*[\d,. ]{1,28}(?:\s*[A-Z]{3})?',ad)):

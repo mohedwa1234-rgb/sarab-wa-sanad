@@ -8,7 +8,7 @@ import tempfile
 from datetime import date, datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
-from . import state
+from . import radar, state
 from .run import ZONE
 
 PRODUCTS=(
@@ -140,7 +140,7 @@ def report(store, dest, today, *, observed=None):
     estimates=load_local(p/'estimates.json',{})
     if not isinstance(estimates,dict): raise ValueError('estimates schema')
     events=owner_ledger(load_local(p/'owner-events.json',[]))
-    rows=[r for r in d['listings'] if (not r['deadline'] or r['deadline']>=today.isoformat()) and
+    rows=[r for r in d['listings'] if r['source'] in radar.SOURCES and (not r['deadline'] or r['deadline']>=today.isoformat()) and
           datetime.fromisoformat(d['checked'][r['source']]).astimezone(ZONE).date()>=today-timedelta(days=1)]
     # Never draft against a stale unconfirmed feed snapshot.
     if d['updated'] and datetime.fromisoformat(d['updated']).astimezone(ZONE).date()<today-timedelta(days=1): rows=[]

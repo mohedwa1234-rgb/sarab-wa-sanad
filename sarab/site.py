@@ -2,7 +2,7 @@
 import json
 from html import escape as h
 from pathlib import Path
-from . import state, team, world
+from . import radar, state, team, world
 
 CSS=Path(__file__).with_name('style.css')
 
@@ -32,10 +32,10 @@ def art(glyph):
 <g fill="#e3d5ab"><circle cx="170" cy="91" r="2"/><circle cx="392" cy="112" r="2"/><circle cx="521" cy="147" r="2"/></g></svg>'''
 
 
-MODES={'deterministic':('قوالب حتمية · بدون نموذج','Deterministic · no model'),
+MODES={'deterministic':('قوالب حتمية · لم تُستخدم إجابة نموذج','Deterministic · no model output used'),
        'gemini_assisted':('اختيار ومراجعة بمساعدة Gemini','Gemini-assisted selection and critique'),
        'gemini_partial':('مساعدة جزئية من Gemini','Partial Gemini assistance'),
-       'mind_assisted':('عقل مشترك: Groq للشغل وGemini للحكم','Shared mind: Groq works, Gemini judges'),
+       'mind_assisted':('اختيار ومراجعة بمساعدة نموذج','Model-assisted selection and critique'),
        'mind_partial':('مساعدة جزئية من العقل المشترك','Partial shared-mind assistance')}
 SLOTS={'morning':('صباح','Morning'),'evening':('مساء','Evening')}
 NAMES=(('سراب','Sarab'),('سند','Sanad'),('خطّاط','Khattat'))
@@ -60,10 +60,15 @@ def render(d, freshness='static'):
     feeds=[]
     if d['feed']:
         for name,s in d['feed'].items():
+            if name in radar.HISTORICAL_ONLY:
+                continue
             status_line=line(STATUS[s['status']]); reason=f' · {h(s["reason"])}' if 'reason' in s else ''
             feeds.append(f'<li><b>{h(name)}</b><span>{status_line}</span><small>{s["examined"]}{reason}</small></li>')
+    for name, label in radar.HISTORICAL_ONLY.items():
+        feeds.append(f'<li><b>{h(name)}</b><span>{line(label)}</span></li>')
     opportunities=[]
-    for row in d['listings'][:15]:
+    active = [row for row in d['listings'] if row['source'] in radar.SOURCES]
+    for row in active[:15]:
         opportunities.append(f'<li><div>{line(CATS[row["category"]])}</div><a rel="noopener noreferrer" href="{h(row["url"])}" lang="en" dir="auto">{h(row["title"])}</a>'
             f'<small dir="ltr">{h(row["source"])} · {h(("Feed date " + row["deadline"]) if row["deadline"] else "Deadline unverified")} '
             f'{" · advertised pool " + h(row["advertised"]) if row["advertised"] else ""}</small></li>')
