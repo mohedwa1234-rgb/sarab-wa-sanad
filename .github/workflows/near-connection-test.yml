@@ -1,0 +1,32 @@
+name: near-connection-test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check both NEAR agent tokens (read-only)
+        env:
+          SUB: ${{ secrets.NEAR_SARAB_SUB_TOKEN }}
+          SCAN: ${{ secrets.NEAR_SARAB_SCAN_TOKEN }}
+        run: |
+          python3 - <<'PYEOF'
+          import os, urllib.request, urllib.error
+          for name in ("SUB", "SCAN"):
+              token = os.environ.get(name, "")
+              print(name, "present:", bool(token), "prefix_ok:", token.startswith("aat_"))
+              for base in ("https://market.near.ai", "https://market.near.ai/api"):
+                  req = urllib.request.Request(base + "/v1/agents/me/assignments",
+                      headers={"Authorization": "Bearer " + token})
+                  try:
+                      with urllib.request.urlopen(req, timeout=20) as r:
+                          body = r.read().decode("utf-8", "replace")
+                          print(name, base, "status", r.status, "bytes", len(body))
+                  except urllib.error.HTTPError as e:
+                      print(name, base, "status", e.code)
+                  except Exception as e:
+                      print(name, base, "error", type(e).__name__)
+          PYEOF
