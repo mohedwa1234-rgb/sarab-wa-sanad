@@ -51,70 +51,6 @@
   "listings": [
     {
       "advertised": null,
-      "category": "contests",
-      "deadline": "2026-12-22",
-      "source": "Devpost",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2026-12-25",
-      "source": "Devpost",
-      "title": "SLAY HACKS",
-      "url": "https://slayy-hacks.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2026-12-26",
-      "source": "Devpost",
-      "title": "GenHacks",
-      "url": "https://genhacks-open.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2027-01-11",
-      "source": "Devpost",
-      "title": "Open Agentic Web Challenge",
-      "url": "https://cognizant-agenticweb.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2027-01-12",
-      "source": "Devpost",
-      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-      "url": "https://cloud9.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2027-01-25",
-      "source": "Devpost",
-      "title": "Twilio Voice AI Hackathon",
-      "url": "https://twilio.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": "2027-02-01",
-      "source": "Devpost",
-      "title": "Build with AI - PICO Space Program",
-      "url": "https://pico-space-program.devpost.com/"
-    },
-    {
-      "advertised": null,
-      "category": "contests",
-      "deadline": null,
-      "source": "Devpost",
-      "title": "ForgeHacks December 2026",
-      "url": "https://forgehacks-december-2026.devpost.com/"
-    },
-    {
-      "advertised": null,
       "category": "grants",
       "deadline": "2027-09-30",
       "source": "Grants.gov",
@@ -388,6 +324,12 @@
           "status": "ok"
         }
       }
+    },
+    {
+      "day": "2026-12-22",
+      "id": "2026-12-22T03",
+      "new": 0,
+      "sources": {}
     }
   ],
   "runs": [
@@ -432,10 +374,10 @@
   "totals": {
     "examined": 341,
     "new": 12,
-    "pulses": 9,
+    "pulses": 10,
     "qualified": 85,
     "sweeps": 22
   },
-  "updated": "2026-12-21T23:00:41+00:00",
+  "updated": "2026-12-22T03:56:26+00:00",
   "version": 1
 }
