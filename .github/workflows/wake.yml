@@ -2,19 +2,16 @@ name: Lighthouse clock
 on:
   schedule:
     - cron: '19 * * * *' # UTC heartbeat
-    # Exactly one candidate in each pair is valid for Asia/Jerusalem on a given day.
-    - cron: '43 5 * * *'
-    - cron: '43 6 * * *'
-    - cron: '43 17 * * *'
-    - cron: '43 18 * * *'
+    # Local eligibility and one claim per slot are checked on the runner.
+    - cron: '43 5-21 * * *'
   workflow_dispatch:
     inputs:
       slot:
-        description: 'Manual (no Gemini): publish, heartbeat, morning, evening'
+        description: 'Static publish or rules-only heartbeat; deep is scheduled only'
         required: true
         default: publish
         type: choice
-        options: [publish, heartbeat, morning, evening]
+        options: [publish, heartbeat]
 
 permissions: {}
 concurrency:
@@ -23,7 +20,7 @@ concurrency:
 
 jobs:
   observe:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || github.event.schedule == '19 * * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 4
     permissions:
@@ -44,10 +41,6 @@ jobs:
           MANUAL: ${{ inputs.slot }}
           EVENT: ${{ github.event_name }}
           ATTEMPT: ${{ github.run_attempt }}
-          SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
-          GEMINI_API_KEY: ${{ github.event_name == 'schedule' && github.event.schedule != '19 * * * *' && secrets.GEMINI_API_KEY || '' }}
-          GROQ_API_KEY: ${{ github.event_name == 'schedule' && github.event.schedule != '19 * * * *' && secrets.GROQ_API_KEY || '' }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
         shell: bash
         run: |
           set -euo pipefail
@@ -60,33 +53,18 @@ jobs:
           fi
           case "$EVENT:$CLOCK:$MANUAL" in
             'schedule:19 * * * *:') slot=heartbeat;;
-            'schedule:43 5 * * *:') slot=$(python -m sarab.run scheduled-slot 5 --explain);;
-            'schedule:43 6 * * *:') slot=$(python -m sarab.run scheduled-slot 6 --explain);;
-            'schedule:43 17 * * *:') slot=$(python -m sarab.run scheduled-slot 17 --explain);;
-            'schedule:43 18 * * *:') slot=$(python -m sarab.run scheduled-slot 18 --explain);;
             'workflow_dispatch::publish') slot=publish;;
             'workflow_dispatch::heartbeat') slot=heartbeat;;
-            'workflow_dispatch::morning') slot=morning;;
-            'workflow_dispatch::evening') slot=evening;;
             *) echo 'Unsupported slot'; exit 1;;
           esac
           if [[ "$EVENT" == schedule && "$ATTEMPT" != 1 ]]; then
             echo 'Scheduled retry suppressed.'
             exit 0
           fi
-          if [[ "$slot" == inactive_dst || "$slot" == outside_window ]]; then
-            observation=$(printf '{"status":"%s"}\n' "$slot" | python -m sarab.scheduled observation lighthouse)
-            echo "observation=$observation" >> "$GITHUB_OUTPUT"
-            echo "outcome=$slot" >> "$GITHUB_OUTPUT"; exit 0
-          fi
           if [[ "$slot" == heartbeat ]]; then
             result=$(python -m sarab.run heartbeat)
-          elif [[ "$slot" == publish ]]; then
-            result='{"status":"publish"}'
-          elif [[ "$EVENT" == schedule ]]; then
-            result=$(python -m sarab.run wake --slot "$slot" --scheduled-model)
           else
-            result=$(python -m sarab.run wake --slot "$slot")
+            result='{"status":"publish"}'
           fi
           outcome=$(python -c 'import json,sys; print(json.load(sys.stdin)["status"])' <<< "$result")
           if [[ "$EVENT" == schedule ]]; then
@@ -156,9 +134,184 @@ jobs:
           path: ${{ runner.temp }}/pages
           retention-days: 1
 
+  deep-claim:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'schedule' && github.event.schedule == '43 5-21 * * *' && github.run_attempt == 1 && vars.SARAB_DEEP_SPLIT_BUDGET_CONFIRMED == 'yes' && vars.SARAB_DEEP_CATCHUP_DISABLED != 'yes' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    env:
+      CLOCK: ${{ github.event.schedule }}
+      SARAB_DEEP_CATCHUP_DISABLED: ${{ vars.SARAB_DEEP_CATCHUP_DISABLED }}
+      SARAB_DEEP_SPLIT_BUDGET_CONFIRMED: ${{ vars.SARAB_DEEP_SPLIT_BUDGET_CONFIRMED }}
+      SARAB_DEEP_PAGES_CONFIRMED: ${{ vars.SARAB_DEEP_PAGES_CONFIRMED }}
+    outputs:
+      claim_id: ${{ steps.plan.outputs.claim_id }}
+      claim_state: ${{ steps.plan.outputs.claim_state }}
+      slot: ${{ steps.plan.outputs.slot }}
+      source_sha: ${{ steps.plan.outputs.source_sha }}
+      base: ${{ steps.claim.outputs.base }}
+      reason: ${{ steps.claim.outputs.reason || steps.plan.outputs.reason }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+      - name: Plan one slot and stage only the claim data
+        id: plan
+        run: python -m sarab.deep plan "$(git rev-parse HEAD)"
+      - name: Commit the verified claim, with no provider keys in this job
+        id: claim
+        if: steps.plan.outputs.claim_id != ''
+        env:
+          SOURCE: ${{ steps.plan.outputs.source_sha }}
+          SLOT: ${{ steps.plan.outputs.slot }}
+          CLAIM_PATH: ${{ steps.plan.outputs.path }}
+          CLAIM_STATE: ${{ steps.plan.outputs.claim_state }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE" =~ ^[a-f0-9]{40}$ && "$CLAIM_PATH" =~ ^ops/deep/[0-9]{4}-[0-9]{2}-[0-9]{2}/(morning|evening)\.json$ ]]
+          [[ "$(git rev-parse HEAD)" == "$SOURCE" && "$(git ls-remote --exit-code origin refs/heads/main)" == "$SOURCE"$'\t'refs/heads/main ]]
+          python -m sarab.deep day-check "$SLOT"
+          if [[ "$CLAIM_STATE" == claimed ]]; then
+            echo 'reason=claim_push_unconfirmed' >> "$GITHUB_OUTPUT"
+            git add -- "$CLAIM_PATH"
+            [[ "$(git diff --cached --name-only)" == "$CLAIM_PATH" ]]
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Claim scheduled Lighthouse deep slot'
+            git push origin HEAD:refs/heads/main
+            base=$(git rev-parse HEAD)
+            [[ "$(git ls-remote --exit-code origin refs/heads/main)" == "$base"$'\t'refs/heads/main ]]
+            echo 'reason=claim_confirmed' >> "$GITHUB_OUTPUT"
+          elif [[ "$CLAIM_STATE" == recover_rules_only ]]; then
+            base=$SOURCE
+            echo 'reason=stale_claim_rules_only' >> "$GITHUB_OUTPUT"
+          else
+            exit 1
+          fi
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+
+  deep-observe:
+    needs: deep-claim
+    if: needs.deep-claim.outputs.base != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: read
+    outputs:
+      observation: ${{ steps.attempt.outputs.observation }}
+      reason: ${{ steps.attempt.outputs.reason }}
+      requests: ${{ steps.attempt.outputs.requests }}
+      digest: ${{ steps.attempt.outputs.snapshot_sha256 }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ needs.deep-claim.outputs.base }}
+          persist-credentials: true
+      - name: Observe one claimed slot with read-only repository access
+        id: attempt
+        env:
+          BASE: ${{ needs.deep-claim.outputs.base }}
+          CLAIM_ID: ${{ needs.deep-claim.outputs.claim_id }}
+          CLAIM_STATE: ${{ needs.deep-claim.outputs.claim_state }}
+          SLOT: ${{ needs.deep-claim.outputs.slot }}
+          SOURCE_SHA: ${{ needs.deep-claim.outputs.source_sha }}
+          CLOCK: ${{ github.event.schedule }}
+          SARAB_DEEP_CATCHUP_DISABLED: ${{ vars.SARAB_DEEP_CATCHUP_DISABLED }}
+          SARAB_DEEP_SPLIT_BUDGET_CONFIRMED: ${{ vars.SARAB_DEEP_SPLIT_BUDGET_CONFIRMED }}
+          SARAB_DEEP_PAGES_CONFIRMED: ${{ vars.SARAB_DEEP_PAGES_CONFIRMED }}
+          SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
+          SARAB_GEMINI_FREE_UNTIL: ${{ vars.SARAB_GEMINI_FREE_UNTIL }}
+          SARAB_GROQ_FREE_CONFIRMED: ${{ vars.SARAB_GROQ_FREE_CONFIRMED }}
+          SARAB_GROQ_FREE_UNTIL: ${{ vars.SARAB_GROQ_FREE_UNTIL }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          GEMINI_API_KEY: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED == 'yes' && secrets.GEMINI_API_KEY || '' }}
+          GROQ_API_KEY: ${{ vars.SARAB_GROQ_FREE_CONFIRMED == 'yes' && secrets.GROQ_API_KEY || '' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$BASE" =~ ^[a-f0-9]{40}$ && "$(git rev-parse HEAD)" == "$BASE" ]]
+          timeout --kill-after=5s 110s python -m sarab.deep observe "$RUNNER_TEMP/deep-output" "$BASE"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: steps.attempt.outputs.reason == 'output_staged'
+        with:
+          name: validated-deep-snapshot
+          path: ${{ runner.temp }}/deep-output/snapshot.json
+          if-no-files-found: error
+          retention-days: 1
+
+  deep-persist:
+    needs: [deep-claim, deep-observe]
+    if: needs.deep-observe.outputs.reason == 'output_staged'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    outputs:
+      git_commit: ${{ steps.persist.outputs.git_commit }}
+      reason: ${{ steps.persist.outputs.reason || steps.validate.outputs.reason }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ needs.deep-claim.outputs.base }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: validated-deep-snapshot
+          path: ${{ runner.temp }}/deep-input
+      - name: Validate one data-only snapshot before staging allowed paths
+        id: validate
+        env:
+          CLAIM_ID: ${{ needs.deep-claim.outputs.claim_id }}
+          CLAIM_STATE: ${{ needs.deep-claim.outputs.claim_state }}
+          SLOT: ${{ needs.deep-claim.outputs.slot }}
+          SOURCE_SHA: ${{ needs.deep-claim.outputs.source_sha }}
+          OBSERVATION: ${{ needs.deep-observe.outputs.observation }}
+          REQUESTS: ${{ needs.deep-observe.outputs.requests }}
+          SNAPSHOT_SHA256: ${{ needs.deep-observe.outputs.digest }}
+          CLOCK: ${{ github.event.schedule }}
+          SARAB_DEEP_CATCHUP_DISABLED: ${{ vars.SARAB_DEEP_CATCHUP_DISABLED }}
+          SARAB_DEEP_SPLIT_BUDGET_CONFIRMED: ${{ vars.SARAB_DEEP_SPLIT_BUDGET_CONFIRMED }}
+          SARAB_DEEP_PAGES_CONFIRMED: ${{ vars.SARAB_DEEP_PAGES_CONFIRMED }}
+        run: python -m sarab.deep finalize "$RUNNER_TEMP/deep-input/snapshot.json" "$RUNNER_TEMP/pages"
+      - name: Commit the result and public allowlist, with no provider keys in this job
+        id: persist
+        env:
+          BASE: ${{ needs.deep-claim.outputs.base }}
+          SLOT: ${{ needs.deep-claim.outputs.slot }}
+          RESULT_PATH: ${{ steps.validate.outputs.path }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$BASE" =~ ^[a-f0-9]{40}$ && "$RESULT_PATH" =~ ^ops/deep/[0-9]{4}-[0-9]{2}-[0-9]{2}/(morning|evening)\.json$ ]]
+          [[ "$(git rev-parse HEAD)" == "$BASE" && "$(git ls-remote --exit-code origin refs/heads/main)" == "$BASE"$'\t'refs/heads/main ]]
+          python -m sarab.deep day-check "$SLOT"
+          git add -- "$RESULT_PATH" public/index.html public/style.css public/snapshot.json public/.nojekyll
+          have_result=no; have_snapshot=no
+          staged=$(git diff --cached --name-only)
+          while IFS= read -r file; do
+            case "$file" in
+              "$RESULT_PATH") have_result=yes;;
+              public/snapshot.json) have_snapshot=yes;;
+              public/index.html|public/style.css|public/.nojekyll) ;;
+              *) exit 1;;
+            esac
+          done <<< "$staged"
+          [[ "$have_result" == yes && "$have_snapshot" == yes ]]
+          echo 'reason=final_push_unconfirmed' >> "$GITHUB_OUTPUT"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Record scheduled Lighthouse deep result'
+          git push origin HEAD:refs/heads/main
+          sha=$(git rev-parse HEAD)
+          [[ "$(git ls-remote --exit-code origin refs/heads/main)" == "$sha"$'\t'refs/heads/main ]]
+          echo "git_commit=$sha" >> "$GITHUB_OUTPUT"
+          echo 'reason=ready_for_pages' >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+        if: steps.persist.outputs.reason == 'ready_for_pages' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes'
+        with:
+          path: ${{ runner.temp }}/pages
+          retention-days: 1
+
   deploy-pages:
-    needs: persist-and-stage
-    if: github.event_name != 'schedule' || github.run_attempt == 1
+    needs: [persist-and-stage, deep-claim, deep-persist]
+    if: ${{ always() && !cancelled() && (needs.persist-and-stage.result == 'success' || (needs.deep-persist.result == 'success' && needs.deep-persist.outputs.reason == 'ready_for_pages' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -169,12 +322,32 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Recheck current switch before deploying
+      - name: Check out the current branch for the heartbeat switch
+        if: needs.persist-and-stage.result == 'success'
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           ref: main
           persist-credentials: false
-      - run: test -f KILL_SWITCH && test ! -L KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+      - name: Check out the exact deep commit with a read-only token for private main verification
+        if: needs.deep-persist.result == 'success' && needs.deep-persist.outputs.reason == 'ready_for_pages'
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ needs.deep-persist.outputs.git_commit }}
+          persist-credentials: true
+      - name: Recheck switch, current deep revision and day before Pages
+        env:
+          DEEP_COMMIT: ${{ needs.deep-persist.outputs.git_commit }}
+          DEEP_SLOT: ${{ needs.deep-claim.outputs.slot }}
+          SARAB_DEEP_PAGES_CONFIRMED: ${{ vars.SARAB_DEEP_PAGES_CONFIRMED }}
+          SARAB_DEEP_CATCHUP_DISABLED: ${{ vars.SARAB_DEEP_CATCHUP_DISABLED }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$DEEP_COMMIT" ]]; then
+            [[ "$DEEP_COMMIT" =~ ^[a-f0-9]{40}$ && "$(git rev-parse HEAD)" == "$DEEP_COMMIT" && "$(git ls-remote --exit-code origin refs/heads/main)" == "$DEEP_COMMIT"$'\t'refs/heads/main ]]
+            python -m sarab.deep deploy-check "$DEEP_SLOT"
+          else
+            test -f KILL_SWITCH && test ! -L KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+          fi
       - name: Deploy public artifact only
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
@@ -183,7 +356,7 @@ jobs:
     # Preserve a row even for an operational skip or failure. A canceled or
     # dropped workflow may never reach this job; absence is not success.
     needs: [observe, persist-and-stage, deploy-pages]
-    if: always() && github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    if: always() && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.event.schedule == '19 * * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -205,6 +378,42 @@ jobs:
           SOURCE_SHA: ${{ needs.observe.outputs.base }}
         shell: bash
         run: python -m sarab.scheduled receipt lighthouse --output "$RUNNER_TEMP/scheduled-result.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sarab-lighthouse-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/scheduled-result.json
+          if-no-files-found: error
+          retention-days: 30
+
+  deep-receipt:
+    needs: [deep-claim, deep-observe, deep-persist, deploy-pages]
+    if: always() && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.event.schedule == '43 5-21 * * *' && github.run_attempt == 1 && vars.SARAB_DEEP_SPLIT_BUDGET_CONFIRMED == 'yes' && vars.SARAB_DEEP_CATCHUP_DISABLED != 'yes' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Write the scheduled deep receipt without credentials
+        env:
+          CLOCK: ${{ github.event.schedule }}
+          CLAIM_ID: ${{ needs.deep-claim.outputs.claim_id }}
+          CLAIM_STATE: ${{ needs.deep-claim.outputs.claim_state }}
+          CLAIM: ${{ needs.deep-claim.result }}
+          CLAIM_HEAD: ${{ needs.deep-claim.outputs.base }}
+          EXECUTE: ${{ needs.deep-observe.result }}
+          PERSIST: ${{ needs.deep-persist.result }}
+          DEPLOY: ${{ needs.deploy-pages.result }}
+          GIT_COMMIT: ${{ needs.deep-persist.outputs.git_commit }}
+          OBSERVATION: ${{ needs.deep-observe.outputs.observation }}
+          REASON: ${{ needs.deep-persist.outputs.reason || needs.deep-observe.outputs.reason || needs.deep-claim.outputs.reason }}
+          REQUESTS: ${{ needs.deep-observe.outputs.requests }}
+          SLOT: ${{ needs.deep-claim.outputs.slot }}
+          SOURCE_SHA: ${{ needs.deep-claim.outputs.source_sha }}
+        run: python -m sarab.deep receipt "$RUNNER_TEMP/scheduled-result.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: sarab-lighthouse-${{ github.run_id }}-${{ github.run_attempt }}

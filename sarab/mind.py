@@ -26,18 +26,22 @@ def pick(task, bounds, fictional_options, env, now, transport=read, *, evidence=
             evidence.append(entry)
 
         def observe(*args, **kwargs):
-            entry['result'] = 'transport_unconfirmed'
-            raw = transport(*args, **kwargs)
+            try:
+                raw = transport(*args, **kwargs)
+            except Exception:
+                entry['result'] = ('transport_unconfirmed' if getattr(transport, 'last_sent', True)
+                                   else 'preflight_failed')
+                raise
             entry['result'] = 'response_rejected'
             return raw
 
         answer, status = PROVIDERS[name](task, bounds, fictional_options, env, now,
                                          transport=observe)
         if answer is not None:
-            entry['result'] = 'valid_used'
+            entry['result'] = 'response_valid'
         elif entry['result'] == 'disabled' and status != 'disabled_or_review_expired':
             entry['result'] = 'preflight_failed'
-        if entry['result'] in ('valid_used', 'response_rejected', 'transport_unconfirmed'):
+        if entry['result'] in ('response_valid', 'response_rejected', 'transport_unconfirmed'):
             entry['transport'] = 'provider' if live else 'fixture'
         if answer is not None:
             return answer, f'selected:{name}'

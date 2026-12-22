@@ -2,7 +2,6 @@
 import argparse
 import hashlib
 import json
-import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -68,28 +67,32 @@ def scan(d, now, *, offline, transport=None):
     return statuses,added
 
 
-def editor(n, *, model, env, today, transport=None, model_evidence=None):
+def editor(n, *, model, env, today, transport=None, model_evidence=None, live_model_transport=False):
     choices=world.fallback(n)
     if not model: return choices,'deterministic','deterministic_only','deterministic_only'
-    kw={'live': transport is None} if transport is None else {'transport':transport}
+    kw={'live': transport is None or live_model_transport}
+    if transport is not None: kw['transport']=transport
     bounds={'sarab':len(world.SARAB),'sanad':len(world.SANAD),'cat':len(world.CAT),'dream':len(world.DREAMS)}
     context={'task':'Select lines for the founding atlas. Use different voices and a relevant dream.',
              'marker':n, 'landmark':world.LANDMARKS[(n-1)%len(world.LANDMARKS)],
              'options':{'sarab':world.SARAB,'sanad':world.SANAD,'cat':world.CAT,'dream':world.DREAMS}}
     first, story=mind.pick('story',bounds,context,env,today,evidence=None if model_evidence is None else model_evidence['story'],**kw)
-    if first: choices=first
+    if first is not None:
+        choices=first
+        if model_evidence is not None: model_evidence['story'][-1]['result']='valid_used'
     context={'task':'Review the tone: Sarab is a dreamer; Sanad is precise; Khattat is blunt. Choose 0 accept, 1 choose alternate dream, 2 choose alternate cat remark.',
              'selection':[world.SARAB[choices['sarab']],world.SANAD[choices['sanad']],world.CAT[choices['cat']],world.DREAMS[choices['dream']]]}
     verdict, critique=mind.pick('critique',{'verdict':3},context,env,today,evidence=None if model_evidence is None else model_evidence['critique'],**kw)
-    if verdict:
+    if verdict is not None:
         if verdict['verdict']==1: choices['dream']=(choices['dream']+1)%bounds['dream']
         if verdict['verdict']==2: choices['cat']=(choices['cat']+1)%bounds['cat']
+        if model_evidence is not None: model_evidence['critique'][-1]['result']='valid_used'
     mode='mind_assisted' if first is not None and verdict is not None else ('mind_partial' if first is not None or verdict is not None else 'deterministic')
     return choices,mode,story,critique
 
 
 def run(store, kill, *, now, slot=None, pulse=False, offline=False, model=False, env=None,
-        feed_transport=None, model_transport=None):
+        feed_transport=None, model_transport=None, live_model_transport=False):
     if paused(kill): return {'status':'paused'}
     if now.tzinfo is None or (pulse and slot is not None) or (not pulse and slot not in world.SLOTS):
         raise ValueError('invalid event')
@@ -113,7 +116,8 @@ def run(store, kill, *, now, slot=None, pulse=False, offline=False, model=False,
         else:
             n=d['total']+1
             choices,mode,story,critique=editor(n,model=model and not offline,env={} if env is None else env,
-                        today=local.date(),transport=model_transport,model_evidence=model_evidence)
+                        today=local.date(),transport=model_transport,model_evidence=model_evidence,
+                        live_model_transport=live_model_transport)
             d['total']=n
             d['episodes']=(d['episodes']+[{'id':event,'n':n,'choices':choices,'mode':mode}])[-state.MAX_EPISODES:]
             d['runs']=(d['runs']+[{'id':event,'n':n,'utc':stamp,'mode':mode,'story':story,'critique':critique,'sources':statuses}])[-state.MAX_RUNS:]
@@ -138,7 +142,7 @@ def main():
     stage=sub.add_parser('stage'); stage.add_argument('target',type=Path)
     for name in ('wake','heartbeat'):
         cmd=sub.add_parser(name); cmd.add_argument('--offline',action='store_true');cmd.add_argument('--kill',type=Path,default=state.ROOT/'KILL_SWITCH')
-        if name=='wake': cmd.add_argument('--slot',choices=world.SLOTS,required=True); cmd.add_argument('--scheduled-model',action='store_true')
+        if name=='wake': cmd.add_argument('--slot',choices=world.SLOTS,required=True)
     a=parser.parse_args()
     if a.cmd=='scheduled-slot': print(scheduled_slot(a.hour,datetime.now(timezone.utc),explain=a.explain) or 'skipped'); return
     if a.cmd in ('work-check', 'work-run', 'work-prune'):
@@ -152,7 +156,7 @@ def main():
         return
     if a.cmd=='init': site.publish(a.store,state.load(a.store)); return
     if a.cmd=='stage': site.stage(a.store,a.target); return
-    out=run(a.store,a.kill,now=datetime.now(timezone.utc),slot=getattr(a,'slot',None),pulse=a.cmd=='heartbeat',offline=a.offline, model=getattr(a,'scheduled_model',False),env=os.environ)
+    out=run(a.store,a.kill,now=datetime.now(timezone.utc),slot=getattr(a,'slot',None),pulse=a.cmd=='heartbeat',offline=a.offline)
     print(json.dumps(out,ensure_ascii=False,sort_keys=True))
 
 
