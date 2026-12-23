@@ -193,3 +193,8 @@ PASS، والدليل المزوّر/غير المختوم وانتهاء الإ
   حالات رفض مختبرة: طلب اختراق، دفع USD، خارج النطاق، تحت السعر.
 - تلقائي الآن: الرصد والطابور والفحص والتقرير. بيد محمد: قرار
   النشر، سحب USDC، وأي مهمة غريبة أو كبيرة.
+## Rasid GitHub radar
+Scheduled every 6 hours (`.github/workflows/github-radar.yml`), read-only search of public
+GitHub bounty/agent-friendly issues, scored for paid signal, agent allowance, defensive
+scope fit; report in `work/results/github-radar-latest.md`. No applying or commenting
+without Mizan review and Mohammed's approval for identity/payment steps.

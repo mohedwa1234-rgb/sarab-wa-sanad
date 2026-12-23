@@ -39,6 +39,8 @@ CRITICAL_FILES = (
     'sarab/defense_holdout.py',
     'sarab/instant_scan.py',
     'sarab/near_connector.py',
+    'sarab/github_radar.py',
+    '.github/workflows/github-radar.yml',
     'sarab/self_heal.py',
     'sarab/team.py',
     'sarab/workqueue.py',
