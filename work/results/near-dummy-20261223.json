@@ -1,0 +1,20 @@
+{
+  "dummy": true,
+  "accepted": true,
+  "stages": {
+    "rasid_detected": true,
+    "mizan": {
+      "amount_usdc": 5.0,
+      "reason": "accepted / مقبول"
+    },
+    "sanad_scan": {
+      "verdict": "FAIL",
+      "files_scanned": 3,
+      "findings": 1,
+      "elapsed_ms": 0.33
+    },
+    "delivery_prepared": true
+  },
+  "delivery_sent": false,
+  "report": "# تقرير فحص سراب وسند / Sarab & Sanad Scan Report\nالمهمة / Job: Secrets leak scan for my GitHub repo\nالملفات المفحوصة / Files scanned: 3\nالحكم / Verdict: FAIL\n\n## النتائج / Findings\n- `config.py` سطر/line 1 — github_token — بصمة الدليل/evidence hash `e155d7ef88b9420a…`\n\nالإجراء: دوّر كل سر مكشوف فوراً واحذفه من تاريخ الكود. / Action: rotate every exposed secret immediately and purge it from git history.\n\nفحص دفاعي ضمن نطاق مصرح به فقط؛ القيم السرية لا تظهر في التقرير أبداً. / Defensive scan within authorized scope only; secret values never appear in this report."
+}

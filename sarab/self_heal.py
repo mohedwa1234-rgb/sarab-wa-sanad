@@ -38,6 +38,7 @@ CRITICAL_FILES = (
     'sarab/defense_practical.py',
     'sarab/defense_holdout.py',
     'sarab/instant_scan.py',
+    'sarab/near_connector.py',
     'sarab/self_heal.py',
     'sarab/team.py',
     'sarab/workqueue.py',
@@ -49,6 +50,7 @@ CRITICAL_FILES = (
     '.github/workflows/work.yml',
     '.github/workflows/wake.yml',
     '.github/workflows/check.yml',
+    '.github/workflows/near-monitor.yml',
 )
 
 STANDARDS = {
