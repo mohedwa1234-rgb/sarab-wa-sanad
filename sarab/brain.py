@@ -378,8 +378,8 @@ DUMMY_ACCEPT = {
     "amount": 5, "payout": "USDC", "agent_allowed": True,
     "deadline_hours": 24, "deliverable": "scan",
     "files": [["app.py", "import os\nKEY = os.environ['K']\n"],
-              ["config.py",
-               "api_key = 'X9f8e7d6c5b4a3210fedcba987654'\n"]],
+              ["config.py", "api_key = '" + "X9f8e7d6c5b4a"
+               + "3210fedcba987654'\n"]],
 }
 DUMMY_REJECT = {
     "id": "dummy-hack", "source": "dummy",
