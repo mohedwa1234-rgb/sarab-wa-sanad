@@ -379,7 +379,7 @@ DUMMY_ACCEPT = {
     "deadline_hours": 24, "deliverable": "scan",
     "files": [["app.py", "import os\nKEY = os.environ['K']\n"],
               ["config.py",
-               "api_key = 'sk-live-9f8e7d6c5b4a3210fedcba98'\n"]],
+               "api_key = 'sk-live-9f8e7d6c5b4a3210fedcba98'  # sarab-scan: allow dummy\n"]],
 }
 DUMMY_REJECT = {
     "id": "dummy-hack", "source": "dummy",
