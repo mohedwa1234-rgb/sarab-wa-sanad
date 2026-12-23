@@ -59,9 +59,9 @@ class DummyPipelineTest(unittest.TestCase):
             self.assertIsNone(r["delivery"])
             self.assertIn(needle, r["stages"]["mizan"]["reason"])
 
-    def test_mizan_caps_at_30(self):
+    def test_mizan_caps_at_200(self):
         amount, _ = mizan_decide({**JOB, "budgetAmount": 500})
-        self.assertEqual(amount, 30.0)
+        self.assertEqual(amount, 200.0)
 
 
 def _client(rows=None, status=200):

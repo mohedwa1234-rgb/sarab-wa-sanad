@@ -73,11 +73,21 @@ DEFENSE = {
 }
 
 OFFERS = {
+    "full_scan_usdc": 15,
     "near_secrets_scan_usdc": 5,
-    "near_protection_monthly_usdc": 30,
-    "protection_ladder": (30, 45, 60, "80-100"),
-    "ladder_rule": "$30 first 5 clients, then $45, $60, $80-100 "
-                   "as ratings accumulate; never below floor",
+    "near_scan_rule": "full scan value 15 USDC; NEAR launch 5 USDC "
+                      "until further notice, first reviews only; "
+                      "5 is never a company price",
+    "protection_monthly_official_usdc": 200,
+    "protection_monthly_launch_usdc": 90,
+    "protection_rule": "monthly protection official 200 USDC/month; "
+                       "launch 90 USDC/month for first five clients "
+                       "only, then back to 200; no $30 ladder",
+    "referral_commission_pct": 30,
+    "referral_rule": "30% permanent while referred client stays "
+                     "subscribed, no time limit; 27/month at 90, "
+                     "60/month at 200; self-referral prohibited, "
+                     "first commission held for review",
     "near_fee_pct": 5,
     "quote_every_task": True,
     "payout": "USDC receive-only; withdrawal is Mohammed's own step",
@@ -89,7 +99,7 @@ OFFERS = {
     "first_subscription_funds": "always-on hosting (~$7/month) "
                                 "before promising frequent checks",
     "price_floor_usdc": 5,
-    "price_cap_usdc": 30,
+    "price_cap_usdc": 200,
 }
 
 DESIGN = {
