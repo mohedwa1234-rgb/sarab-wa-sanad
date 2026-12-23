@@ -41,6 +41,7 @@ CRITICAL_FILES = (
     'sarab/near_connector.py',
     'sarab/github_radar.py',
     'sarab/referral.py',
+    'sarab/access_keys.py',
     '.github/workflows/github-radar.yml',
     'sarab/self_heal.py',
     'sarab/team.py',

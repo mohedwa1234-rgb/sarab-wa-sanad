@@ -7,3 +7,5 @@ __pycache__/
 private/
 .site/
 *.tar.gz
+work/access_keys.json
+work/access_keys.json.lock
