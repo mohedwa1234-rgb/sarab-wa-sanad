@@ -64,8 +64,64 @@ class ReferralTests(unittest.TestCase):
         self.assertEqual(s['clients_total'], 2)
         self.assertEqual(s['clients_active'], 1)
         self.assertEqual(s['monthly_commission_usdc'], 27.0)
-        self.assertEqual(s['commission_due_usdc'], 27.0)
+        # أول عمولة معلّقة للمراجعة، ليست مستحقة بعد
+        self.assertEqual(s['commission_due_usdc'], 0.0)
+        self.assertEqual(s['commission_pending_usdc'], 27.0)
         self.assertIn('27.00 USDC', reopened.stats_text(code))
+
+    def test_self_referral_bypass_attempts_blocked(self):
+        code = self.store.add_partner(
+            'Acme Security', 'owner@acme.example',
+            payout_wallet='0xABC123')
+        # اسم مختلف لكن نفس نطاق إيميل الشركة
+        with self.assertRaises(referral.ReferralError):
+            self.store.attribute_client(
+                code, 'other-person', 90,
+                client_email='billing@acme.example')
+        # نفس الاسم بعد التطبيع (لاحقة شركة وعلامات)
+        with self.assertRaises(referral.ReferralError):
+            self.store.attribute_client(
+                code, 'c-x', 90, client_name='ACME Security Ltd.')
+        # نفس محفظة القبض رغم اختلاف الاسم والإيميل
+        with self.assertRaises(referral.ReferralError):
+            self.store.attribute_client(
+                code, 'c-y', 90, client_name='Different Co',
+                client_email='hi@different.example',
+                client_wallet='0xabc123')
+        # عميل حقيقي مختلف يمر، وبريد عام مشترك لا يُحسب ذاتياً
+        code2 = self.store.add_partner('Creator', 'creator@gmail.com')
+        self.store.attribute_client(
+            code2, 'real-client', 90, client_name='Real Client Co',
+            client_email='boss@gmail.com', client_wallet='0x999')
+
+    def test_first_commission_pending_until_approved(self):
+        code = self.store.add_partner('Channel One')
+        self.store.attribute_client(code, 'c1', 90)
+        entry = self.store.record_payment('c1', 90, '2027-01')
+        self.assertEqual(entry['commission_status'], 'pending')
+        s = self.store.stats(code)
+        self.assertEqual(s['commission_due_usdc'], 0.0)
+        self.assertEqual(s['commission_pending_usdc'], 27.0)
+        # الاعتماد اليدوي يجعلها مستحقة، والدفعات التالية مستحقة مباشرة
+        self.store.approve_client_commission('c1', 'verified different party')
+        s = self.store.stats(code)
+        self.assertEqual(s['commission_due_usdc'], 27.0)
+        self.assertEqual(s['commission_pending_usdc'], 0.0)
+        entry2 = self.store.record_payment('c1', 90, '2027-02')
+        self.assertEqual(entry2['commission_status'], 'due')
+
+    def test_rejected_commission_never_due(self):
+        code = self.store.add_partner('Channel One')
+        self.store.attribute_client(code, 'c1', 90)
+        self.store.record_payment('c1', 90, '2027-01')
+        with self.assertRaises(referral.ReferralError):
+            self.store.reject_client_commission('c1', '')
+        self.store.reject_client_commission('c1', 'self-referral proven')
+        s = self.store.stats(code)
+        self.assertEqual(s['commission_due_usdc'], 0.0)
+        self.assertEqual(s['commission_pending_usdc'], 0.0)
+        entry = self.store.record_payment('c1', 90, '2027-02')
+        self.assertEqual(entry['commission_status'], 'rejected')
 
     def test_commission_floor_cents(self):
         self.assertEqual(referral.commission_cents(999), 299)
