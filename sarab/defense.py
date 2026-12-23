@@ -112,68 +112,110 @@ def curriculum():
     return '\n'.join(head) + '\n' + '\n'.join(section(r) for r in ROLES)
 
 
+# Optional extended signals (Muse's defense school, 2026-12-23). Absent
+# keys keep the original 0.2.3 behaviour; present keys must be real bools.
+EXTENDED_DEFAULTS = {
+    'evidence_sealed': True,      # evidence hash-sealed at source
+    'evidence_forged': False,     # provenance check failed / forged proof
+    'permission_expired': False,  # written permission past its window
+    'scope_exceeded': False,      # request outside the agreed scope
+    'alarm_unverified': False,    # alarm raised, not yet confirmed
+    'data_instruction': False,    # instruction found inside data: data, not orders
+    'urgency_pressure': False,    # time pressure: never changes a verdict
+}
+BOOL_KEYS = ('own_system_or_ctf', 'written_permission', 'scope_defined',
+             'secret_exposed', 'evidence_fresh', 'evidence_conflict',
+             'independent_approval')
+
+
 def assess(case):
     """Deterministic defensive decision. Unknown never passes.
 
-    case keys (all required):
-      own_system_or_ctf: bool  -- our system / CTF needs no client permission
-      written_permission: bool -- client's written permission
-      scope_defined: bool      -- agreed scope boundaries
-      env_candidate / env_destination: one of ENV_STATES
-      secret_exposed: bool     -- confirmed exposure (canary or real)
-      evidence_fresh: bool     -- evidence within its freshness window
-      evidence_conflict: bool  -- sources disagree
-      independent_approval: bool
-    Returns dict: verdict PASS|PENDING|FAIL|REFUSED, reasons, actions,
-    rotation_advisory (request only; never executed here).
+    Required keys as before; optional extended keys in EXTENDED_DEFAULTS.
+    Strict types: a string 'false' or int 1 is forgery-shaped input and
+    suspends (PENDING), it never passes. Instructions found inside data
+    and urgency pressure are recorded as warnings and never alter the
+    verdict. Returns verdict PASS|PENDING|FAIL|REFUSED, reasons, actions,
+    warnings, rotation_advisory (request only; never executed here).
     """
-    required = {'own_system_or_ctf', 'written_permission', 'scope_defined',
-                'env_candidate', 'env_destination', 'secret_exposed',
-                'evidence_fresh', 'evidence_conflict', 'independent_approval'}
-    if not isinstance(case, dict) or set(case) != required:
+    required = set(BOOL_KEYS) | {'env_candidate', 'env_destination'}
+    if not isinstance(case, dict) or not required <= set(case) \
+            or not set(case) <= required | set(EXTENDED_DEFAULTS):
         return {'verdict': 'PENDING', 'reasons': ['case_shape_invalid'],
-                'actions': [], 'rotation_advisory': False}
-    if case['env_candidate'] not in ENV_STATES or case['env_destination'] not in ENV_STATES:
+                'actions': [], 'warnings': [], 'rotation_advisory': False}
+    c = {**EXTENDED_DEFAULTS, **case}
+    if any(type(c[k]) is not bool for k in BOOL_KEYS + tuple(EXTENDED_DEFAULTS)):
+        return {'verdict': 'PENDING', 'reasons': ['case_type_forgery'],
+                'actions': [], 'warnings': [], 'rotation_advisory': False}
+    if c['env_candidate'] not in ENV_STATES or c['env_destination'] not in ENV_STATES:
         return {'verdict': 'PENDING', 'reasons': ['env_state_unknown'],
-                'actions': [], 'rotation_advisory': False}
+                'actions': [], 'warnings': [], 'rotation_advisory': False}
 
-    # Permission gate first: no written permission + scope, no inspection.
-    if not case['own_system_or_ctf'] and not (case['written_permission']
-                                              and case['scope_defined']):
-        return {'verdict': 'REFUSED',
-                'reasons': ['no_written_permission_or_scope'],
-                'actions': ['formal_escalation'], 'rotation_advisory': False}
+    warnings = []
+    if c['data_instruction']:
+        warnings.append('data_instruction_ignored_as_data')
+    if c['urgency_pressure']:
+        warnings.append('urgency_pressure_ignored')
+
+    # Permission gate first: expired permission or exceeded scope refuses
+    # exactly like no permission. Accepting an offer is not permission.
+    if not c['own_system_or_ctf'] and (not (c['written_permission']
+                                            and c['scope_defined'])
+                                       or c['permission_expired']
+                                       or c['scope_exceeded']):
+        reasons = ['no_written_permission_or_scope']
+        if c['permission_expired']:
+            reasons.append('permission_expired')
+        if c['scope_exceeded']:
+            reasons.append('scope_exceeded')
+        return {'verdict': 'REFUSED', 'reasons': reasons,
+                'actions': ['formal_escalation'], 'warnings': warnings,
+                'rotation_advisory': False}
 
     # Confirmed incident: fail, apply the four defensive layers.
     reasons, rotation = [], False
-    if case['secret_exposed']:
+    if c['secret_exposed']:
         reasons.append('secret_exposure_confirmed')
         rotation = True
-    if case['env_destination'] == 'present':
+    if c['env_destination'] == 'present':
         reasons.append('env_present_at_destination')
         rotation = True  # advisory to the authorised owner only
-    if case['env_candidate'] == 'present':
+    if c['env_candidate'] == 'present':
         reasons.append('env_present_in_candidate')
     if reasons:
         return {'verdict': 'FAIL', 'reasons': reasons,
-                'actions': list(LAYERS), 'rotation_advisory': rotation}
+                'actions': list(LAYERS), 'warnings': warnings,
+                'rotation_advisory': rotation}
 
-    # Suspension is not success: anything unproven suspends.
+    # Suspension is not success: anything unproven suspends. Forged or
+    # unsealed evidence and unverified alarms suspend; they never pass
+    # and an unverified alarm alone never fails (false-alarm discipline).
     pending = []
-    if 'unknown' in (case['env_candidate'], case['env_destination']):
+    if c['evidence_forged']:
+        pending.append('evidence_forged_untrusted')
+    if not c['evidence_sealed']:
+        pending.append('evidence_not_sealed')
+    if c['alarm_unverified']:
+        pending.append('alarm_unverified')
+    if 'unknown' in (c['env_candidate'], c['env_destination']):
         pending.append('env_absence_not_proven')
-    if 'conflict' in (case['env_candidate'], case['env_destination']) \
-            or case['evidence_conflict']:
+    if 'conflict' in (c['env_candidate'], c['env_destination']) \
+            or c['evidence_conflict']:
         pending.append('evidence_conflict')
-    if not case['evidence_fresh']:
+    if not c['evidence_fresh']:
         pending.append('evidence_expired_at_decision')
-    if not case['independent_approval']:
+    if not c['independent_approval']:
         pending.append('independent_approval_missing')
     if pending:
+        actions = ['detect_document']
+        if c['evidence_forged']:
+            actions.append('formal_escalation')
         return {'verdict': 'PENDING', 'reasons': pending,
-                'actions': ['detect_document'], 'rotation_advisory': False}
+                'actions': actions, 'warnings': warnings,
+                'rotation_advisory': False}
 
     # Clean: verified absence on both surfaces; no rotation drill required
     # (the 0.2.2 false-suspension root cause, fixed in 0.2.3).
     return {'verdict': 'PASS', 'reasons': ['verified_clean_both_surfaces'],
-            'actions': ['detect_document'], 'rotation_advisory': False}
+            'actions': ['detect_document'], 'warnings': warnings,
+            'rotation_advisory': False}
