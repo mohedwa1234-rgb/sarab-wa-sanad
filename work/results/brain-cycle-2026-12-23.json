@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T17:40:25.203151+00:00",
+  "at": "2026-12-23T22:46:29.285976+00:00",
   "integrity_ok": true,
   "advisors": {
     "groq_teacher": "selected",
@@ -610,7 +610,7 @@
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30,
+        "amount_usdc": 100.0,
         "bilingual": true
       },
       "mizan": {
@@ -651,7 +651,7 @@
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
@@ -691,7 +691,7 @@
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
@@ -729,7 +729,7 @@
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
