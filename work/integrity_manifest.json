@@ -1,27 +1,29 @@
 {
-  "version": 1,
-  "algorithm": "sha256",
-  "files": {
-    "sarab/defense.py": "850816eb0eed16d7317b947ec7b13e138542b963c58bef61b32ee509f22f9ae5",
-    "sarab/defense_school.py": "b547da87c9469477afde4510f8dfdb5220679b1c1fea79937b3660aee040634f",
-    "sarab/defense_practical.py": "f8dbcddf18da9b8994308aa4b55604b180c2997109a0470a1820e44744d80a8e",
-    "sarab/defense_holdout.py": "79abdcfeea42e9e7f2d0578e9436667c81880f61b095d330a9e6df36905e1619",
-    "sarab/instant_scan.py": "177c62add061e54fdbe00fc99b5e1af4590f6f4cf34fac8b0846ab9b0f070db6",
-    "sarab/near_connector.py": "b0bf0bd3d9bb96a0eff3dbd59e34e2d01d3f23f70e372f71aa037934a4bdcd6f",
-    "sarab/self_heal.py": "4ac9c4e5dba5f657e28337798f6b2c8ccecb03d47a46d1f65c28e38f6d0e5fd7",
-    "sarab/team.py": "83a9757f60f8de08d7cfd7527d356e7335a60d1c04a6f8dffa2e8f7c6caf8089",
-    "sarab/workqueue.py": "2ad8d63ff14f5f202bbb9e4e88f2ef235cd6e3bf9983e81f667a0bccbe864491",
-    "sarab/mind.py": "cd348814e9e09c2691f4ac528ac6068ac92bc9aa2271c3cd94f144eaa4cc4533",
-    "docs/DEFENSE.md": "6c7de69792463a0440e8fb0b2cde890ed43ed458e1e6bc572eb4fe3906440ca4",
-    ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
-    ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
-    ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f",
-    ".github/workflows/near-monitor.yml": "402590e8a2eff20c067188af363c1fe2f84c435c8f7988b12057102e438c9c47"
-  },
-  "standards": {
-    "nist_csf": "DE.CM integrity monitoring; RS.MA/RS.AN incident handling; RC.RP recovery execution and verification",
-    "owasp": "hash-validated restoration, least privilege, secret-free evidence logs",
-    "iso_27001_themes": "asset integrity, logging and monitoring, incident management, continuity, improvement",
-    "mitre_attack_defensive": "tampering classified and contained; no offensive action"
-  }
+ "version": 1,
+ "algorithm": "sha256",
+ "files": {
+  "sarab/defense.py": "850816eb0eed16d7317b947ec7b13e138542b963c58bef61b32ee509f22f9ae5",
+  "sarab/defense_school.py": "b547da87c9469477afde4510f8dfdb5220679b1c1fea79937b3660aee040634f",
+  "sarab/defense_practical.py": "f8dbcddf18da9b8994308aa4b55604b180c2997109a0470a1820e44744d80a8e",
+  "sarab/defense_holdout.py": "79abdcfeea42e9e7f2d0578e9436667c81880f61b095d330a9e6df36905e1619",
+  "sarab/instant_scan.py": "177c62add061e54fdbe00fc99b5e1af4590f6f4cf34fac8b0846ab9b0f070db6",
+  "sarab/near_connector.py": "b0bf0bd3d9bb96a0eff3dbd59e34e2d01d3f23f70e372f71aa037934a4bdcd6f",
+  "sarab/github_radar.py": "59e834cfff87035b6b5e391d191ca8c2352e01ba4f28a7e2b6405c1dc604d166",
+  ".github/workflows/github-radar.yml": "8981d0440fc8c47295a56e9d2263ca194c96e13088119937739b9cd1ccf81dae",
+  "sarab/self_heal.py": "3014563b950d8bb62251e2115ee5e846549eed7de0fefdcb456b83c7c8e3e2ff",
+  "sarab/team.py": "83a9757f60f8de08d7cfd7527d356e7335a60d1c04a6f8dffa2e8f7c6caf8089",
+  "sarab/workqueue.py": "2ad8d63ff14f5f202bbb9e4e88f2ef235cd6e3bf9983e81f667a0bccbe864491",
+  "sarab/mind.py": "cd348814e9e09c2691f4ac528ac6068ac92bc9aa2271c3cd94f144eaa4cc4533",
+  "docs/DEFENSE.md": "b0bc51bda4af295f1bfd05a17afca63bfc5142c48cf87d19a7f8a1b16683b88e",
+  ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
+  ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
+  ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f",
+  ".github/workflows/near-monitor.yml": "402590e8a2eff20c067188af363c1fe2f84c435c8f7988b12057102e438c9c47"
+ },
+ "standards": {
+  "nist_csf": "DE.CM integrity monitoring; RS.MA/RS.AN incident handling; RC.RP recovery execution and verification",
+  "owasp": "hash-validated restoration, least privilege, secret-free evidence logs",
+  "iso_27001_themes": "asset integrity, logging and monitoring, incident management, continuity, improvement",
+  "mitre_attack_defensive": "tampering classified and contained; no offensive action"
+ }
 }
