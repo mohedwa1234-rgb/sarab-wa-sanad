@@ -6,20 +6,21 @@ Roles: Groq is the primary worker for repetitive work and drafts (the
 primary is disabled, out of quota, or returns an invalid answer, the
 secondary is tried once. No retries, no secrets in code or logs.
 """
-from . import gemini, groq
+from . import gemini, groq, supervisor
 from .network import read
 
 PROVIDERS = {'groq': groq.pick, 'gemini': gemini.pick}
 # task -> (primary, fallback)
-ROUTES = {'story': ('groq', 'gemini'), 'critique': ('gemini', 'groq')}
+ROUTES = {'story': ('groq', 'gemini'), 'critique': ('gemini', 'groq')}  # evidence tasks; supervisor.ROUTES adds teach/hard/supervise/research/mizan/review
+GEMINI_TASK = {'teach':'story','hard':'story','supervise':'story','story':'story','research':'critique','mizan':'critique','review':'critique','critique':'critique'}
 
 
 def pick(task, bounds, fictional_options, env, now, transport=read, *, evidence=None, live=False):
-    if task not in ROUTES:
+    if task not in supervisor.ROUTES:
         return None, 'disabled_or_review_expired'
     last_status = 'disabled_or_review_expired'
-    for name in ROUTES[task]:
-        model = (gemini.MODELS[task] if name == 'gemini' else
+    for name in supervisor.ROUTES[task]:
+        model = (gemini.MODELS[GEMINI_TASK[task]] if name == 'gemini' else
                  'configured_override' if env.get('GROQ_MODEL') else groq.DEFAULT_MODEL)
         entry = {'provider': name, 'requested_model': model, 'result': 'disabled'}
         if evidence is not None:
@@ -35,7 +36,7 @@ def pick(task, bounds, fictional_options, env, now, transport=read, *, evidence=
             entry['result'] = 'response_rejected'
             return raw
 
-        answer, status = PROVIDERS[name](task, bounds, fictional_options, env, now,
+        answer, status = PROVIDERS[name](GEMINI_TASK[task] if name=='gemini' else task, bounds, fictional_options, env, now,
                                          transport=observe)
         if answer is not None:
             entry['result'] = 'response_valid'
