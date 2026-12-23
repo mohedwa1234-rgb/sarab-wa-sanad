@@ -1,26 +1,26 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-23 17:35 UTC · Scanned: 136 · Qualified: 47 · New: 0
+Last run: 2026-12-23 23:15 UTC · Scanned: 113 · Qualified: 48 · New: 38
 
-- [80] [[Bounty] Test whether agents can combine payment inputs - Transaction and wallet SDK evaluation](https://github.com/alwaystrueio/devx-bounties/issues/26) — paid signal, agents explicitly allowed, low competition
-- [80] [[Bounty] Test whether agents can adapt a spending rule - Validator tooling evaluation](https://github.com/alwaystrueio/devx-bounties/issues/25) — paid signal, agents explicitly allowed, low competition
-- [80] [[Bounty] Walkthrough Lane: Videos & X Threads: Two agents, one memory (claim #23)](https://github.com/thervee/memoria/issues/26) — paid signal, agents explicitly allowed, low competition
-- [70] [[Bounty] Detect outdated examples after a release - Docs Drift](https://github.com/alwaystrueio/devx-bounties/issues/23) — paid signal, scope fit, low competition
-- [70] [[Bounty] Build and test an owner-only spending validator - OpShin](https://github.com/alwaystrueio/devx-bounties/issues/13) — paid signal, scope fit, low competition
-- [70] [[BOUNTY] Suggestion #1384](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483) — paid signal, scope fit, low competition
-- [70] [[options] Suggest the closest option for a mistyped name](https://github.com/decentralpark1/optgrove/issues/8) — paid signal, scope fit, low competition
-- [70] [[options] Accept unique prefixes of long option names](https://github.com/decentralpark1/optgrove/issues/7) — paid signal, scope fit, low competition
-- [70] [[options] Read option defaults from environment variables](https://github.com/decentralpark1/optgrove/issues/6) — paid signal, scope fit, low competition
-- [70] [[options] Restrict an option to a set of choices](https://github.com/decentralpark1/optgrove/issues/5) — paid signal, scope fit, low competition
-- [70] [[options] Convert option values with `type`](https://github.com/decentralpark1/optgrove/issues/4) — paid signal, scope fit, low competition
-- [70] [[options] Flags that can be turned off with `--no-`](https://github.com/decentralpark1/optgrove/issues/3) — paid signal, scope fit, low competition
-- [70] [[options] Short options written together](https://github.com/decentralpark1/optgrove/issues/2) — paid signal, scope fit, low competition
-- [70] [[options] Options that can be given more than once](https://github.com/decentralpark1/optgrove/issues/1) — paid signal, scope fit, low competition
-- [70] [[Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100](https://github.com/urllib3/urllib3/issues/5486) — paid signal, scope fit, low competition
-- [70] [[BOUNTY][Docs] Simplified Chinese (zh-CN) Lighter Agent Wallet setup guide (docs/getting-started/lighter-agent-wallet.zh-CN.md) — US$50 proposal](https://github.com/NoFxAiOS/nofx/issues/1737) — paid signal, scope fit, low competition
-- [70] [[BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — $50 proposal](https://github.com/liana-banyan/librarian-mcp/issues/61) — paid signal, scope fit, low competition
-- [70] [[Bounty Proposal][Content] Simplified Chinese (zh-CN) bounty guide: What are Bounties + How to Claim — 50 USDC](https://github.com/Arrow-air/website/issues/271) — paid signal, scope fit, low competition
-- [70] [[Bounty] Framework Starter Integration — Claim](https://github.com/thervee/memoria/issues/25) — paid signal, scope fit, low competition
-- [70] [🎯 Bounty Alert: 18 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/222) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $50] bondprobe/bondprobe#72 — [Bounty proposal] Spanish README (README.es.md) — 50 USDC](https://github.com/digitopia376-sketch/bounty-board/issues/104) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $75] vivirony955/ShopVerse#45 — Bounty proposal: Vietnam region pack (`shopverse-vietnam`) — VAT TaxStrategy, VN](https://github.com/digitopia376-sketch/bounty-board/issues/103) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $50] MiniMax-AI/minimax-code#743 — [BOUNTY][Docs] French README (README_FR.md) — $50 proposal](https://github.com/digitopia376-sketch/bounty-board/issues/102) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $75] vivirony955/ShopVerse#44 — Bounty proposal: Thailand region pack (`shopverse-thailand`) — VAT TaxStrategy, ](https://github.com/digitopia376-sketch/bounty-board/issues/101) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 — [BOUNTY][Docs] Arabic (ar) README (RE](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 — [BOUNTY][Docs] 日本語](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty proposal] Simplified Chinese READM](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4545) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4538) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack (`shopverse-id`) — PPN TaxStrategy, IDR f](https://github.com/digitopia376-sketch/bounty-board/issues/98) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal](https://github.com/digitopia376-sketch/bounty-board/issues/97) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation guide: Guardian policies and VC issuance ](https://github.com/digitopia376-sketch/bounty-board/issues/96) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
