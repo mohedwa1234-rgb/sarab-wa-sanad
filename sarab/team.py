@@ -5,7 +5,7 @@ needs (never all three by default), so the free Gemini quota is spent only
 on real work at deep wakes. Mizan always has the last word before anything
 is presented as done.
 """
-from . import defense
+from . import defense, defense_school
 
 TEAM = (
     {
@@ -17,7 +17,8 @@ TEAM = (
         'when': 'عند فحص فرص جديدة أو تقييم أهلية طلب',
         'keywords': ('فرص', 'فرصة', 'رادار', 'أهلية', 'منحة', 'مسابقة',
                      'opportunit', 'grant', 'bounty', 'eligib',
-                     'أمن', 'دفاع', 'تسريب', 'كناري', 'security', 'defense', 'secret'),
+                     'أمن', 'دفاع', 'تسريب', 'كناري', 'حقن', 'تضليل', 'مدرسة الدفاع',
+                     'security', 'defense', 'secret', 'injection'),
         'checklist': (
             'تحقق من الفرصة وقواعدها من المصدر الأصلي، لا من العنوان.',
             'افحص الأهلية: بلد، عمر، نوع كيان، موعد نهائي، وشرط AI agents.',
@@ -109,6 +110,7 @@ def formal_section(member):
              f"- التسليم الرسمي: {name} بحقول: {'، '.join(fields)}"]
     lines += [f"{i}. {c}" for i, c in enumerate(member['checklist'], 1)]
     lines.append(defense.section(member['id']).rstrip())
+    lines.append(defense_school.section(member['id']).rstrip())
     if member['id'] == 'mizan':
         lines.append(f"- حق الرفض: يرفض ويرجع الشغل لمرحلة مسماة بأسباب مكتوبة، "
                      f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة ويقرر ميزان إغلاقها.")
