@@ -43,6 +43,8 @@ CRITICAL_FILES = (
     '.github/workflows/github-radar.yml',
     'sarab/self_heal.py',
     'sarab/team.py',
+    'sarab/brain.py',
+    'sarab/knowledge.py',
     'sarab/workqueue.py',
     'sarab/mind.py',
     'docs/DEFENSE.md',
@@ -52,6 +54,7 @@ CRITICAL_FILES = (
     '.github/workflows/work.yml',
     '.github/workflows/wake.yml',
     '.github/workflows/check.yml',
+    '.github/workflows/brain.yml',
     '.github/workflows/near-monitor.yml',
 )
 
