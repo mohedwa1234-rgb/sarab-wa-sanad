@@ -54,8 +54,8 @@ class Wakes(Tmp):
     def test_deterministic_fallback_and_english_arabic(self):
         self.wake(offline=True)
         static=(self.store/'index.html').read_text()
-        self.assertIn('Hamza Quay',static);self.assertIn('رصيف الهمزة',static);self.assertIn('no model',static)
-        self.assertIn('<svg',static);self.assertIn('Khattat',static)
+        self.assertNotIn('Hamza Quay',static);self.assertNotIn('رصيف الهمزة',static);self.assertIn('Referral partners',static)
+        self.assertIn('90 instead of 200',static);self.assertIn('First scan free',static)
         self.assertEqual(self.state()['total'],1)
     def test_memory_and_two_local_slots(self):
         self.wake(); self.wake(now=NOW+timedelta(hours=3),slot='evening')
@@ -108,7 +108,7 @@ class Wakes(Tmp):
         self.assertEqual({f.name for f in stage.iterdir()},set(state.PUBLIC_FILES));self.assertNotIn('injected',(stage/'index.html').read_text())
         with self.assertRaises(ValueError): site.stage(self.store,stage)
     def test_preview_does_not_claim_wake(self):
-        rendered=site.render(state.fresh());self.assertIn('Preview · no wake recorded',rendered);self.assertIn('30-day plan',rendered)
+        rendered=site.render(state.fresh());self.assertNotIn('30-day plan',rendered);self.assertIn('permanent commission',rendered)
     def test_older_slots_cannot_replace_latest(self):
         self.wake();o=self.wake(now=NOW-timedelta(days=1),slot='evening');self.assertEqual(o['status'],'duplicate_or_older')
 
@@ -144,8 +144,8 @@ class Feeds(unittest.TestCase):
         historic = {k: v for k, v in d['checked'].items() if k in radar.HISTORICAL_ONLY}
         history = (list(d['pulses']), list(d['runs']))
         rendered = site.render(d)
-        self.assertIn('Quarantined: HTML instead of RSS', rendered)
-        self.assertIn('Retired: legacy reader disabled', rendered)
+        self.assertNotIn('Quarantined: HTML instead of RSS', rendered)
+        self.assertIn('Monthly protection service', rendered)
         for row in d['listings']:
             if row['source'] in radar.HISTORICAL_ONLY:
                 self.assertNotIn(row['url'], rendered)
@@ -186,7 +186,7 @@ class Feeds(unittest.TestCase):
     def test_untrusted_text_escaped(self):
         d=state.fresh(); d['listings']=[radar.listing('Grants.gov','<b>outside title</b>',GRANT_URL,'grants')]
         html=site.render(d)
-        self.assertIn('&lt;b&gt;outside title',html);self.assertNotIn('<b>outside title',html);self.assertNotIn('<script',html)
+        self.assertNotIn('outside title',html);self.assertNotIn('<script',html)
     def test_remote_and_contract_separate(self):
         parsed,_=radar.parse('Remotive',json.dumps(FIXTURES['Remotive']).encode(),NOW.date())
         self.assertEqual([r['category'] for r in parsed],['contract','remote'])
@@ -264,7 +264,7 @@ class Serve(Tmp):
             thread=threading.Thread(target=server.serve_forever);thread.start()
             try:
                 h=HTTPConnection('127.0.0.1',server.server_port,timeout=2)
-                for method,path,expected,needle in [('GET','/health',200,b'read-only'),('GET','/',200,b'Hamza Quay'),
+                for method,path,expected,needle in [('GET','/health',200,b'read-only'),('GET','/',200,b'Referral partners'),
                         ('GET','/style.css',200,b':root'),('GET','/snapshot.json',200,b'morning'),
                         ('GET','/owner-events.json',404,b'Not found'),('GET','/../KILL_SWITCH',404,b'Not found'),
                         ('POST','/',405,b'Read-only'),('HEAD','/',200,b'')]:

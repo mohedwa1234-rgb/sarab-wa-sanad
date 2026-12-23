@@ -4,3 +4,5 @@
 @media(max-width:430px){.top nav span{display:none}.sectionhead{align-items:flex-start}.badge{flex-direction:column;align-items:flex-start}.dialogue li{grid-template-columns:60px 1fr}.hero figcaption{flex-wrap:wrap}.sources,.opps{grid-template-columns:1fr}}
 
 .button,.badge,.flag{flex-direction:column;align-items:flex-start}.scores strong{display:block;direction:ltr;text-align:start}.sources small{direction:ltr;text-align:left;unicode-bidi:isolate}input[readonly]{max-width:100%;padding:.5rem;border:1px solid var(--line);border-radius:5px;background:#0e1a2e;color:var(--gold)}
+
+.hero.sales{min-height:0;grid-template-columns:1fr;padding:64px 0 40px}.hero.sales .intro{max-width:760px}
