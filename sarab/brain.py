@@ -205,7 +205,7 @@ def mizan_judge(opp, scored, draft, returns=0):
                 "; ".join(problems)
         return "return", "; ".join(problems)
     return "accept", (f"score {scored['score']}/100, bilingual, "
-                      "price in ladder, honest positioning")
+                      "price within official cap, honest positioning")
 
 
 # ---------- سند execution ----------

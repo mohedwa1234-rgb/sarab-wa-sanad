@@ -30,7 +30,8 @@ AGENTS = ("scan", "sub")  # secrets-scan draft, monthly-protection draft
 TOKEN_ENV = {"scan": "NEAR_SARAB_SCAN_TOKEN", "sub": "NEAR_SARAB_SUB_TOKEN"}
 
 # ميزان rules (owner-approved 2026-12-22, unchanged): USDC only,
-# defensive in-scope work only, $5 floor, $30 cap, one bid per job,
+# defensive in-scope work only, $5 floor, $200 cap (official
+# monthly price; full scan value 15, NEAR launch 5), one bid per job,
 # no verification-gated jobs, no offensive scope ever.
 KEYWORDS = (
     "security", "secret", "leak", "credential", "api key", "token",
@@ -42,7 +43,7 @@ BLOCKED = (
     "bypass", "crack password", "ddos", "phishing",
 )
 PRICE_FLOOR = 5.0
-MAX_BID = 30.0
+MAX_BID = 200.0
 
 
 class NearError(Exception):
