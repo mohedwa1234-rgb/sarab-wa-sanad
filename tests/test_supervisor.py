@@ -9,7 +9,7 @@ class Supervisor(unittest.TestCase):
         self.assertEqual(supervisor.route('research'), ('gemini','groq'))
         self.assertEqual(supervisor.route('mizan'), ('gemini','groq'))
         self.assertEqual(supervisor.route('review'), ('gemini','groq'))
-        self.assertEqual(mind.ROUTES, supervisor.ROUTES)
+        self.assertEqual(set(mind.ROUTES), {'story','critique'})
     def test_log_and_limits(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'decisions.jsonl'
