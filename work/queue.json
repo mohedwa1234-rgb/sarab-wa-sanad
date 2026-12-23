@@ -47,6 +47,12 @@
       "title": "تطوير: رفع ذكاء الفريق بقياس خطأ متكرر واقتراح قاعدة تعلم واختبار جودة جديد",
       "status": "done",
       "created": "2026-12-20"
+    },
+    {
+      "id": "defense-training-practical-20261223",
+      "title": "تدريب دفاعي عملي: ادرسوا docs/DEFENSE.md وطبقوا defense.assess على كناري وهمي، تقرير بالأدلة لميزان، بلا NEAR",
+      "status": "pending",
+      "created": "2026-12-23"
     }
   ],
   "meta": {
