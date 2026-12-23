@@ -4,13 +4,12 @@
   "files": {
     "sarab/defense.py": "dc281af1954f3e7e0146af7a25f845a048063867f3b66c71ae766599b831590d",
     "sarab/defense_school.py": "b547da87c9469477afde4510f8dfdb5220679b1c1fea79937b3660aee040634f",
-    "sarab/self_heal.py": "7fb058c736698ab0e5cc86f02aaa193de74725cbcbdd26edf25965d1b57c3b57",
+    "sarab/defense_practical.py": "f8dbcddf18da9b8994308aa4b55604b180c2997109a0470a1820e44744d80a8e",
+    "sarab/self_heal.py": "f23e6a4824fe717413675dccb2d7dedc10807ad59c76b788eefbe2f2c2f51fdc",
     "sarab/team.py": "83a9757f60f8de08d7cfd7527d356e7335a60d1c04a6f8dffa2e8f7c6caf8089",
     "sarab/workqueue.py": "2ad8d63ff14f5f202bbb9e4e88f2ef235cd6e3bf9983e81f667a0bccbe864491",
     "sarab/mind.py": "8115e14aea71a98627a00fdbaf3bd59e9fe3fe4ac4c35bb897d12892bc08828a",
     "docs/DEFENSE.md": "0da8d791c68c0a055c4b3fb6ea6de97d9a4869db5a09d66abe5abe73756c743f",
-    "work/queue.json": "3a65c35335175de426c3448a653adbe6084b1ceadb32083b524c72a41899c30b",
-    "work/defense_ledger.jsonl": "c52a42225ee45dab462f905f4d3a0f759066a02df09215f021c36af6a9d31942",
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "3e82f716acd319ce01f9d4251dda8c8b3e2ed1320b9f29cf28d0b1e96f6d6c63",
     ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f"
