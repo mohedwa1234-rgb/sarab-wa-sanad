@@ -16,7 +16,7 @@
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
     ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f",
-    ".github/workflows/near-monitor.yml": "402590e8a2eff20c067188af363c1fe2f84c435c8f7988b12057102e438c9c47"
+    ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7"
   },
   "standards": {
     "nist_csf": "DE.CM integrity monitoring; RS.MA/RS.AN incident handling; RC.RP recovery execution and verification",

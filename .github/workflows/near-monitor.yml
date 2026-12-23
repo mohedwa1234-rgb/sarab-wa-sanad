@@ -31,10 +31,10 @@ jobs:
           retention-days: 14
       - name: Commit queued jobs if any
         run: |
-          if [ -n "$(git status --porcelain work/queue.json work/near_monitor.json)" ]; then
+          if [ -n "$(git status --porcelain work/queue.json)" ]; then
             git config user.name "sarab-rasid"
             git config user.email "rasid@sarab-wa-sanad.local"
-            git add work/queue.json work/near_monitor.json
+            git add work/queue.json
             git commit -m "راصد: NEAR monitor update"
             git push
           else
