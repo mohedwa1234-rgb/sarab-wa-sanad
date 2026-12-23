@@ -48,7 +48,7 @@ class BrainTest(unittest.TestCase):
     def test_sanad_scan_hash_only(self):
         done = brain.sanad_execute(brain.DUMMY_ACCEPT)
         self.assertEqual(done["verdict"], "FAIL")
-        self.assertNotIn("sk-live-9f8e", done["report"])
+        self.assertNotIn("X9f8e7d6c", done["report"])
         self.assertIn("Proven", done["report"])
 
     def test_rtl_execute(self):
