@@ -1,0 +1,41 @@
+name: Autonomy brain cycle
+on:
+  schedule:
+    - cron: '7,37 * * * *' # token-free wake; work only on real intake
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autonomy-brain
+  cancel-in-progress: false
+
+jobs:
+  cycle:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+      - name: Run one autonomous cycle (integrity first)
+        run: |
+          set -euo pipefail
+          test -f KILL_SWITCH && test "$(cat KILL_SWITCH)" = RUN
+          python -m sarab.brain > "$RUNNER_TEMP/brain-cycle.json"
+          python -c "import json;d=json.load(open('$RUNNER_TEMP/brain-cycle.json'));print('integrity',d['integrity_ok'],'summary',d.get('summary'))"
+      - name: Commit cycle evidence if changed
+        run: |
+          set -euo pipefail
+          git add -- work/results work/learning_log.jsonl 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Autonomy brain cycle evidence'
+            git push origin HEAD:refs/heads/main
+          fi
