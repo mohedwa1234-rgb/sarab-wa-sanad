@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-23T17:34:56.058262+00:00",
+  "agents": {
+    "scan": {
+      "ok": true,
+      "assignments": 0
+    },
+    "sub": {
+      "ok": true,
+      "assignments": 0
+    }
+  },
+  "new_jobs": []
+}
