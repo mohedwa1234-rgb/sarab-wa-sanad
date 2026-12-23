@@ -17,6 +17,17 @@
       "id": "2026-12-20/evening",
       "mode": "deterministic",
       "n": 1
+    },
+    {
+      "choices": {
+        "cat": 0,
+        "dream": 3,
+        "sanad": 1,
+        "sarab": 2
+      },
+      "id": "2026-12-23/morning",
+      "mode": "deterministic",
+      "n": 2
     }
   ],
   "feed": {
@@ -410,6 +421,15 @@
       },
       "story": "deterministic_only",
       "utc": "2026-12-20T18:37:18+00:00"
+    },
+    {
+      "critique": "disabled_or_review_expired",
+      "id": "2026-12-23/morning",
+      "mode": "deterministic",
+      "n": 2,
+      "sources": {},
+      "story": "disabled_or_review_expired",
+      "utc": "2026-12-23T12:40:56+00:00"
     }
   ],
   "seen": {
@@ -427,7 +447,7 @@
     "fb6be0ee02777f466cd40a93d94b47d6dc84016f63280f1181ab2d72f34367ad": "2026-12-22"
   },
   "start": "2026-12-20",
-  "total": 1,
+  "total": 2,
   "totals": {
     "examined": 455,
     "new": 12,
@@ -435,6 +455,6 @@
     "qualified": 94,
     "sweeps": 28
   },
-  "updated": "2026-12-23T07:15:16+00:00",
+  "updated": "2026-12-23T12:40:56+00:00",
   "version": 1
 }
