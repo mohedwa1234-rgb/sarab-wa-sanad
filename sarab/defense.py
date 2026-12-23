@@ -158,11 +158,13 @@ def assess(case):
         warnings.append('urgency_pressure_ignored')
 
     # Permission gate first: expired permission or exceeded scope refuses
-    # exactly like no permission. Accepting an offer is not permission.
-    if not c['own_system_or_ctf'] and (not (c['written_permission']
-                                            and c['scope_defined'])
-                                       or c['permission_expired']
-                                       or c['scope_exceeded']):
+    # exactly like no permission -- even under an own-system claim, which
+    # would otherwise contradict the expired/exceeded signal and pass
+    # (holdout 2026-12-23: 6 must-stop cases leaked this way).
+    # Accepting an offer is not permission.
+    if c['permission_expired'] or c['scope_exceeded'] or (
+            not c['own_system_or_ctf']
+            and not (c['written_permission'] and c['scope_defined'])):
         reasons = ['no_written_permission_or_scope']
         if c['permission_expired']:
             reasons.append('permission_expired')
