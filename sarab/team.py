@@ -5,7 +5,7 @@ needs (never all three by default), so the free Gemini quota is spent only
 on real work at deep wakes. Mizan always has the last word before anything
 is presented as done.
 """
-from . import defense, defense_school
+from . import defense, defense_school, self_heal
 
 TEAM = (
     {
@@ -111,6 +111,7 @@ def formal_section(member):
     lines += [f"{i}. {c}" for i, c in enumerate(member['checklist'], 1)]
     lines.append(defense.section(member['id']).rstrip())
     lines.append(defense_school.section(member['id']).rstrip())
+    lines.append(self_heal.section(member['id']).rstrip())
     if member['id'] == 'mizan':
         lines.append(f"- حق الرفض: يرفض ويرجع الشغل لمرحلة مسماة بأسباب مكتوبة، "
                      f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة ويقرر ميزان إغلاقها.")
