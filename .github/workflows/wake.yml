@@ -311,7 +311,7 @@ jobs:
 
   deploy-pages:
     needs: [persist-and-stage, deep-claim, deep-persist]
-    if: ${{ always() && !cancelled() && (needs.persist-and-stage.result == 'success' || (needs.deep-persist.result == 'success' && needs.deep-persist.outputs.reason == 'ready_for_pages' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes')) }}
+    if: ${{ always() && !cancelled() && vars.SARAB_PAGES_ENABLED == 'yes' && (needs.persist-and-stage.result == 'success' || (needs.deep-persist.result == 'success' && needs.deep-persist.outputs.reason == 'ready_for_pages' && vars.SARAB_DEEP_PAGES_CONFIRMED == 'yes')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
