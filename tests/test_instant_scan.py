@@ -59,3 +59,16 @@ class InstantScanTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class BilingualCommentTests(unittest.TestCase):
+    def test_pass_and_fail_are_arabic_and_english(self):
+        ok = instant_scan.comment_bilingual(
+            instant_scan.scan_files([('a.py', 'x = 1\n')]))
+        self.assertIn('فحص لحظي نظيف', ok)
+        self.assertIn('instant scan clean', ok)
+        bad = instant_scan.comment_bilingual(
+            instant_scan.scan_files([('.env', 'A=1\n')]))
+        self.assertIn('أوقف الدمج', bad)
+        self.assertIn('blocked the merge', bad)
+        self.assertIn('Rotate any exposed secret', bad)

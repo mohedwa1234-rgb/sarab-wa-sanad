@@ -109,18 +109,29 @@ def parse_event(payload):
     return {'event': 'unknown', 'repository': repo}
 
 
-def comment_ar(result):
+def comment_bilingual(result):
+    """Arabic + English verdict (Mohammed's order: not Arabic only)."""
     if result['verdict'] == 'PASS':
         return (f"✅ سراب وسند: فحص لحظي نظيف، "
                 f"{result['files_scanned']} ملفاً متغيراً، "
+                f"{result['elapsed_ms']}ms.\n"
+                f"✅ Sarab & Sanad: instant scan clean, "
+                f"{result['files_scanned']} changed file(s), "
                 f"{result['elapsed_ms']}ms.")
     lines = [f"⛔ سراب وسند: الفحص اللحظي أوقف الدمج، "
-             f"{len(result['findings'])} نتيجة:"]
+             f"{len(result['findings'])} نتيجة:",
+             f"⛔ Sarab & Sanad: instant scan blocked the merge, "
+             f"{len(result['findings'])} finding(s):"]
     for f in result['findings']:
-        lines.append(f"- `{f['path']}` سطر {f['line']}: {f['rule']} "
-                     f"(دليل {f['evidence_sha256']})")
+        lines.append(f"- `{f['path']}` سطر/line {f['line']}: {f['rule']} "
+                     f"(دليل/evidence {f['evidence_sha256']})")
     lines.append('دوّروا أي سر مكشوف فوراً، ولا تكتفوا بحذفه من الكود.')
+    lines.append('Rotate any exposed secret immediately; deleting it '
+                 'from the code is not enough.')
     return '\n'.join(lines)
+
+
+comment_ar = comment_bilingual
 
 
 if __name__ == '__main__':
@@ -129,5 +140,5 @@ if __name__ == '__main__':
     head = sys.argv[2] if len(sys.argv) > 2 else 'HEAD'
     result = scan_files(changed_files(ROOT, base, head))
     print(json.dumps(result, ensure_ascii=False, indent=2))
-    print(comment_ar(result))
+    print(comment_bilingual(result))
     raise SystemExit(1 if result['should_block'] else 0)
