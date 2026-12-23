@@ -35,13 +35,15 @@ QUARANTINE = ROOT / 'work' / 'quarantine'
 CRITICAL_FILES = (
     'sarab/defense.py',
     'sarab/defense_school.py',
+    'sarab/defense_practical.py',
     'sarab/self_heal.py',
     'sarab/team.py',
     'sarab/workqueue.py',
     'sarab/mind.py',
     'docs/DEFENSE.md',
-    'work/queue.json',
-    'work/defense_ledger.jsonl',
+    # work/queue.json and work/defense_ledger.jsonl change legitimately
+    # as the team works, so they are guarded structurally (queue schema,
+    # ledger hash chain) in verify(), not by a static hash.
     '.github/workflows/work.yml',
     '.github/workflows/wake.yml',
     '.github/workflows/check.yml',
