@@ -36,6 +36,7 @@ CRITICAL_FILES = (
     'sarab/defense.py',
     'sarab/defense_school.py',
     'sarab/defense_practical.py',
+    'sarab/instant_scan.py',
     'sarab/self_heal.py',
     'sarab/team.py',
     'sarab/workqueue.py',
