@@ -74,14 +74,19 @@ BANNED_CLAIMS = (
 # low and state exactly which pages were checked.
 SIGNAL_RULES = (
     ("hiring_tech", 30, "protection",
-     ("وظائف", "توظيف", "careers", "we are hiring", "انضم لفريق",
-      "مطور برمجيات", "software developer", "مهندس برمجيات")),
+     ("مطور برمجيات", "software developer", "مهندس برمجيات",
+      "software engineer", "أخصائي تقنية معلومات",
+      "it specialist", "مهندس أمن معلومات",
+      "information security engineer", "مطور ويب",
+      "web developer", "مهندس شبكات", "network engineer")),
     ("expansion", 25, "security",
-     ("فرع جديد", "افتتاح فرع", "توسع", "new branch", "opening soon",
-      "قريباً الافتتاح", "خط إنتاج جديد", "new production line")),
+     ("فرع جديد", "افتتاح فرع", "new branch", "opening soon",
+      "قريباً الافتتاح", "خط إنتاج جديد", "new production line",
+      "افتتاح مصنع", "new factory opening")),
     ("export", 20, "security",
-     ("تصدير", "export", "international markets", "أسواق عالمية",
-      "وكلاء في", "distributors")),
+     ("تصدير إلى", "نصدّر", "exports to", "export products",
+      "international markets", "أسواق عالمية",
+      "وكلاء في", "distributors in")),
     ("online_sales_gap", 15, "website",
      ()),  # absence signal, handled separately
     ("old_site", 15, "website",
@@ -91,6 +96,39 @@ SIGNAL_RULES = (
 )
 ORDER_KEYWORDS = ("اطلب", "طلب أونلاين", "احجز", "حجز", "order online",
                   "book now", "add to cart", "سلة", "متجر", "shop now")
+# Offer-fit (Mohammed, 2026-12-24: ADHAM draft had no convincing
+# reason). A software/tech/web company never gets a website
+# offer — it builds sites itself. And "no online order/booking"
+# is a need only for a business that actually sells/books to the
+# public (shop, clinic, restaurant, hotel...), proven from its
+# own pages; for B2B/enterprise firms it convinces nobody.
+TECH_KEYWORDS = (
+    "software", "برمجيات", "technology solutions", "حلول تقنية",
+    "custom software", "web development", "تطوير مواقع",
+    "managed hosting", "استضافة", "information technology",
+    "تقنية المعلومات", "software development", "تطوير برمجيات",
+    "enterprise software", "it solutions", "حلول برمجية")
+PUBLIC_SALES_KEYWORDS = (
+    "مطعم", "restaurant", "عيادة", "clinic", "فندق", "hotel",
+    "منتجاتنا", "our products", "قائمة طعام", "menu",
+    "غرف", "rooms", "مواعيد", "appointments", "حلويات",
+    "مخبز", "bakery", "صيدلية", "pharmacy", "بوتيك",
+    "boutique", "أزياء", "fashion store", "retail")
+
+
+def company_profile(company, pages):
+    """Nature of the business from its own public pages + name/
+    sector: is_tech (never a website offer) and public_sales
+    (sells/books to the public, with evidence)."""
+    text = " ".join(p["text"] for p in pages)
+    haystack = " ".join([company.get("name", ""),
+                         str(company.get("sector", "")), text]).lower()
+    tech_hit = next((k for k in TECH_KEYWORDS if k in haystack), None)
+    sales_hit = next((k for k in PUBLIC_SALES_KEYWORDS
+                      if k in haystack), None)
+    return {"is_tech": bool(tech_hit), "tech_evidence": tech_hit,
+            "public_sales": bool(sales_hit),
+            "public_sales_evidence": sales_hit}
 OFFERS_TEXT = {
     "security": (
         "اشتراك الأمن السيبراني الدفاعي",
@@ -115,6 +153,12 @@ def overpass_query(bbox, sector="manufacturing", limit=60):
         selectors = (f'nwr["man_made"="works"]{area};'
                      f'nwr["industrial"]{area};'
                      f'nwr["craft"]{area};')
+    elif sector == "all":
+        selectors = (f'nwr["office"]{area};nwr["shop"]{area};'
+                     f'nwr["craft"]{area};nwr["industrial"]{area};'
+                     f'nwr["man_made"="works"]{area};'
+                     f'nwr["amenity"~"restaurant|cafe|clinic|hotel"]'
+                     f'{area};')
     else:
         selectors = (f'nwr["office"="company"]{area};'
                      f'nwr["shop"]{area};')
@@ -365,6 +409,7 @@ def extract_signals(company, pages):
     """Need signals, each with evidence URL + snippet. No evidence,
     no signal — absence signals name the pages actually checked."""
     signals = []
+    profile = company_profile(company, pages)
     all_text = " ".join(p["text"] for p in pages)
     home = pages[0] if pages else {"url": company["website"],
                                    "text": "", "has_viewport": False}
@@ -377,8 +422,12 @@ def extract_signals(company, pages):
                     "evidence": "الموقع يعمل بـhttp غير المشفر"})
             continue
         if kind == "online_sales_gap":
-            if pages and not any(k in all_text.lower()
-                                 for k in ORDER_KEYWORDS):
+            # Only a proven public-facing seller/booker, never a
+            # tech firm: otherwise no convincing reason exists.
+            if pages and profile["public_sales"] \
+                    and not profile["is_tech"] \
+                    and not any(k in all_text.lower()
+                                for k in ORDER_KEYWORDS):
                 signals.append({
                     "kind": kind, "score": score, "offer": offer,
                     "evidence_url": home["url"],
@@ -386,6 +435,8 @@ def extract_signals(company, pages):
                                 f"{len(pages)} صفحة مفحوصة"})
             continue
         if kind == "old_site":
+            if profile["is_tech"]:
+                continue  # tech firms never get a website offer
             years = [int(y) for y in re.findall(
                 r"(?:©|copyright)\D{0,12}(20\d\d)", all_text, re.I)]
             old = [y for y in years if y <= date.today().year - 3]
@@ -419,9 +470,22 @@ def _norm_key(company):
     return (company.get("host") or company.get("name", "")).lower()
 
 
-def rasid_prospect(company, signals, email, contacted=()):
+def rasid_prospect(company, signals, email, contacted=(),
+                   profile=None):
     """Eligibility 0-100 with written reasons; hard rejects first."""
     rejects, reasons = [], []
+    profile = profile or {}
+    if profile.get("is_tech") and any(
+            s["offer"] == "website" for s in signals):
+        rejects.append(
+            "tech/software company — website offer does not fit / "
+            "شركة برمجيات/تقنية، عرض الموقع غير مناسب")
+    if any(s["kind"] == "online_sales_gap" for s in signals) \
+            and not profile.get("public_sales"):
+        rejects.append(
+            "online-order gap without proven public sales / "
+            "غياب طلب أونلاين بلا نشاط بيع للجمهور مثبت — "
+            "لا سبب وجيه يقنع العميل")
     if _norm_key(company) in {_norm_key({"host": c}) if isinstance(c, str)
                               else _norm_key(c) for c in contacted}:
         rejects.append("previously contacted / سبق التواصل معها")
@@ -522,15 +586,32 @@ def saigh_prospect_draft(company, signals):
         "بـ«لا» ولن نتواصل مجدداً.\n\n"
         "سراب وسند")
     return {"company": company["name"], "host": company.get("host"),
+            "country": company.get("country"),
+            "city": company.get("city"),
             "offer": top["offer"], "signal": top["kind"],
+            "signal_score": top["score"],
+            "evidence": top.get("evidence"),
+            "evidence_url": top.get("evidence_url"),
             "body": body, "sent": False,
             "needs_approval": True}
 
 
-def mizan_prospect_judge(company, signals, email, draft):
+def mizan_prospect_judge(company, signals, email, draft,
+                         profile=None):
     """Final judge. Rejects unproven claims, pressure, missing
-    disclosure/opt-out, invented email, or any sent draft."""
+    disclosure/opt-out, invented email, any sent draft, and an
+    offer that does not fit the company's nature."""
     problems = []
+    profile = profile or {}
+    if profile.get("is_tech") and draft.get("offer") == "website":
+        problems.append(
+            "website offer to a tech/software company — "
+            "offer does not fit the business")
+    if draft.get("signal") == "online_sales_gap" \
+            and not profile.get("public_sales"):
+        problems.append(
+            "online-order gap without proven public sales — "
+            "no convincing reason for the client")
     if draft.get("sent") is not False:
         problems.append("draft marked sent — forbidden in this build")
     if not signals or any(not s.get("evidence")
@@ -619,70 +700,89 @@ def load_contacted(root=ROOT):
     return rows if isinstance(rows, list) else []
 
 
+def _check_one(company, transport, contacted, advisor):
+    row = {"name": company["name"], "host": company.get("host"),
+           "website": company["website"],
+           "country": company.get("country"),
+           "city": company.get("city")}
+    try:
+        pages = fetch_site(company["website"], transport=transport)
+    except Exception as exc:
+        row.update({"decision": "reject",
+                    "reasons": [f"site unreachable/robots: "
+                                f"{type(exc).__name__}"]})
+        return row, None
+    signals = extract_signals(company, pages)
+    profile = company_profile(company, pages)
+    email = published_general_email(pages, company.get("host"))
+    scored = rasid_prospect(company, signals, email, contacted,
+                            profile=profile)
+    row.update({"signals": signals, "rasid": scored,
+                "profile": profile,
+                "email_published": bool(email),
+                "email_domain_status": scored["email_domain_status"],
+                "email_source": email["source_url"] if email else None})
+    if not scored["eligible"]:
+        row["decision"] = "reject"
+        row["reasons"] = scored["rejects"]
+        return row, None
+    draft = saigh_prospect_draft(company, signals)
+    if advisor is not None:
+        try:
+            pick = advisor([s["offer"] for s in signals])
+            if pick in OFFERS_TEXT and pick != draft["offer"]:
+                chosen = [s for s in signals if s["offer"] == pick]
+                if chosen:
+                    draft = saigh_prospect_draft(company, chosen)
+        except Exception:
+            pass
+    decision, reason = mizan_prospect_judge(
+        company, signals, email, draft, profile=profile)
+    row.update({"decision": decision, "mizan_reason": reason})
+    if decision != "accept":
+        row["reasons"] = [reason]
+        return row, None
+    draft["email"] = email["email"]
+    draft["email_source"] = email["source_url"]
+    draft["email_domain_status"] = scored["email_domain_status"]
+    draft["score"] = scored["score"]
+    return row, draft
+
+
 def run_prospecting(companies, *, root=ROOT, transport=None,
                     contacted=None, write=True, now=None,
-                    advisor=None):
-    """Check <=20, target <=10, drafts only. Advisor (Groq/Gemini
-    via brain) may only pick an offer index; rules decide and an
-    invalid advisor answer is ignored."""
+                    advisor=None, max_checked=MAX_CHECKED,
+                    max_targeted=MAX_TARGETED, workers=1):
+    """Check companies, rank accepted drafts by score, cap them.
+    Drafts only. Advisor (Groq/Gemini via brain) may only pick
+    an offer; rules decide, invalid advisor answers ignored."""
     root = Path(root)
     contacted = load_contacted(root) if contacted is None else contacted
-    checked = list(companies)[:MAX_CHECKED]
-    results, drafts, rejected = [], [], []
-    for company in checked:
-        row = {"name": company["name"], "host": company.get("host"),
-               "website": company["website"]}
-        try:
-            pages = fetch_site(company["website"],
-                               transport=transport)
-        except Exception as exc:
-            row.update({"decision": "reject",
-                        "reasons": [f"site unreachable/robots: "
-                                    f"{type(exc).__name__}"]})
+    checked = list(companies)[:max_checked]
+    if workers and workers > 1:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            pairs = list(pool.map(
+                lambda c: _check_one(c, transport, contacted,
+                                     advisor), checked))
+    else:
+        pairs = [_check_one(c, transport, contacted, advisor)
+                 for c in checked]
+    results = [r for r, _ in pairs]
+    drafts = sorted((d for _, d in pairs if d),
+                    key=lambda d: (-d["score"],
+                               -d.get("signal_score", 0)))[:max_targeted]
+    kept = {id(d) for d in drafts}
+    rejected = []
+    for row, draft in pairs:
+        if draft is not None and id(draft) not in kept:
+            row = dict(row, decision="reject",
+                       reasons=[f"below top-{max_targeted} ranked "
+                                "drafts"])
+        if row["decision"] != "accept" or (
+                draft is not None and id(draft) not in kept):
             rejected.append(row)
-            results.append(row)
-            continue
-        signals = extract_signals(company, pages)
-        email = published_general_email(pages, company.get("host"))
-        scored = rasid_prospect(company, signals, email, contacted)
-        row.update({"signals": signals, "rasid": scored,
-                    "email_published": bool(email),
-                    "email_domain_status": scored[
-                        "email_domain_status"],
-                    "email_source": email["source_url"]
-                    if email else None})
-        if not scored["eligible"] or len(drafts) >= MAX_TARGETED:
-            row["decision"] = "reject"
-            row["reasons"] = scored["rejects"] or ["target cap 10"]
-            rejected.append(row)
-            results.append(row)
-            continue
-        draft = saigh_prospect_draft(company, signals)
-        if advisor is not None:
-            try:
-                pick = advisor([s["offer"] for s in signals])
-                if pick in OFFERS_TEXT and pick != draft["offer"]:
-                    chosen = [s for s in signals
-                              if s["offer"] == pick]
-                    if chosen:
-                        draft = saigh_prospect_draft(company, chosen)
-            except Exception:
-                pass  # rules draft stands; advisor never blocks
-        decision, reason = mizan_prospect_judge(
-            company, signals, email, draft)
-        row.update({"decision": decision, "mizan_reason": reason})
-        if decision == "accept":
-            draft["email"] = email["email"]
-            draft["email_source"] = email["source_url"]
-            draft["email_domain_status"] = scored[
-                "email_domain_status"]
-            draft["score"] = scored["score"]
-            drafts.append(draft)
-        else:
-            row["reasons"] = [reason]
-            rejected.append(row)
-        results.append(row)
-    report = {
+        report = {
         "at": now or date.today().isoformat(),
         "dry_run": True, "sent": 0,
         "counts": {"checked": len(checked),
@@ -720,6 +820,231 @@ def run_prospecting(companies, *, root=ROOT, transport=None,
     return report
 
 
+
+# ---------- Middle East wide search (Mohammed, 2026-12-24) ----------
+# "كل عميل محتمل" = wide organized coverage, not an impossible
+# census: Wikidata businesses with an official website per
+# country + OpenStreetMap businesses in major cities, deduped,
+# interleaved by country, checked with strict offer-fit rules.
+# Drafts only, zero sending. Coverage limits are reported.
+MIDDLE_EAST = (
+    ("فلسطين", "Palestine", "Q219060",
+     (("نابلس", 32.22, 35.26), ("رام الله", 31.90, 35.20),
+      ("الخليل", 31.53, 35.09))),
+    ("الأردن", "Jordan", "Q810",
+     (("عمّان", 31.96, 35.93), ("إربد", 32.55, 35.85))),
+    ("مصر", "Egypt", "Q79",
+     (("القاهرة", 30.04, 31.24), ("الإسكندرية", 31.20, 29.92))),
+    ("السعودية", "Saudi Arabia", "Q851",
+     (("الرياض", 24.71, 46.67), ("جدة", 21.49, 39.19),
+      ("الدمام", 26.42, 50.10))),
+    ("الإمارات", "UAE", "Q878",
+     (("دبي", 25.20, 55.27), ("أبو ظبي", 24.45, 54.38),
+      ("الشارقة", 25.35, 55.42))),
+    ("قطر", "Qatar", "Q846", (("الدوحة", 25.29, 51.53),)),
+    ("الكويت", "Kuwait", "Q817",
+     (("مدينة الكويت", 29.38, 47.99),)),
+    ("عُمان", "Oman", "Q842", (("مسقط", 23.59, 58.41),)),
+    ("البحرين", "Bahrain", "Q398", (("المنامة", 26.23, 50.59),)),
+    ("لبنان", "Lebanon", "Q822",
+     (("بيروت", 33.89, 35.50), ("طرابلس", 34.43, 35.84))),
+    ("العراق", "Iraq", "Q796",
+     (("بغداد", 33.31, 44.36), ("البصرة", 30.51, 47.78),
+      ("أربيل", 36.19, 44.01))),
+)
+EXCLUDED_ORG_KEYWORDS = (
+    "بنك", "bank", "مصرف", "جامعة", "university", "وزارة", "ministry",
+    "بورصة", "stock exchange", "اتحاد", "federation",
+    "مدرسة", "school", "كلية", "college", "حكومة",
+    "government", "بلدية", "municipality", "نادي", "club")
+
+
+def _excluded_org(name):
+    low = (name or "").lower()
+    return any(k in low for k in EXCLUDED_ORG_KEYWORDS)
+
+
+def discover_wikidata(country_ar, qid, *, limit=80, transport=None):
+    """Businesses in a country with an official website, from
+    Wikidata (public, no key). Banks/universities/government/
+    sport bodies excluded by name."""
+    transport = transport or _default_transport
+    query = (
+        "SELECT ?itemLabel ?website ?hqLabel WHERE {"
+        " VALUES ?type { wd:Q4830453 wd:Q6881511 wd:Q783794"
+        " wd:Q891723 }"
+        f" ?item wdt:P17 wd:{qid}; wdt:P856 ?website;"
+        " wdt:P31 ?type. OPTIONAL { ?item wdt:P159 ?hq. }"
+        ' SERVICE wikibase:label { bd:serviceParam'
+        ' wikibase:language "ar,en". } }'
+        f" LIMIT {int(limit)}")
+    url = ("https://query.wikidata.org/sparql?format=json&query="
+           + urllib.parse.quote(query))
+    raw, _ = transport(url, timeout=40, limit=4_000_000)
+    rows = json.loads(raw.decode("utf-8", "replace"))[
+        "results"]["bindings"]
+    companies, seen = [], set()
+    for r in rows:
+        name = r.get("itemLabel", {}).get("value", "").strip()
+        website = r.get("website", {}).get("value", "").strip()
+        if not name or not website.startswith(("http://", "https://")):
+            continue
+        if _excluded_org(name):
+            continue
+        host = (urllib.parse.urlsplit(website).hostname or "")
+        key = host.lower().removeprefix("www.")
+        if not host or key in seen or key in SOCIAL_HOSTS:
+            continue
+        seen.add(key)
+        companies.append({
+            "name": name, "website": website, "host": key,
+            "country": country_ar,
+            "city": r.get("hqLabel", {}).get("value"),
+            "sector": "company", "source": "wikidata"})
+    return companies
+
+
+def _city_bbox(lat, lon):
+    return (lat - 0.015, lon - 0.02, lat + 0.015, lon + 0.02)
+
+
+def gather_middle_east(*, transport=None, wikidata_limit=80,
+                       osm=True):
+    """All discovered companies + per-country coverage counts.
+    Source failures are recorded, never hidden."""
+    coverage, by_country = {}, {}
+    for country_ar, _en, qid, cities in MIDDLE_EAST:
+        found, errors = [], []
+        try:
+            found += discover_wikidata(
+                country_ar, qid, limit=wikidata_limit,
+                transport=transport)
+        except Exception as exc:
+            errors.append(f"wikidata:{type(exc).__name__}")
+        if osm:
+            for city_ar, lat, lon in cities:
+                try:
+                    rows = discover(_city_bbox(lat, lon), "all",
+                                    transport=transport,
+                                    city_bbox=_city_bbox(lat, lon))
+                    for row in rows:
+                        if _excluded_org(row["name"]):
+                            continue
+                        row = dict(row, country=country_ar,
+                                   city=city_ar)
+                        found.append(row)
+                except Exception as exc:
+                    errors.append(
+                        f"osm-{city_ar}:{type(exc).__name__}")
+        dedup, seen = [], set()
+        for row in found:
+            if row["host"] in seen:
+                continue
+            seen.add(row["host"])
+            dedup.append(row)
+        by_country[country_ar] = dedup
+        coverage[country_ar] = {
+            "discovered_with_website": len(dedup),
+            "cities": [c[0] for c in cities],
+            "source_errors": errors}
+    # Interleave by country so the check cap covers every country.
+    companies, idx = [], 0
+    while True:
+        added = False
+        for country_ar, _e, _q, _c in MIDDLE_EAST:
+            rows = by_country[country_ar]
+            if idx < len(rows):
+                companies.append(rows[idx])
+                added = True
+        if not added:
+            break
+        idx += 1
+    return companies, coverage
+
+
+def run_middle_east(*, root=ROOT, transport=None, contacted=None,
+                    max_checked=300, max_targeted=30, workers=8,
+                    write=True, gather=None):
+    """Wide Middle East dry search: drafts only, sent=0 always."""
+    root = Path(root)
+    companies, coverage = (gather or gather_middle_east)(
+        transport=transport)
+    contacted = load_contacted(root) if contacted is None else contacted
+    excluded_hosts = {
+        (_norm_key(c) if isinstance(c, dict)
+         else str(c).lower()) for c in contacted} | {"adham.ps"}
+    companies = [c for c in companies
+                 if c["host"] not in excluded_hosts]
+    report = run_prospecting(
+        companies, root=root, transport=transport,
+        contacted=contacted, write=False,
+        max_checked=max_checked, max_targeted=max_targeted,
+        workers=workers)
+    checked_by_country = {}
+    for row in report["results"]:
+        checked_by_country[row.get("country")] = \
+            checked_by_country.get(row.get("country"), 0) + 1
+    for country, cov in coverage.items():
+        cov["checked"] = checked_by_country.get(country, 0)
+        cov["accepted_drafts"] = sum(
+            1 for d in report["drafts"]
+            if d.get("country") == country)
+    from collections import Counter
+    reject_reasons = Counter()
+    for row in report["results"]:
+        if row["decision"] == "reject":
+            for reason in row.get("reasons", []):
+                reject_reasons[reason.split(":")[0][:80]] += 1
+    report["region"] = "middle_east"
+    report["coverage"] = coverage
+    report["reject_reason_counts"] = dict(reject_reasons)
+    report["coverage_limits"] = (
+        "Wikidata businesses with official websites + OSM "
+        "businesses in major-city centres only; not a census of "
+        "every company. Sites that block/timeout, lack a "
+        "same-domain published general email, or show no proven "
+        "need signal are rejected with reasons.")
+    if write:
+        out_dir = root / "work" / "results"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "prospecting-middle-east-latest.json").write_text(
+            json.dumps(report, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8")
+        lines = ["# صيد عملاء الشرق الأوسط — مسودات فقط، أُرسل 0",
+                 f"اكتُشف {len(companies)} شركة بموقع بعد الاستبعاد، "
+                 f"فُحص {report['counts']['checked']}، مسودات "
+                 f"مقبولة {len(report['drafts'])} مرتبة بالأقوى، "
+                 f"مرفوض {report['counts']['rejected']}.",
+                 "", "حدود التغطية: " + report["coverage_limits"],
+                 "", "## التغطية لكل دولة"]
+        for country, cov in coverage.items():
+            lines.append(
+                f"- {country}: اكتُشف "
+                f"{cov['discovered_with_website']}، فُحص "
+                f"{cov['checked']}، مقبولة "
+                f"{cov['accepted_drafts']}، مدن "
+                + "، ".join(cov["cities"])
+                + (f"، أخطاء مصادر {cov['source_errors']}"
+                   if cov["source_errors"] else ""))
+        lines += ["", "## أسباب الرفض (أعداد)"]
+        for reason, n in reject_reasons.most_common():
+            lines.append(f"- {n} × {reason}")
+        lines += ["", "## المسودات المقبولة مرتبة بالأقوى"]
+        for i, d in enumerate(report["drafts"], 1):
+            lines += [
+                f"### {i}. {d['company']} — {d.get('country')}"
+                f" / {d.get('city') or '؟'} ({d['score']}/100)",
+                f"- الإشارة: {d['signal']} | العرض: {d['offer']}",
+                f"- الدليل: {d.get('evidence')} "
+                f"({d.get('evidence_url')})",
+                f"- الإيميل: {d.get('email')} "
+                f"(مصدره {d.get('email_source')})",
+                "- sent=False بانتظار موافقة محمد", "", d["body"], ""]
+        (out_dir / "prospecting-middle-east-latest.md").write_text(
+            "\n".join(lines) + "\n", encoding="utf-8")
+    return report
+
+
 # Nablus governorate bbox (south, west, north, east).
 NABLUS_BBOX = (32.05, 35.15, 32.35, 35.45)
 NABLUS_CITY_BBOX = (32.20, 35.24, 32.24, 35.29)
@@ -729,9 +1054,22 @@ def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--sector", default="manufacturing")
+    ap.add_argument("--region", default="nablus",
+                    choices=("nablus", "middle-east"))
     ap.add_argument("--city", default="Nablus",
                     help="only Nablus bbox is wired in this build")
     args = ap.parse_args(argv)
+    if args.region == "middle-east":
+        report = run_middle_east()
+        print(json.dumps({"coverage": report["coverage"],
+                          **report["counts"], "sent": 0,
+                          "drafts": [{"company": d["company"],
+                                      "country": d.get("country"),
+                                      "score": d["score"],
+                                      "signal": d["signal"]}
+                                     for d in report["drafts"]]},
+                         ensure_ascii=False, indent=2))
+        return report
     if args.city.lower() != "nablus":
         raise SystemExit("only Nablus is configured; add a bbox "
                          "deliberately before widening")
