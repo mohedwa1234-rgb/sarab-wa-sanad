@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-24T03:06:37.261705+00:00",
+  "integrity_ok": true,
+  "advisors": {
+    "groq_teacher": "selected",
+    "gemini_judge": "selected",
+    "fallback": "deterministic rules (knowledge.py)"
+  },
+  "processed": [],
+  "summary": {
+    "intake": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "returned": 0
+  }
+}
