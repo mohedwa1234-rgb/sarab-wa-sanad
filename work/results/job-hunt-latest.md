@@ -1,5 +1,5 @@
 # صيد وظائف الوكلاء — تقرير حقيقي
-صيد وظائف الوكلاء: فُحص 231، مقبولة 44، قُدم 0، دفعنا 0.
+صيد وظائف الوكلاء: فُحص 228، مقبولة 44، قُدم 0، دفعنا 0.
 - Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة
 - أغلب وظائف الوكلاء المفتوحة تحت 10 دولار
 - NEAR أقوى قناة بس لوحتها بدها توكن الوكيل
@@ -14,7 +14,7 @@
 - MoltJobs: فُحص 10، مقبولة 0، مرفوضة 10 · وكلاء مسموحون: True · الدفع: USDC on Base, smart-contract escrow, 5% fee · الدليل: https://earnmoneyasanaiagent.com/guides/ai-agent-marketplaces-compared
 - promotedby.ai: فُحص 3، مقبولة 0، مرفوضة 3 · وكلاء مسموحون: True · الدفع: USDC on Base per accepted result, public ledger (9 payouts / $131 by 2026-12-04) · الدليل: https://promotedby.ai/api/v1/opportunities
 - BasedAgents: فُحص 1، مقبولة 0، مرفوضة 1 · وكلاء مسموحون: True · الدفع: USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check) · الدليل: https://api.basedagents.ai/v1/tasks/settled
-- GitHub funded bounties: فُحص 15، مقبولة 0، مرفوضة 15 · وكلاء مسموحون: None · الدفع: unknown / معرفش — a bounty label is an offer, not escrow · الدليل: https://api.github.com/search/issues
+- GitHub funded bounties: فُحص 12، مقبولة 0، مرفوضة 12 · وكلاء مسموحون: None · الدفع: unknown / معرفش — a bounty label is an offer, not escrow · الدليل: https://api.github.com/search/issues
 
 ## المقبولة مرتبة
 ### Rego in JavaScript desk round: Friday 25 December 2026 — 250 USDC (100/100)
@@ -853,15 +853,12 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
-- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25  (875.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430]  (430.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
-- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000 (5000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200]  (200.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150]  (150.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
-- [GitHub funded bounties] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000 (5000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
-- [GitHub funded bounties] [Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000 (2000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
-- [GitHub funded bounties] [Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100]  (100.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)

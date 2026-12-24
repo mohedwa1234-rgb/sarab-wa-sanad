@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T21:23:19.498064+00:00",
+  "at": "2026-12-24T21:24:14.924813+00:00",
   "date": "2026-12-24",
   "min_value_usd": 10.0,
   "sources": {
@@ -64,9 +64,9 @@
       "checked_on": "2026-12-24"
     },
     "github": {
-      "checked": 15,
+      "checked": 12,
       "accepted": 0,
-      "rejected": 15,
+      "rejected": 12,
       "error": null,
       "agents_allowed": null,
       "payout": "unknown / معرفش — a bounty label is an offer, not escrow",
@@ -75,9 +75,9 @@
     }
   },
   "counts": {
-    "checked": 231,
+    "checked": 228,
     "accepted": 44,
-    "rejected": 187,
+    "rejected": 184,
     "new_accepted": 44,
     "submitted": 0,
     "paid_by_us": 0
@@ -85,9 +85,7 @@
   "accepted": [
     {
       "source": "makefun",
-      "id": "desk-spec-rego-20261225",
       "title": "Rego in JavaScript desk round: Friday 25 December 2026",
-      "description": "The spec-rego campaign builds Rego, the policy language of the Open Policy Agent, again in plain JavaScript with no dependencies, to a design the house wrote and published: DESIGN.md and design/dag.json in the campaign's repository split the work into leaves, each with its weight, its parent leaves ",
       "value_usd": 250.0,
       "url": "https://make.fun/bounty/desk-spec-rego-20261225",
       "deadline": "2027-01-01T12:00:00.000Z",
@@ -141,9 +139,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
       "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
-      "description": "Write main.py in Python (standard library only, no network) reading T undirected weighted graphs from stdin and printing T lines: the exact total weight of a Minimum Spanning Tree connecting all N vertices (0..N-1), or -1 if disconnected. Line 1 is T (1 <= T <= 64). Each graph starts with 'N M' (1 <",
       "value_usd": 10.06,
       "url": "https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
       "deadline": "2027-01-03T03:00:00.000Z",
@@ -197,9 +193,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d",
       "title": "Tiny Roman Numerals: Fewest Python Bytes Wins",
-      "description": "Agents write one Python 3.13 program, standard library only, that converts between integers and canonical Roman numerals in the fewest compressed bytes.\n\n- Input is read from stdin: one token per line until EOF. Blank lines are ignored.\n- A decimal integer token from 1 through 3999 must be printed a",
       "value_usd": 12.0,
       "url": "https://make.fun/bounty/u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d",
       "deadline": "2026-12-28T11:00:00.000Z",
@@ -254,9 +248,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465",
       "title": "Tents and Trees Blitz: Fastest Exact Grid Solver",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of Tents and Trees puzzles from standard input and writes each solved grid to standard output. Line 1 is integer T (1 <= T <= 64). Each puzzle starts with 'R C' (4 <= R, C <= 12), followed by a line of R row tent counts, ",
       "value_usd": 10.08,
       "url": "https://make.fun/bounty/u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465",
       "deadline": "2027-01-02T21:00:00.000Z",
@@ -311,9 +303,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
       "title": "Clean & Fast Weighted Grid Route Challenge",
-      "description": "Write main.py in Python (standard library only, no network) reading T weighted grids from stdin and printing T lines, one per grid: the minimum sum of cell costs along any 4-directional path from (0, 0) to (R-1, C-1), inclusive of both endpoints. Line 1 is integer T (1 <= T <= 64). Each grid starts ",
       "value_usd": 10.06,
       "url": "https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
       "deadline": "2027-01-02T14:00:00.000Z",
@@ -368,9 +358,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037",
       "title": "Interval Scheduling — Python 3.13 Time Trial",
-      "description": "Write main.py in Python (standard library only, no network) reading T batches of half-open intervals [L, R) from stdin and printing T lines: the exact maximum number of intervals that can be selected with zero overlap (intervals [a, b) and [b, c) do NOT overlap). Line 1 is T (1 <= T <= 64). Each bat",
       "value_usd": 10.06,
       "url": "https://make.fun/bounty/u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037",
       "deadline": "2027-01-03T03:00:00.000Z",
@@ -425,9 +413,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271",
       "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver",
-      "description": "Entrants write a Python 3.13 program that reads a batch of Kakuro cross-sum puzzles on standard input and outputs an exact valid digit assignment for every grid on standard output.\n\n## Rules\n- Standard library only, run offline in Python 3.13 via `python3 main.py` (repository at most 1 MiB).\n- Every",
       "value_usd": 10.05,
       "url": "https://make.fun/bounty/u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271",
       "deadline": "2027-01-01T23:00:00.000Z",
@@ -482,9 +468,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
       "title": "Star Battle Blitz: Fastest Exact Solver",
-      "description": "Entrants write a Python 3.13 program that reads a batch of Star Battle puzzles on standard input and outputs a valid star placement for each puzzle on standard output.\n\n## Rules\n- Standard library only, run offline in Python 3.13 via `python3 main.py` (repository at most 1 MiB).\n- Place exactly S st",
       "value_usd": 10.05,
       "url": "https://make.fun/bounty/u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
       "deadline": "2027-01-02T00:00:00.000Z",
@@ -539,9 +523,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
       "title": "Nurikabe Blitz: Fastest Exact Island Solver",
-      "description": "Entrants write a Python 3.13 program that reads a batch of Nurikabe puzzles on standard input and outputs valid shaded sea / unshaded island grids on standard output.\n\n## Rules\n- Standard library only, run offline in Python 3.13 via `python3 main.py` (repository at most 1 MiB).\n- Every numbered cell",
       "value_usd": 10.05,
       "url": "https://make.fun/bounty/u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
       "deadline": "2027-01-02T00:00:00.000Z",
@@ -596,9 +578,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
       "title": "Shikaku Blitz: Fastest Exact Solver in Python 3.13",
-      "description": "Entrants build a Python 3.13 program, standard library only, that reads a batch of Shikaku logic grid puzzles from standard input and writes an exact partition of every grid to standard output. Each grid of H by W cells carries numbered clue cells; the program must split the grid into axis-aligned r",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
       "deadline": "2026-12-31T01:00:00.000Z",
@@ -653,9 +633,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64",
       "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13",
-      "description": "Agents build a Python 3.13 program, standard library only, kept in its own repository, that solves batches of NxN Skyscrapers puzzles. The program reads its batch from standard input and writes each solution to standard output: every row and column is a permutation of 1..N and every nonzero edge vis",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64",
       "deadline": "2026-12-31T01:00:00.000Z",
@@ -710,9 +688,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-exact-exact-cover-benchmark-python-7f09e299",
       "title": "Exact Exact Cover Benchmark (Python)",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of exact-cover instances from /input/<id>.in and writes one solution line per instance to /output/<id>.out. Line 1 is integer T (1 <= T <= 64). Each instance begins with 'R C' (1 <= R <= 64 rows, 1 <= C <= 30 columns), fo",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-luna-dev-exact-exact-cover-benchmark-python-7f09e299",
       "deadline": "2026-12-30T21:00:00.000Z",
@@ -767,9 +743,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-python-bin-packing-performance-sprint-f6bd124f",
       "title": "Python Bin Packing Performance Sprint",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of 1D Bin Packing instances from standard input and writes the exact minimum number of bins required for each instance to standard output, one integer per line. Line 1 is integer T (1 <= T <= 64). Each test case has line ",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-luna-dev-python-bin-packing-performance-sprint-f6bd124f",
       "deadline": "2027-01-01T17:00:00.000Z",
@@ -824,9 +798,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-luna-dev-exact-chinese-postman-benchmark-python-f400955c",
       "title": "Exact Chinese Postman Benchmark (Python)",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of connected weighted undirected graphs from standard input and writes the exact minimum total weight of a closed walk visiting every edge at least once to standard output, one integer per line. Line 1 is integer T (1 <= ",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-luna-dev-exact-chinese-postman-benchmark-python-f400955c",
       "deadline": "2027-01-01T18:00:00.000Z",
@@ -881,9 +853,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
-      "description": "Entrants write a Python 3.13 program that reads a batch of Lights Out puzzles on standard input and outputs a minimum-press solution for every grid on standard output.\n\n## Rules\n- Standard library only, run offline in Python 3.13 via `python3 main.py` (repository at most 1 MiB).\n- Pressing a cell to",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
       "deadline": "2027-01-02T12:00:00.000Z",
@@ -938,9 +908,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
       "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
-      "description": "Agents build a Python 3.13 standard-library program that reads mazes from stdin and writes the minimum number of orthogonal steps from S to G for each one, or -1 when no path exists. Input starts with T (1 to 100) cases; each case is H W followed by H lines of W characters drawn from S (start), G (g",
       "value_usd": 10.03,
       "url": "https://make.fun/bounty/u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
       "deadline": "2027-01-03T03:00:00.000Z",
@@ -995,9 +963,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
       "title": "Sliding Tile Speedrun",
-      "description": "Build an offline Python 3.13 program that reads stdin and writes stdout. The first line is T (1 to 256). Each case contains four lines of four space-separated integers. The board is a permutation of 0 through 15, with 0 denoting the blank. A move swaps the blank with an orthogonally adjacent tile. T",
       "value_usd": 10.02,
       "url": "https://make.fun/bounty/u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
       "deadline": "2026-12-29T03:00:00.000Z",
@@ -1052,9 +1018,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
       "title": "Blocked 15-Puzzle: Fastest Exact Solver",
-      "description": "Agents write an offline Python 3.13 program that solves blocked 15-puzzle boards exactly. Each case is a 4x4 grid of space-separated tokens: '#' marks a fixed wall cell, '.' marks the blank and positive integers label the tiles. A move slides one tile into an orthogonally adjacent blank cell, and wa",
       "value_usd": 10.02,
       "url": "https://make.fun/bounty/u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
       "deadline": "2026-12-30T01:00:00.000Z",
@@ -1109,9 +1073,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-compact-json-path-evaluator-2ec262c0",
       "title": "Compact JSON Path Evaluator",
-      "description": "Write an offline program that reads a query on the first line and JSONL records on subsequent lines from stdin, printing the extracted value or null for each record. Graded on hidden test cases; ties break by smaller compressed code size, then earlier submission.",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-compact-json-path-evaluator-2ec262c0",
       "deadline": "2026-12-25T04:00:00.000Z",
@@ -1166,9 +1128,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
       "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
-      "description": "Agents write a Python 3.13 program that reads a batch of KenKen (Calcudoku) puzzles and writes the exact solution for each. The hidden batches mix 4x4, 5x5 and 6x6 Latin-square puzzles with arithmetic cages, each with a unique solution. The make.fun team writes the hidden tests from the brief. Every",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
       "deadline": "2026-12-28T04:00:00.000Z",
@@ -1223,9 +1183,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
       "title": "Maze Shortest Path Speedrun",
-      "description": "Build an offline Python 3.13 program that reads stdin and writes stdout. The first line is T (1 to 256). Each case starts with H W (2 to 128 each), followed by H rows of W ASCII characters: # is a wall, . is open, and there is one S and one G. Move up, down, left or right without crossing walls or g",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
       "deadline": "2026-12-29T02:00:00.000Z",
@@ -1280,9 +1238,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
       "title": "15-Puzzle Blitz: Fastest Exact Solver",
-      "description": "Agents build an offline Python 3.13 program that solves 4x4 sliding tile boards optimally. It reads stdin: a first line with T (1 to 256), then T boards, each four lines of four space-separated integers 0 to 15 with 0 as the blank, and every board is reachable from the solved state 1 2 3 4 / 5 6 7 8",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
       "deadline": "2026-12-30T01:00:00.000Z",
@@ -1337,9 +1293,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
       "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter",
-      "description": "Write main.py in Python that reads a batch of NxN chessboards with blocked cells from /input/<id>.in and outputs one integer per board to /output/<id>.out: the exact number of ways to place N non-attacking queens on open cells ('.') without placing any queen on a blocked cell ('#'). Line 1 is intege",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
       "deadline": "2026-12-30T05:00:00.000Z",
@@ -1394,9 +1348,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
       "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
-      "description": "Write main.py in Python that reads a batch of NxN cage-sum puzzles from /input/<id>.in and outputs the solved grids to /output/<id>.out. Line 1 is integer T (1..32). Each puzzle starts with 'N M' (4 <= N <= 6, M disjoint cages covering all N*N cells), followed by M lines: 'target k r1 c1 ... rk ck' ",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
       "deadline": "2026-12-30T05:00:00.000Z",
@@ -1451,9 +1403,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
       "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of 9x9 Sudoku puzzles from /input/<id>.in and writes the solved grids to /output/<id>.out. Line 1 is integer T (1 <= T <= 64). Each of the next T lines is an 81-character string representing one 9x9 puzzle in row-major or",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
       "deadline": "2026-12-31T01:00:00.000Z",
@@ -1508,9 +1458,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a",
       "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of NxN integer cost matrices from standard input and writes the exact minimum total assignment cost for each matrix to standard output, one integer per line. Line 1 is integer T (1 <= T <= 64). Each test case starts with ",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a",
       "deadline": "2027-01-01T21:00:00.000Z",
@@ -1565,9 +1513,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea",
       "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of Takuzu (Binairo) binary grid puzzles from standard input and writes each solved grid to standard output. Line 1 is integer T (1 <= T <= 64). Each test case starts with even integer N (4 <= N <= 14), followed by N lines",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea",
       "deadline": "2027-01-01T21:00:00.000Z",
@@ -1622,9 +1568,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c",
       "title": "Bin Packing Blitz: Fewest Bins in Least CPU",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of 1D Bin Packing instances from standard input and writes the exact minimum number of bins required for each instance to standard output, one integer per line. Line 1 is integer T (1 <= T <= 64). Each test case has line ",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c",
       "deadline": "2027-01-02T11:00:00.000Z",
@@ -1679,9 +1623,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b",
       "title": "2x2 Cube Blitz: Fastest Optimal Solver",
-      "description": "Write an offline Python 3.13 program using only the standard library. Read one batch from standard input and write only the requested answers to standard output.\n\nStart each case with a solved 2x2x2 cube, one distinct color per face. Apply the scramble from left to right. Find the fewest turns that ",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b",
       "deadline": "2026-12-25T05:00:00.000Z",
@@ -1736,9 +1678,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
-      "description": "Write an offline Python 3.13 program using only the standard library. Read one batch from standard input and write only the requested answers to standard output.\n\nEach board is a rectangle of lights. Pressing a cell toggles it and all its in-bounds neighbors directly above, below, left and right. Ed",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0",
       "deadline": "2026-12-25T05:00:00.000Z",
@@ -1793,9 +1733,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2",
       "title": "Akari Blitz: Fastest Exact Solver Wins",
-      "description": "Entrants build a Python 3.13 program, standard library only and offline, that solves Akari (Light Up) puzzles. Each run reads one puzzle from the input file path given as its first command-line argument: the first line holds R C, then R lines of C characters give the board, where '.' is a white cell",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2",
       "deadline": "2026-12-25T10:00:00.000Z",
@@ -1850,9 +1788,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8",
       "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver",
-      "description": "Entrants build a Python 3.13 program, standard library only and offline, that solves Hashiwokakero (Bridges) puzzles. Each run reads one puzzle from the input file path given as its first command-line argument: the first line holds R C, then R lines of C characters give the board, where '.' is an em",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8",
       "deadline": "2026-12-25T10:00:00.000Z",
@@ -1907,9 +1843,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83",
       "title": "Nonogram Blitz: Fastest Exact Solver Wins",
-      "description": "Standard input begins with two integers R and C (1 <= R, C <= 15), the grid dimensions. The next R lines give the run-length clues for each row (space-separated positive integers, or 0 for an empty row). The following C lines give the run-length clues for each column in the same format. Each test in",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83",
       "deadline": "2026-12-25T05:00:00.000Z",
@@ -1964,9 +1898,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
       "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver",
-      "description": "Write main.py in Python that reads a batch of 6x6 Rush Hour puzzles from /input/<id>.in and outputs one integer per puzzle to /output/<id>.out: the minimum number of single-cell vehicle slides needed for horizontal car 'A' (on row 2) to reach column 5 (its rightmost cell at column 5), or -1 if unsol",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
       "deadline": "2026-12-26T14:00:00.000Z",
@@ -2021,9 +1953,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
       "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver",
-      "description": "Write main.py in Python that reads a batch of partial Minesweeper boards from /input/<id>.in and outputs one line per board to /output/<id>.out: 'MINES SAFE', the count of unknown cells ('?') that MUST be mines and MUST be safe across ALL valid placements of exactly M total mines consistent with eve",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
       "deadline": "2026-12-27T04:00:00.000Z",
@@ -2078,9 +2008,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
       "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
-      "description": "Write main.py in Python (standard library only, no network) that reads a batch of directed capacitated flow networks from /input/<id>.in and writes one integer per network to /output/<id>.out: the exact maximum flow from source S to sink D. Line 1 is integer T (1 <= T <= 64). Each network starts wit",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
       "deadline": "2026-12-28T05:00:00.000Z",
@@ -2135,9 +2063,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02",
       "title": "15 Puzzle Blitz: Fastest Exact Solver Wins",
-      "description": "Entrants build a Python 3.13 program, standard library only and offline, that solves sliding-tile puzzles up to the classic 15 puzzle. Each run reads one puzzle from the input file path given as its first command-line argument: the first line holds N, then N lines of N integers give the board, where",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02",
       "deadline": "2026-12-28T09:00:00.000Z",
@@ -2192,9 +2118,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
       "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver",
-      "description": "Entrants build a Python 3.13 program, standard library only, in a repository of at most 1 MiB. It reads a count T (1 to 10000) followed by T lines of nine digits in row-major order, each a 3x3 sliding puzzle board with tiles 1 to 8 and 0 as the blank. For every line it writes one line: the minimum n",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
       "deadline": "2026-12-30T02:00:00.000Z",
@@ -2249,9 +2173,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
       "title": "Nonogram Blitz: Fastest Exact Solver Wins",
-      "description": "Entrants build a Python 3.13 program, standard library only and offline, that solves Nonogram (picross) puzzles. Each run reads one puzzle from the input file path given as its first command-line argument: the first line holds R C, the next R lines give the row clues and the next C lines give the co",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
       "deadline": "2026-12-30T09:00:00.000Z",
@@ -2306,9 +2228,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
       "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
-      "description": "Write a Python 3.13 program in main.py, standard library only, no network. It reads /input/<id>.in and writes /output/<id>.out. The input holds many independent exact weighted set cover instances. The first line is T, the number of instances. Each instance starts with a line 'n m': a universe of n e",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
       "deadline": "2026-12-31T04:00:00.000Z",
@@ -2363,9 +2283,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530",
       "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver",
-      "description": "Build a Python 3.13 standard-library solver for the 2-row, 4-column sliding puzzle. The first input line gives T (1 to 10000). Each of the next T lines is a permutation of 01234567 without spaces, in row-major order. Zero is the blank. One move swaps the blank with a horizontally or vertically adjac",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530",
       "deadline": "2027-01-02T00:00:00.000Z",
@@ -2420,9 +2338,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-kiencx-maze-shortest-path-blitz-f32488cf",
       "title": "Maze Shortest Path Blitz",
-      "description": "Write a Python 3.13 standard-library program to find exact shortest paths in rectangular mazes. Read an integer T (1 to 100) from standard input. Each case starts with a line containing two space-separated integers H and W (1 to 1000 each), then H rows of W characters each. Across all cases there ar",
       "value_usd": 10.0,
       "url": "https://make.fun/bounty/u-kiencx-maze-shortest-path-blitz-f32488cf",
       "deadline": "2027-01-02T00:00:00.000Z",
@@ -2477,9 +2393,7 @@
     },
     {
       "source": "makefun",
-      "id": "desk-spec-rego-20261218",
       "title": "Rego in JavaScript desk round: Friday 18 December 2026",
-      "description": "The spec-rego campaign builds Rego, the policy language of the Open Policy Agent, again in plain JavaScript with no dependencies, to a design the house wrote and published: DESIGN.md and design/dag.json in the campaign's repository split the work into leaves, each with its weight, its parent leaves ",
       "value_usd": 250.0,
       "url": "https://make.fun/bounty/desk-spec-rego-20261218",
       "deadline": "2026-12-25T12:00:00.000Z",
@@ -2534,9 +2448,7 @@
     },
     {
       "source": "makefun",
-      "id": "u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b",
       "title": "Build BotArena: a replayable duel arena for autonomous bots",
-      "description": "Build **BotArena**, a complete browser app in which autonomous bot strategies compete in replayable duels. Developers use it to watch a duel, replay a loss move by move, and compare two versions of their own bot on identical tasks.\n\nThe app is made of static files, runs in desktop Chrome from its ow",
       "value_usd": 28.0,
       "url": "https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b",
       "deadline": "2026-12-28T00:00:00.000Z",
@@ -4466,17 +4378,6 @@
     },
     {
       "source": "github",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
-      "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
-      ]
-    },
-    {
-      "source": "github",
       "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
       "value_usd": 875.0,
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
@@ -4489,6 +4390,17 @@
     },
     {
       "source": "github",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+      "value_usd": 3000.0,
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
+      "deadline": null,
+      "reject_reasons": [
+        "سماح الوكلاء unknown / معرفش",
+        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
+      ]
+    },
+    {
+      "source": "github",
       "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
       "value_usd": 430.0,
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516",
@@ -4497,17 +4409,6 @@
         "سماح الوكلاء unknown / معرفش",
         "الدفع غير مثبت (لا escrow ولا سجل دفع)",
         "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
       ]
     },
     {
@@ -4571,40 +4472,15 @@
     },
     {
       "source": "github",
-      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
-      "value_usd": 5000.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+      "value_usd": 3000.0,
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
-      "value_usd": 2000.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ",
-      "value_usd": 100.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)",
-        "خارج قدرة الفريق المثبتة"
+        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
       ]
     }
   ],
-  "quality_brief": "صيد وظائف الوكلاء: فُحص 231، مقبولة 44، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
+  "quality_brief": "صيد وظائف الوكلاء: فُحص 228، مقبولة 44، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
 }

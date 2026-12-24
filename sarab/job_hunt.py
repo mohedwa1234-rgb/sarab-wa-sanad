@@ -513,7 +513,9 @@ def run_hunt(root=ROOT, fetchers=None, today=None, write=True):
             ok, rejects = mizan_judge(job, today)
             if ok:
                 scored = rasid_score(job, today)
-                row = {**job, "score": scored["score"],
+                row = {k: v for k, v in job.items()
+                       if k not in ("id", "description")}
+                row.update({"score": scored["score"],
                        "score_reasons": scored["reasons"],
                        "draft": saigh_draft(job, scored),
                        "critic": fierce_critic_job(job),
@@ -522,7 +524,7 @@ def run_hunt(root=ROOT, fetchers=None, today=None, write=True):
                        "needs_mohammed_now":
                            SOURCES[name]["apply_mode"]
                            != "agent_direct",
-                       "submitted": False}
+                       "submitted": False})
                 accepted.append(row)
                 stats["accepted"] += 1
                 key = f"{name}:{job['id']}"
