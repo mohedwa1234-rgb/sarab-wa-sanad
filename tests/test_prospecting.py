@@ -155,7 +155,8 @@ class ProspectingTest(unittest.TestCase):
 
     def test_website_closing_matches_offer(self):
         pages = [{"url": "https://example.ps/",
-                  "text": "شركة تجريبية. info@example.ps © 2026",
+                  "text": "مطعم تجريبي، قائمة طعام ومنتجاتنا. "
+                          "info@example.ps © 2026",
                   "has_viewport": True}]
         signals = P.extract_signals(COMPANY, pages)
         draft = P.saigh_prospect_draft(COMPANY, signals)
@@ -168,15 +169,73 @@ class ProspectingTest(unittest.TestCase):
         self.assertIn("ملكية الدومين", draft["body"])
         self.assertNotIn("التقرير خاص", draft["body"])
         email = P.published_general_email(pages, COMPANY["host"])
+        profile = P.company_profile(COMPANY, pages)
+        self.assertTrue(profile["public_sales"])
         decision, _ = P.mizan_prospect_judge(
-            COMPANY, signals, email, draft)
+            COMPANY, signals, email, draft, profile=profile)
         self.assertEqual(decision, "accept")
         # ميزان rejects the security closing inside a website draft.
         bad = dict(draft, body=draft["body"].replace(
             "معاينة قبل/بعد", "التقرير خاص"))
         decision2, _ = P.mizan_prospect_judge(
-            COMPANY, signals, email, bad)
+            COMPANY, signals, email, bad, profile=profile)
         self.assertEqual(decision2, "reject")
+
+    def test_tech_company_never_website_offer(self):
+        # ADHAM case: enterprise software firm, no online order —
+        # that is not a need and a website offer convinces nobody.
+        company = {"name": "ADHAM Inc.",
+                   "website": "https://adham.ps",
+                   "host": "adham.ps", "sector": "company"}
+        pages = [{"url": "https://adham.ps/",
+                  "text": "Enterprise Software & Technology "
+                          "Solutions. Custom Software Development, "
+                          "Managed Hosting Services, support for "
+                          "banks. info@adham.ps © 2020",
+                  "has_viewport": True}]
+        profile = P.company_profile(company, pages)
+        self.assertTrue(profile["is_tech"])
+        signals = P.extract_signals(company, pages)
+        self.assertFalse(any(s["offer"] == "website"
+                             for s in signals))
+        email = P.published_general_email(pages, company["host"])
+        fake = [{"kind": "online_sales_gap", "score": 15,
+                 "offer": "website",
+                 "evidence_url": "https://adham.ps/",
+                 "evidence": "لا ذكر لطلب أونلاين"}]
+        scored = P.rasid_prospect(company, fake, email,
+                                  profile=profile)
+        self.assertFalse(scored["eligible"])
+        draft = P.saigh_prospect_draft(company, fake)
+        decision, reason = P.mizan_prospect_judge(
+            company, fake, email, draft, profile=profile)
+        self.assertEqual(decision, "reject")
+        self.assertIn("does not fit", reason)
+
+    def test_online_gap_needs_public_sales_activity(self):
+        # B2B factory with no online order: no convincing reason.
+        pages = [{"url": "https://example.ps/",
+                  "text": "مصنع تجريبي للحديد. info@example.ps "
+                          "© 2026",
+                  "has_viewport": True}]
+        signals = P.extract_signals(COMPANY, pages)
+        self.assertFalse(any(s["kind"] == "online_sales_gap"
+                             for s in signals))
+        profile = P.company_profile(COMPANY, pages)
+        self.assertFalse(profile["public_sales"])
+        fake = [{"kind": "online_sales_gap", "score": 15,
+                 "offer": "website",
+                 "evidence_url": "https://example.ps/",
+                 "evidence": "لا ذكر لطلب أونلاين"}]
+        email = P.published_general_email(pages, COMPANY["host"])
+        scored = P.rasid_prospect(COMPANY, fake, email,
+                                  profile=profile)
+        self.assertFalse(scored["eligible"])
+        draft = P.saigh_prospect_draft(COMPANY, fake)
+        decision, reason = P.mizan_prospect_judge(
+            COMPANY, fake, email, draft, profile=profile)
+        self.assertEqual(decision, "reject")
+        self.assertIn("no convincing reason", reason)
 
     def test_send_policy_limits_and_no_live_sender(self):
         ok, why = P.can_send([], "2026-12-24", approved=True,
@@ -260,3 +319,60 @@ class OsmMapFallbackTest(unittest.TestCase):
         </osm>"""
         companies = P.parse_osm_map(xml)
         self.assertEqual([c["name"] for c in companies], ["Factory A"])
+
+
+class MiddleEastTest(unittest.TestCase):
+    def test_wikidata_parse_excludes_banks_and_universities(self):
+        payload = {"results": {"bindings": [
+            {"itemLabel": {"value": "مصنع الشرق"},
+             "website": {"value": "https://factory-me.ps"},
+             "hqLabel": {"value": "نابلس"}},
+            {"itemLabel": {"value": "بنك الشرق"},
+             "website": {"value": "https://bank-me.ps"}},
+            {"itemLabel": {"value": "جامعة الشرق"},
+             "website": {"value": "https://uni-me.ps"}},
+        ]}}
+        def transport(url, data=None, timeout=10, limit=400_000):
+            return json.dumps(payload).encode(), url
+        rows = P.discover_wikidata("فلسطين", "Q219060",
+                                   transport=transport)
+        self.assertEqual([r["host"] for r in rows], ["factory-me.ps"])
+        self.assertEqual(rows[0]["country"], "فلسطين")
+        self.assertEqual(rows[0]["city"], "نابلس")
+
+    def test_middle_east_caps_rank_and_excludes_contacted(self):
+        companies, pages = [], {}
+        for i in range(6):
+            host = f"me{i}.ps"
+            companies.append({
+                "name": f"شركة {i}", "website": f"https://{host}",
+                "host": host, "country": "فلسطين", "city": "نابلس"})
+            pages[f"https://{host}"] = (
+                "<html><head><meta name='viewport'></head><body>"
+                f"تصدير إلى أسواق عالمية info@{host} © 2026"
+                "</body></html>")
+        companies.append({"name": "ADHAM Inc.",
+                          "website": "https://adham.ps",
+                          "host": "adham.ps", "country": "فلسطين",
+                          "city": "نابلس"})
+        coverage = {"فلسطين": {"discovered_with_website": 7,
+                                "cities": ["نابلس"],
+                                "source_errors": []}}
+        with tempfile.TemporaryDirectory() as tmp:
+            report = P.run_middle_east(
+                root=Path(tmp), transport=transport_for(pages),
+                contacted=["me0.ps"], max_checked=10,
+                max_targeted=3, workers=2,
+                gather=lambda transport=None: (companies, coverage))
+            md = (Path(tmp) / "work/results"
+                  / "prospecting-middle-east-latest.md")
+            self.assertTrue(md.exists())
+        self.assertEqual(report["sent"], 0)
+        self.assertLessEqual(len(report["drafts"]), 3)
+        self.assertTrue(all(d["sent"] is False
+                            for d in report["drafts"]))
+        hosts = {d["host"] for d in report["drafts"]}
+        self.assertNotIn("me0.ps", hosts)
+        self.assertNotIn("adham.ps", hosts)
+        self.assertEqual(
+            report["coverage"]["فلسطين"]["checked"], 5)

@@ -1,11 +1,12 @@
 {
   "at": "2026-12-24",
-  "dry_run": true,
-  "sent": 0,
+  "dry_run": false,
+  "sent": 1,
   "counts": {
     "checked": 16,
-    "eligible_drafts": 2,
-    "rejected": 14
+    "eligible_drafts": 1,
+    "rejected": 15,
+    "sent": 1
   },
   "drafts": [
     {
@@ -14,25 +15,14 @@
       "offer": "security",
       "signal": "expansion",
       "body": "مرحباً فريق شركة اسراء للبرمجة والكمبيوتر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا إعلانكم افتتاح فرع في رام الله.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
+      "sent": true,
+      "needs_approval": false,
       "email": "info@iscosoft.com",
       "email_source": "https://www.iscosoft.com/",
       "email_domain_status": "same",
-      "score": 90
-    },
-    {
-      "company": "ADHAM Inc.",
-      "host": "adham.ps",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "body": "مرحباً فريق ADHAM Inc.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@adham.ps",
-      "email_source": "https://www.adham.ps/",
-      "email_domain_status": "same",
-      "score": 65
+      "score": 90,
+      "sent_at": "2026-12-24",
+      "sent_note": "sent with Mohammed approval from second mailbox"
     }
   ],
   "results": [
@@ -276,9 +266,10 @@
       },
       "email_published": true,
       "email_source": "https://www.iscosoft.com/",
-      "decision": "accept",
+      "decision": "sent",
       "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "email_domain_status": "same"
+      "email_domain_status": "same",
+      "sent_at": "2026-12-24"
     },
     {
       "name": "الحجاوي للأزياء",
@@ -374,9 +365,11 @@
       },
       "email_published": true,
       "email_source": "https://www.adham.ps/",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "email_domain_status": "same"
+      "decision": "reject",
+      "email_domain_status": "same",
+      "reasons": [
+        "شركة برمجيات/تقنية مؤسسات، عرض الموقع غير مناسب، إشارة غياب طلب أونلاين غير مقنعة / tech company, website offer does not fit, unconvincing signal (withdrawn 2026-12-24, Mohammed)"
+      ]
     }
   ],
   "send_policy": {
