@@ -4,154 +4,12 @@
   "sent": 0,
   "counts": {
     "checked": 300,
-    "eligible_drafts": 30,
-    "rejected": 270
+    "eligible_drafts": 2,
+    "rejected": 270,
+    "weak_drafts": 19,
+    "fallen_drafts": 9
   },
   "drafts": [
-    {
-      "company": "مجموعة فخرو",
-      "host": "fakhro.com",
-      "country": "البحرين",
-      "city": "المنامة",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://www.fakhro.com/",
-      "body": "مرحباً فريق مجموعة فخرو،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@fakhro.com",
-      "email_source": "https://fakhro.com/",
-      "email_domain_status": "same",
-      "score": 100
-    },
-    {
-      "company": "كتارا للضيافة",
-      "host": "katarahospitality.com",
-      "country": "قطر",
-      "city": "الدوحة",
-      "offer": "security",
-      "signal": "export",
-      "signal_score": 20,
-      "evidence": "ation across its properties in Qatar and key international markets. As Qatar’s flagship hospitality organizatio",
-      "evidence_url": "https://www.katarahospitality.com/",
-      "body": "مرحباً فريق كتارا للضيافة،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن منتجاتكم تصل إلى أسواق خارجية.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@katarahospitality.com",
-      "email_source": "https://www.katarahospitality.com/",
-      "email_domain_status": "same",
-      "score": 100
-    },
-    {
-      "company": "أموك",
-      "host": "amoceg.com",
-      "country": "مصر",
-      "city": null,
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://amoceg.com",
-      "body": "مرحباً فريق أموك،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@amoceg.com",
-      "email_source": "https://amoceg.com/en",
-      "email_domain_status": "same",
-      "score": 100
-    },
-    {
-      "company": "Kurdi Group",
-      "host": "kurdigroup.jo",
-      "country": "الأردن",
-      "city": "عَمَّان",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://kurdigroup.jo/",
-      "body": "مرحباً فريق Kurdi Group،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@kurdigroup.jo",
-      "email_source": "http://kurdigroup.jo/",
-      "email_domain_status": "same",
-      "score": 85
-    },
-    {
-      "company": "باكستيج للإنتاج",
-      "host": "backstageproduction.me",
-      "country": "لبنان",
-      "city": "بيروت",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://www.backstageproduction.me",
-      "body": "مرحباً فريق باكستيج للإنتاج،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@backstageproduction.me",
-      "email_source": "https://backstageproduction.me/",
-      "email_domain_status": "same",
-      "score": 85
-    },
-    {
-      "company": "شركة التقدم للصناعات الدوائية",
-      "host": "tqpharma.com",
-      "country": "الأردن",
-      "city": null,
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://tqpharma.com/",
-      "body": "مرحباً فريق شركة التقدم للصناعات الدوائية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@tqpharma.com",
-      "email_source": "https://tqpharma.com/",
-      "email_domain_status": "same",
-      "score": 85
-    },
-    {
-      "company": "Al Ghurair Investment LLC",
-      "host": "al-ghurair.com",
-      "country": "الإمارات",
-      "city": "دبي",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://www.al-ghurair.com/",
-      "body": "مرحباً فريق Al Ghurair Investment LLC،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "contact@al-ghurair.com",
-      "email_source": "https://al-ghurair.com/en/home/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziPY0cDYzcgw2MLF0dXQzMjA3C3IKcg02d_Qz0C7IdFQFiVxCT/",
-      "email_domain_status": "same",
-      "score": 85
-    },
-    {
-      "company": "Al Sulaiteen Agricultural & Industrial Complex (Qatar)",
-      "host": "saic.com.qa",
-      "country": "قطر",
-      "city": null,
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://saic.com.qa",
-      "body": "مرحباً فريق Al Sulaiteen Agricultural & Industrial Complex (Qatar)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@saic.com.qa",
-      "email_source": "http://saic.com.qa",
-      "email_domain_status": "same",
-      "score": 85
-    },
     {
       "company": "TAQAT",
       "host": "taqat-gaza.com",
@@ -168,25 +26,25 @@
       "email": "info@taqat-gaza.com",
       "email_source": "https://www.taqat-gaza.com/en",
       "email_domain_status": "same",
-      "score": 80
-    },
-    {
-      "company": "شركة مصانع الزيوت النباتية",
-      "host": "voic.ps",
-      "country": "فلسطين",
-      "city": "نابلس",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://www.voic.ps/index.php/ar/",
-      "body": "مرحباً فريق شركة مصانع الزيوت النباتية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@voic.ps",
-      "email_source": "https://www.voic.ps/index.php/ar/contact-ar",
-      "email_domain_status": "same",
-      "score": 80
+      "score": 80,
+      "tier": "strong",
+      "critic_objections": [
+        {
+          "objection": "التوظيف/التوسع ما يعني إننا بدنا خدمة أمن خارجية",
+          "answer": "صح، هو توقيت مناسب للعرض مش إثبات حاجة؛ الرسالة بتقول لاحظنا، ما بتدّعي أكثر",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
     },
     {
       "company": "شركة المشاريع المتعددة",
@@ -204,349 +62,25 @@
       "email": "info@mpciraq.com",
       "email_source": "https://mpciraq.com/en",
       "email_domain_status": "same",
-      "score": 75
-    },
-    {
-      "company": "بتروسبورت",
-      "host": "petrosport.com",
-      "country": "مصر",
-      "city": "القاهرة",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://petrosport.com/",
-      "body": "مرحباً فريق بتروسبورت،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "sales@petrosport.com",
-      "email_source": "https://petrosport.com/",
-      "email_domain_status": "same",
-      "score": 70
-    },
-    {
-      "company": "الخليج العالمية للحفر",
-      "host": "gdi.com.qa",
-      "country": "قطر",
-      "city": "الدوحة",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://www.gdi.com.qa",
-      "body": "مرحباً فريق الخليج العالمية للحفر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@gdi.com.qa",
-      "email_source": "https://www.gdi.com.qa/",
-      "email_domain_status": "same",
-      "score": 70
-    },
-    {
-      "company": "الشركة العربية لبناء وإصلاح السفن",
-      "host": "asry.net",
-      "country": "البحرين",
-      "city": "الحد",
-      "offer": "security",
-      "signal": "insecure_http",
-      "signal_score": 20,
-      "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://www.asry.net/",
-      "body": "مرحباً فريق الشركة العربية لبناء وإصلاح السفن،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@asry.net",
-      "email_source": "https://www.asry.net:443/",
-      "email_domain_status": "same",
-      "score": 70
-    },
-    {
-      "company": "قطر للاستثمارات الرياضية",
-      "host": "qsi.com.qa",
-      "country": "قطر",
-      "city": "الدوحة",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://www.qsi.com.qa/",
-      "body": "مرحباً فريق قطر للاستثمارات الرياضية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@qsi.com.qa",
-      "email_source": "https://www.qsi.com.qa/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "شركة مطاحن القمح الذهبي",
-      "host": "gwmc.ps",
-      "country": "فلسطين",
-      "city": "برهام",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
-      "evidence_url": "https://www.gwmc.ps/ar",
-      "body": "مرحباً فريق شركة مطاحن القمح الذهبي،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@gwmc.ps",
-      "email_source": "https://www.gwmc.ps/ar",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "الشركة العمانية لإنتاج الذخائر",
-      "host": "ompc.om",
-      "country": "عُمان",
-      "city": "لزغ",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
-      "evidence_url": "https://ompc.om",
-      "body": "مرحباً فريق الشركة العمانية لإنتاج الذخائر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "sales@ompc.om",
-      "email_source": "https://ompc.om/contact-us/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "بروة العقارية",
-      "host": "barwa.com.qa",
-      "country": "قطر",
-      "city": "الدوحة",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
-      "evidence_url": "https://www.barwa.com.qa/home",
-      "body": "مرحباً فريق بروة العقارية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@barwa.com.qa",
-      "email_source": "https://www.barwa.com.qa/contact",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "Wathba Investment Co.",
-      "host": "wathba.com",
-      "country": "الأردن",
-      "city": null,
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
-      "evidence_url": "https://wathba.com/",
-      "body": "مرحباً فريق Wathba Investment Co.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "mail@wathba.com",
-      "email_source": "https://wathba.com/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "جمهوري ش.م.",
-      "host": "jamhouri.com",
-      "country": "لبنان",
-      "city": "بعبدا",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
-      "evidence_url": "https://www.jamhouri.com/",
-      "body": "مرحباً فريق جمهوري ش.م.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "contact@jamhouri.com",
-      "email_source": "https://www.jamhouri.com/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "Iconic Company Iraq",
-      "host": "iconic-ltd.net",
-      "country": "العراق",
-      "city": "أربيل",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://iconic-ltd.net",
-      "body": "مرحباً فريق Iconic Company Iraq،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@iconic-ltd.net",
-      "email_source": "https://iconic-ltd.net/contact-us/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "YPG Motorsport",
-      "host": "ypgmotorsport.com",
-      "country": "الكويت",
-      "city": "ماساهيكو مورينو",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 2 صفحة مفحوصة",
-      "evidence_url": "https://ypgmotorsport.com",
-      "body": "مرحباً فريق YPG Motorsport،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "sales@ypgmotorsport.com",
-      "email_source": "https://ypgmotorsport.com",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "Union Pharmaceutique d'Orient (Lebanon)",
-      "host": "upo.com.lb",
-      "country": "لبنان",
-      "city": null,
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
-      "evidence_url": "https://upo.com.lb/",
-      "body": "مرحباً فريق Union Pharmaceutique d'Orient (Lebanon)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@upo.com.lb",
-      "email_source": "https://upo.com.lb/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "DSS (داتا شيب سبيس)",
-      "host": "dss-research.com",
-      "country": "العراق",
-      "city": "بغداد",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
-      "evidence_url": "https://www.dss-research.com",
-      "body": "مرحباً فريق DSS (داتا شيب سبيس)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@dss-research.com",
-      "email_source": "https://www.dss-research.com",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "KIRA",
-      "host": "kiraco.org",
-      "country": "الكويت",
-      "city": "مدينة الكويت",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://kiraco.org",
-      "body": "مرحباً فريق KIRA،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@kiraco.org",
-      "email_source": "https://kiraco.org/about",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "Omnipharma s.a.l. (Lebanon)",
-      "host": "omnipharma.com",
-      "country": "لبنان",
-      "city": null,
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://omnipharma.com/",
-      "body": "مرحباً فريق Omnipharma s.a.l. (Lebanon)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@omnipharma.com",
-      "email_source": "https://omnipharma.com/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "TRUE For General Trading & Contracting Co.",
-      "host": "true.com.kw",
-      "country": "الكويت",
-      "city": null,
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://true.com.kw",
-      "body": "مرحباً فريق TRUE For General Trading & Contracting Co.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@true.com.kw",
-      "email_source": "https://true.com.kw",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "Cheez Hospitality",
-      "host": "cheezhospitality.com",
-      "country": "لبنان",
-      "city": "أثينا",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
-      "evidence_url": "https://www.cheezhospitality.com/",
-      "body": "مرحباً فريق Cheez Hospitality،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "hello@cheezhospitality.com",
-      "email_source": "https://www.cheezhospitality.com/",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "مصر للبترول",
-      "host": "misrpetroleum.com.eg",
-      "country": "مصر",
-      "city": "القاهرة",
-      "offer": "website",
-      "signal": "old_site",
-      "signal_score": 15,
-      "evidence": "حقوق نشر 2019 على الموقع",
-      "evidence_url": "https://www.misrpetroleum.com.eg/MisrPetroleumArabic/index.html",
-      "body": "مرحباً فريق مصر للبترول،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم لم يُحدَّث منذ سنوات.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@misrpetroleum.com.eg",
-      "email_source": "https://www.misrpetroleum.com.eg/MisrPetroleumArabic/index.html",
-      "email_domain_status": "same",
-      "score": 65
-    },
-    {
-      "company": "دانا فاكتوري",
-      "host": "dana-factory.com",
-      "country": "الكويت",
-      "city": "مدينة الكويت",
-      "offer": "website",
-      "signal": "online_sales_gap",
-      "signal_score": 15,
-      "evidence": "لا ذكر لطلب أو حجز أونلاين في 2 صفحة مفحوصة",
-      "evidence_url": "https://dana-factory.com",
-      "body": "مرحباً فريق دانا فاكتوري،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
-      "sent": false,
-      "needs_approval": true,
-      "email": "info@dana-factory.com",
-      "email_source": "https://dana-factory.com",
-      "email_domain_status": "same",
-      "score": 65
+      "score": 75,
+      "tier": "strong",
+      "critic_objections": [
+        {
+          "objection": "التوظيف/التوسع ما يعني إننا بدنا خدمة أمن خارجية",
+          "answer": "صح، هو توقيت مناسب للعرض مش إثبات حاجة؛ الرسالة بتقول لاحظنا، ما بتدّعي أكثر",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
     }
   ],
   "results": [
@@ -8991,5 +8525,1027 @@
     "site unreachable/robots": 132,
     "email domain mismatch unverified / دومين الإيميل مختلف عن دومين الموقع وغير متحق": 4
   },
-  "coverage_limits": "Wikidata businesses with official websites + OSM businesses in major-city centres only; not a census of every company. Sites that block/timeout, lack a same-domain published general email, or show no proven need signal are rejected with reasons."
+  "coverage_limits": "Wikidata businesses with official websites + OSM businesses in major-city centres only; not a census of every company. Sites that block/timeout, lack a same-domain published general email, or show no proven need signal are rejected with reasons.",
+  "weak_drafts": [
+    {
+      "company": "مجموعة فخرو",
+      "host": "fakhro.com",
+      "country": "البحرين",
+      "city": "المنامة",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.fakhro.com/",
+      "body": "مرحباً فريق مجموعة فخرو،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@fakhro.com",
+      "email_source": "https://fakhro.com/",
+      "email_domain_status": "same",
+      "score": 100,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "كتارا للضيافة",
+      "host": "katarahospitality.com",
+      "country": "قطر",
+      "city": "الدوحة",
+      "offer": "security",
+      "signal": "export",
+      "signal_score": 20,
+      "evidence": "ation across its properties in Qatar and key international markets. As Qatar’s flagship hospitality organizatio",
+      "evidence_url": "https://www.katarahospitality.com/",
+      "body": "مرحباً فريق كتارا للضيافة،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن منتجاتكم تصل إلى أسواق خارجية.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@katarahospitality.com",
+      "email_source": "https://www.katarahospitality.com/",
+      "email_domain_status": "same",
+      "score": 100,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "عندنا أسواق خارجية من سنين وأمورنا ماشية",
+          "answer": "التوسع بيزود سطح الهجوم، بس بلا حادثة أو تغيير جديد السبب ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "أموك",
+      "host": "amoceg.com",
+      "country": "مصر",
+      "city": null,
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://amoceg.com",
+      "body": "مرحباً فريق أموك،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@amoceg.com",
+      "email_source": "https://amoceg.com/en",
+      "email_domain_status": "same",
+      "score": 100,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "Kurdi Group",
+      "host": "kurdigroup.jo",
+      "country": "الأردن",
+      "city": "عَمَّان",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://kurdigroup.jo/",
+      "body": "مرحباً فريق Kurdi Group،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@kurdigroup.jo",
+      "email_source": "http://kurdigroup.jo/",
+      "email_domain_status": "same",
+      "score": 85,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "باكستيج للإنتاج",
+      "host": "backstageproduction.me",
+      "country": "لبنان",
+      "city": "بيروت",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.backstageproduction.me",
+      "body": "مرحباً فريق باكستيج للإنتاج،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@backstageproduction.me",
+      "email_source": "https://backstageproduction.me/",
+      "email_domain_status": "same",
+      "score": 85,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "شركة التقدم للصناعات الدوائية",
+      "host": "tqpharma.com",
+      "country": "الأردن",
+      "city": null,
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://tqpharma.com/",
+      "body": "مرحباً فريق شركة التقدم للصناعات الدوائية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@tqpharma.com",
+      "email_source": "https://tqpharma.com/",
+      "email_domain_status": "same",
+      "score": 85,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "Al Ghurair Investment LLC",
+      "host": "al-ghurair.com",
+      "country": "الإمارات",
+      "city": "دبي",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.al-ghurair.com/",
+      "body": "مرحباً فريق Al Ghurair Investment LLC،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "contact@al-ghurair.com",
+      "email_source": "https://al-ghurair.com/en/home/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziPY0cDYzcgw2MLF0dXQzMjA3C3IKcg02d_Qz0C7IdFQFiVxCT/",
+      "email_domain_status": "same",
+      "score": 85,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "Al Sulaiteen Agricultural & Industrial Complex (Qatar)",
+      "host": "saic.com.qa",
+      "country": "قطر",
+      "city": null,
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://saic.com.qa",
+      "body": "مرحباً فريق Al Sulaiteen Agricultural & Industrial Complex (Qatar)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@saic.com.qa",
+      "email_source": "http://saic.com.qa",
+      "email_domain_status": "same",
+      "score": 85,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "شركة مصانع الزيوت النباتية",
+      "host": "voic.ps",
+      "country": "فلسطين",
+      "city": "نابلس",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://www.voic.ps/index.php/ar/",
+      "body": "مرحباً فريق شركة مصانع الزيوت النباتية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@voic.ps",
+      "email_source": "https://www.voic.ps/index.php/ar/contact-ar",
+      "email_domain_status": "same",
+      "score": 80,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "بتروسبورت",
+      "host": "petrosport.com",
+      "country": "مصر",
+      "city": "القاهرة",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://petrosport.com/",
+      "body": "مرحباً فريق بتروسبورت،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "sales@petrosport.com",
+      "email_source": "https://petrosport.com/",
+      "email_domain_status": "same",
+      "score": 70,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "الخليج العالمية للحفر",
+      "host": "gdi.com.qa",
+      "country": "قطر",
+      "city": "الدوحة",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.gdi.com.qa",
+      "body": "مرحباً فريق الخليج العالمية للحفر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@gdi.com.qa",
+      "email_source": "https://www.gdi.com.qa/",
+      "email_domain_status": "same",
+      "score": 70,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "الشركة العربية لبناء وإصلاح السفن",
+      "host": "asry.net",
+      "country": "البحرين",
+      "city": "الحد",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.asry.net/",
+      "body": "مرحباً فريق الشركة العربية لبناء وإصلاح السفن،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@asry.net",
+      "email_source": "https://www.asry.net:443/",
+      "email_domain_status": "same",
+      "score": 70,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "شركة مطاحن القمح الذهبي",
+      "host": "gwmc.ps",
+      "country": "فلسطين",
+      "city": "برهام",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
+      "evidence_url": "https://www.gwmc.ps/ar",
+      "body": "مرحباً فريق شركة مطاحن القمح الذهبي،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@gwmc.ps",
+      "email_source": "https://www.gwmc.ps/ar",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "جمهوري ش.م.",
+      "host": "jamhouri.com",
+      "country": "لبنان",
+      "city": "بعبدا",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
+      "evidence_url": "https://www.jamhouri.com/",
+      "body": "مرحباً فريق جمهوري ش.م.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "contact@jamhouri.com",
+      "email_source": "https://www.jamhouri.com/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "Iconic Company Iraq",
+      "host": "iconic-ltd.net",
+      "country": "العراق",
+      "city": "أربيل",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://iconic-ltd.net",
+      "body": "مرحباً فريق Iconic Company Iraq،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@iconic-ltd.net",
+      "email_source": "https://iconic-ltd.net/contact-us/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "YPG Motorsport",
+      "host": "ypgmotorsport.com",
+      "country": "الكويت",
+      "city": "ماساهيكو مورينو",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 2 صفحة مفحوصة",
+      "evidence_url": "https://ypgmotorsport.com",
+      "body": "مرحباً فريق YPG Motorsport،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "sales@ypgmotorsport.com",
+      "email_source": "https://ypgmotorsport.com",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "KIRA",
+      "host": "kiraco.org",
+      "country": "الكويت",
+      "city": "مدينة الكويت",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://kiraco.org",
+      "body": "مرحباً فريق KIRA،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@kiraco.org",
+      "email_source": "https://kiraco.org/about",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "Cheez Hospitality",
+      "host": "cheezhospitality.com",
+      "country": "لبنان",
+      "city": "أثينا",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://www.cheezhospitality.com/",
+      "body": "مرحباً فريق Cheez Hospitality،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "hello@cheezhospitality.com",
+      "email_source": "https://www.cheezhospitality.com/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ]
+    },
+    {
+      "company": "دانا فاكتوري",
+      "host": "dana-factory.com",
+      "country": "الكويت",
+      "city": "مدينة الكويت",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 2 صفحة مفحوصة",
+      "evidence_url": "https://dana-factory.com",
+      "body": "مرحباً فريق دانا فاكتوري،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@dana-factory.com",
+      "email_source": "https://dana-factory.com",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "زباينا بيطلبوا بالتلفون والواتساب، ما بدنا طلب أونلاين",
+          "answer": "ممكن، عشان هيك العرض معاينة قبل/بعد بلا التزام — والسبب بيضل احتمالي مش مثبت",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ]
+    }
+  ],
+  "fallen_drafts": [
+    {
+      "company": "قطر للاستثمارات الرياضية",
+      "host": "qsi.com.qa",
+      "country": "قطر",
+      "city": "الدوحة",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://www.qsi.com.qa/",
+      "body": "مرحباً فريق قطر للاستثمارات الرياضية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@qsi.com.qa",
+      "email_source": "https://www.qsi.com.qa/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "الشركة العمانية لإنتاج الذخائر",
+      "host": "ompc.om",
+      "country": "عُمان",
+      "city": "لزغ",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
+      "evidence_url": "https://ompc.om",
+      "body": "مرحباً فريق الشركة العمانية لإنتاج الذخائر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "sales@ompc.om",
+      "email_source": "https://ompc.om/contact-us/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "بروة العقارية",
+      "host": "barwa.com.qa",
+      "country": "قطر",
+      "city": "الدوحة",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
+      "evidence_url": "https://www.barwa.com.qa/home",
+      "body": "مرحباً فريق بروة العقارية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@barwa.com.qa",
+      "email_source": "https://www.barwa.com.qa/contact",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "Wathba Investment Co.",
+      "host": "wathba.com",
+      "country": "الأردن",
+      "city": null,
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
+      "evidence_url": "https://wathba.com/",
+      "body": "مرحباً فريق Wathba Investment Co.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "mail@wathba.com",
+      "email_source": "https://wathba.com/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "Union Pharmaceutique d'Orient (Lebanon)",
+      "host": "upo.com.lb",
+      "country": "لبنان",
+      "city": null,
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة",
+      "evidence_url": "https://upo.com.lb/",
+      "body": "مرحباً فريق Union Pharmaceutique d'Orient (Lebanon)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@upo.com.lb",
+      "email_source": "https://upo.com.lb/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "DSS (داتا شيب سبيس)",
+      "host": "dss-research.com",
+      "country": "العراق",
+      "city": "بغداد",
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
+      "evidence_url": "https://www.dss-research.com",
+      "body": "مرحباً فريق DSS (داتا شيب سبيس)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@dss-research.com",
+      "email_source": "https://www.dss-research.com",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "Omnipharma s.a.l. (Lebanon)",
+      "host": "omnipharma.com",
+      "country": "لبنان",
+      "city": null,
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://omnipharma.com/",
+      "body": "مرحباً فريق Omnipharma s.a.l. (Lebanon)،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@omnipharma.com",
+      "email_source": "https://omnipharma.com/",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "TRUE For General Trading & Contracting Co.",
+      "host": "true.com.kw",
+      "country": "الكويت",
+      "city": null,
+      "offer": "website",
+      "signal": "online_sales_gap",
+      "signal_score": 15,
+      "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
+      "evidence_url": "https://true.com.kw",
+      "body": "مرحباً فريق TRUE For General Trading & Contracting Co.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@true.com.kw",
+      "email_source": "https://true.com.kw",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
+    },
+    {
+      "company": "مصر للبترول",
+      "host": "misrpetroleum.com.eg",
+      "country": "مصر",
+      "city": "القاهرة",
+      "offer": "website",
+      "signal": "old_site",
+      "signal_score": 15,
+      "evidence": "حقوق نشر 2019 على الموقع",
+      "evidence_url": "https://www.misrpetroleum.com.eg/MisrPetroleumArabic/index.html",
+      "body": "مرحباً فريق مصر للبترول،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم لم يُحدَّث منذ سنوات.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@misrpetroleum.com.eg",
+      "email_source": "https://www.misrpetroleum.com.eg/MisrPetroleumArabic/index.html",
+      "email_domain_status": "same",
+      "score": 65,
+      "tier": "reject",
+      "critic_objections": [
+        {
+          "objection": "موقع قديم عند جهة كبيرة/حكومية بينحل بقسمها الداخلي، مش برسالة باردة",
+          "answer": null,
+          "fatal": true
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ],
+      "fall_reason": "موقع قديم عند جهة كبيرة/حكومية بينحل بقسمها الداخلي، مش برسالة باردة"
+    }
+  ],
+  "quality_brief": "من 30 مسودة بقي 2 قوية فعلاً، 19 ضعيفة، وسقط 9 بالناقد الشرس؛ أُرسل 0.\n- http لحاله سبب ضعيف: تفعيل https كبسة مجانية ما بتبرر 150 بالشهر\n- غياب طلب أونلاين ما بيقنع شركة ذخائر/عقارية/أدوية/استثمار\n- القوي: توظيف تقني، توسع، أو بيع للجمهور بلا طلب\nالترشيح: اعرض القوية على محمد أولاً، والضعيفة ما تنبعت قبل سبب أقوى"
 }

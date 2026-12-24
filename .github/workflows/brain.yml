@@ -15,7 +15,7 @@ jobs:
   cycle:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20 # weekly autonomous prospecting slice needs room
     env:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -33,7 +33,7 @@ jobs:
       - name: Commit cycle evidence if changed
         run: |
           set -euo pipefail
-          git add -- work/results work/learning_log.jsonl 2>/dev/null || true
+          git add -- work/results work/learning_log.jsonl work/prospecting_state.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -m 'Autonomy brain cycle evidence'

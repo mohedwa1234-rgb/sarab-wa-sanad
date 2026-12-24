@@ -32,6 +32,7 @@ from pathlib import Path
 from urllib.robotparser import RobotFileParser
 
 from . import knowledge as K
+from . import quality as Q
 
 ROOT = Path(__file__).resolve().parent.parent
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
@@ -659,6 +660,11 @@ def mizan_prospect_judge(company, signals, email, draft,
     name, launch, official, _ = OFFERS_TEXT[draft["offer"]]
     if str(launch) not in body:
         problems.append("price does not match official offer")
+    critic = Q.fierce_critic(company, signals, email, draft,
+                             profile=profile)
+    for objection in critic["fatal"]:
+        problems.append("fierce critic fatal: "
+                        + objection["objection"])
     if problems:
         return "reject", "; ".join(problems)
     return "accept", ("signal proven, published general email, "
@@ -736,6 +742,8 @@ def _check_one(company, transport, contacted, advisor):
                     draft = saigh_prospect_draft(company, chosen)
         except Exception:
             pass
+    draft, fixes = Q.self_correct_draft(draft, signals,
+                                        OFFER_CLOSINGS)
     decision, reason = mizan_prospect_judge(
         company, signals, email, draft, profile=profile)
     row.update({"decision": decision, "mizan_reason": reason})
@@ -746,6 +754,23 @@ def _check_one(company, transport, contacted, advisor):
     draft["email_source"] = email["source_url"]
     draft["email_domain_status"] = scored["email_domain_status"]
     draft["score"] = scored["score"]
+    critic = Q.fierce_critic(company, signals, email, draft,
+                             profile=profile)
+    draft["tier"] = critic["tier"]
+    draft["critic_objections"] = critic["objections"]
+    draft["self_corrections"] = fixes
+    draft["claims"] = [
+        Q.claim(f"signal {draft['signal']}: {draft['evidence']}",
+                kind="fact", evidence_url=draft["evidence_url"]),
+        Q.claim("reply or purchase is possible, never promised",
+                kind="expectation")]
+    draft["unknowns"] = {
+        "decision_maker": Q.unknown(
+            "only a published general mailbox is known"),
+        "budget": Q.unknown("never guessed from company size"),
+        "reply_probability": Q.unknown(
+            "no measured base rate yet")}
+    row["tier"] = critic["tier"]
     return row, draft
 
 
@@ -1043,6 +1068,153 @@ def run_middle_east(*, root=ROOT, transport=None, contacted=None,
         (out_dir / "prospecting-middle-east-latest.md").write_text(
             "\n".join(lines) + "\n", encoding="utf-8")
     return report
+
+
+
+# ---------- fierce-critic re-screen + autonomous cadence ----------
+def rescreen_drafts(report):
+    """Re-judge saved drafts with the fierce critic (rule 7).
+    Strong stays ready for Mohammed; weak is labeled not-ready;
+    fatal falls with its reason. No refetch, no sending."""
+    profiles = {r.get("host"): r.get("profile") or {}
+                for r in report.get("results", [])}
+    strong, weak, fallen = [], [], []
+    for draft in report.get("drafts", []):
+        company = {"name": draft["company"],
+                   "host": draft.get("host")}
+        signals = [{"kind": draft["signal"],
+                    "evidence": draft.get("evidence"),
+                    "evidence_url": draft.get("evidence_url")}]
+        email = {"email": draft.get("email"),
+                 "source_url": draft.get("email_source")}
+        critic = Q.fierce_critic(
+            company, signals, email, draft,
+            profile=profiles.get(draft.get("host"), {}))
+        draft = dict(draft, tier=critic["tier"],
+                     critic_objections=critic["objections"])
+        if critic["tier"] == "strong":
+            strong.append(draft)
+        elif critic["tier"] == "weak":
+            weak.append(draft)
+        else:
+            fallen.append(dict(
+                draft, fall_reason="؛ ".join(
+                    o["objection"] for o in critic["fatal"])))
+    return {"strong": strong, "weak": weak, "fallen": fallen}
+
+
+def apply_rescreen(root=ROOT):
+    """Update the saved Middle East report in place after the
+    fierce-critic re-screen; brief in the no-filler format."""
+    root = Path(root)
+    path = root / "work" / "results" / \
+        "prospecting-middle-east-latest.json"
+    report = json.loads(path.read_text(encoding="utf-8"))
+    screened = rescreen_drafts(report)
+    report["drafts"] = screened["strong"]
+    report["weak_drafts"] = screened["weak"]
+    report["fallen_drafts"] = screened["fallen"]
+    report["counts"]["eligible_drafts"] = len(screened["strong"])
+    report["counts"]["weak_drafts"] = len(screened["weak"])
+    report["counts"]["fallen_drafts"] = len(screened["fallen"])
+    report["quality_brief"] = Q.brief(
+        f"من 30 مسودة بقي {len(screened['strong'])} قوية فعلاً، "
+        f"{len(screened['weak'])} ضعيفة، وسقط "
+        f"{len(screened['fallen'])} بالناقد الشرس؛ أُرسل 0.",
+        ["http لحاله سبب ضعيف: تفعيل https كبسة مجانية "
+         "ما بتبرر 150 بالشهر",
+         "غياب طلب أونلاين ما بيقنع شركة ذخائر/عقارية/"
+         "أدوية/استثمار",
+         "القوي: توظيف تقني، توسع، أو بيع للجمهور بلا طلب"],
+        "اعرض القوية على محمد أولاً، والضعيفة ما تنبعت "
+        "قبل سبب أقوى")
+    path.write_text(json.dumps(report, ensure_ascii=False,
+                               indent=2) + "\n", encoding="utf-8")
+    md = root / "work" / "results" / \
+        "prospecting-middle-east-latest.md"
+    lines = ["# صيد عملاء الشرق الأوسط — بعد الناقد الشرس، أُرسل 0",
+             "", report["quality_brief"], "",
+             "## القوية فعلاً (جاهزة لموافقة محمد)"]
+    for i, d in enumerate(screened["strong"], 1):
+        lines += [f"### {i}. {d['company']} — {d.get('country')}"
+                  f" ({d['score']}/100)",
+                  f"- بالبلدي: {Q.plain(d['signal'])}",
+                  f"- الدليل: {d.get('evidence')} "
+                  f"({d.get('evidence_url')})",
+                  f"- الإيميل: {d.get('email')} "
+                  f"(مصدره {d.get('email_source')})",
+                  "- sent=False بانتظار موافقة محمد", "",
+                  d["body"], ""]
+    lines += ["## الضعيفة (ما تنبعت قبل سبب أقوى)"]
+    for d in screened["weak"]:
+        lines.append(
+            f"- {d['company']} ({d.get('country')}, "
+            f"{d['score']}/100, {d['signal']}): "
+            + d["critic_objections"][0]["objection"])
+    lines += ["", "## الساقطة بالناقد الشرس"]
+    for d in screened["fallen"]:
+        lines.append(f"- {d['company']} ({d.get('country')}): "
+                     + d["fall_reason"])
+    lines += ["", "حدود التغطية: "
+              + report.get("coverage_limits", "")]
+    md.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return report
+
+
+# Autonomous cadence: the brain wakes every 30 minutes token-free;
+# prospecting itself runs at most weekly, or sooner only when
+# strong drafts run low and at least a day passed — never a
+# hammer on company sites, never a sender, sent=False always.
+AUTONOMOUS_MIN_STRONG = 5
+AUTONOMOUS_WEEKLY_DAYS = 7
+AUTONOMOUS_MIN_GAP_DAYS = 1
+
+
+def prospecting_due(state, today):
+    """state = {last_run: ISO date|None, strong: int}."""
+    last = state.get("last_run")
+    if not last:
+        return True, "never run autonomously"
+    age = (today - date.fromisoformat(last)).days
+    if age >= AUTONOMOUS_WEEKLY_DAYS:
+        return True, f"weekly cadence ({age} days)"
+    if state.get("strong", 0) < AUTONOMOUS_MIN_STRONG \
+            and age >= AUTONOMOUS_MIN_GAP_DAYS:
+        return True, (f"strong drafts low "
+                      f"({state.get('strong', 0)}<"
+                      f"{AUTONOMOUS_MIN_STRONG})")
+    return False, f"not due (age {age}d, strong " \
+                  f"{state.get('strong', 0)})"
+
+
+def maybe_run_autonomous(root=ROOT, *, today=None, runner=None):
+    """Called by the scheduled brain cycle. Drafts only; the
+    runner is injectable for tests, default is the real Middle
+    East search followed by the fierce-critic re-screen."""
+    root = Path(root)
+    today = today or date.today()
+    state_path = root / "work" / "prospecting_state.json"
+    state = (json.loads(state_path.read_text(encoding="utf-8"))
+             if state_path.exists() else {})
+    due, why = prospecting_due(state, today)
+    if not due:
+        return {"ran": False, "reason": why, "sent": 0,
+                "strong": state.get("strong", 0)}
+    if runner is None:
+        def runner():
+            run_middle_east(root=root, max_checked=150,
+                            max_targeted=30, workers=8)
+            return apply_rescreen(root)
+    report = runner()
+    strong = len(report.get("drafts", []))
+    state = {"last_run": today.isoformat(), "strong": strong,
+             "sent": 0}
+    state_path.parent.mkdir(parents=True, exist_ok=True)
+    state_path.write_text(json.dumps(state, ensure_ascii=False)
+                          + "\n", encoding="utf-8")
+    return {"ran": True, "reason": why, "sent": 0,
+            "strong": strong,
+            "brief": report.get("quality_brief")}
 
 
 # Nablus governorate bbox (south, west, north, east).
