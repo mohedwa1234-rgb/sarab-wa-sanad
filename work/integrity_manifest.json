@@ -16,10 +16,11 @@
     "sarab/referral.py": "34094c40e97a32b2eb0611c71698307530225ca09abb7d716192c7fd12d25bce",
     "sarab/access_keys.py": "d7b9bb3b5e629baf73c18ac44cc92a55fb88dfe2bd5e719ae711f800388b47b5",
     ".github/workflows/github-radar.yml": "8981d0440fc8c47295a56e9d2263ca194c96e13088119937739b9cd1ccf81dae",
-    "sarab/self_heal.py": "af80b27a3eec1766c766a63e72451cf8885d8c7befa1ff51313b1d39a5e22b10",
+    "sarab/self_heal.py": "66d46e478e0c54f42168581511eaaae29da78b31d85857c0ae21bb331fb8ed90",
     "sarab/team.py": "83a9757f60f8de08d7cfd7527d356e7335a60d1c04a6f8dffa2e8f7c6caf8089",
-    "sarab/brain.py": "3139c77596f089195804b031c6126c16b3f0b5e3f87ae08e797f30c5b8fb7be1",
+    "sarab/brain.py": "3db3e97b53969680247b989338d96aea5d7526acf1795ea8866bfa9f91c90a44",
     "sarab/prospecting.py": "a44f5df5b15fe03d16b735f27d1a9be2c3edd985bba3230d9170320802792afc",
+    "sarab/job_hunt.py": "614787de8c97bfc93393ef86a9c9466ebe1148b2ae42ffc6248791f81ac12a0f",
     "sarab/quality.py": "408c29903a205dbd31cacdf785d3afebcf6c1fedd4c7b3fccbf30a9351755a9a",
     "sarab/knowledge.py": "07d3712ebe40169ea2e66084b44815af1a49a5449b840b47e6fe0c1e30f01efa",
     "sarab/workqueue.py": "2ad8d63ff14f5f202bbb9e4e88f2ef235cd6e3bf9983e81f667a0bccbe864491",
@@ -28,7 +29,7 @@
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
     ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f",
-    ".github/workflows/brain.yml": "0842006f403272cc39b875d25d55e27be43d1b182cad77c6858bd321da80c142",
+    ".github/workflows/brain.yml": "766f7f389be0a03d450aac93a7080ffcf7228bdc4a4d5b0278dc80cf96ad19bd",
     ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7"
   },
   "standards": {

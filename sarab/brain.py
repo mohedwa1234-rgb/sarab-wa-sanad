@@ -349,7 +349,8 @@ def _learn(root, entry):
 
 # ---------- one autonomous cycle ----------
 def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
-              write=True, prospecting_runner=None):
+              write=True, prospecting_runner=None,
+              job_hunt_runner=None):
     root = Path(root)
     env = os.environ if env is None else env
     now = now or datetime.now(timezone.utc).isoformat()
@@ -430,6 +431,24 @@ def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
             "reason": "sandbox root — autonomous prospecting "
                       "runs on the real repo only"}
     cycle["prospecting"] = prospecting
+    # Autonomous job hunt (Mohammed 2026-12-24): daily, drafts
+    # only, report only on a newly accepted paid agent job.
+    if Path(root).resolve() == ROOT.resolve() \
+            or job_hunt_runner is not None:
+        from . import job_hunt as J
+        try:
+            cycle["autonomous_job_hunt"] = \
+                J.maybe_run_autonomous(
+                    root, runner=job_hunt_runner)
+        except Exception as exc:
+            cycle["autonomous_job_hunt"] = {
+                "ran": False, "submitted": 0,
+                "error": type(exc).__name__}
+    else:
+        cycle["autonomous_job_hunt"] = {
+            "ran": False, "submitted": 0,
+            "reason": "sandbox root — autonomous job hunt "
+                      "runs on the real repo only"}
     cycle["quality_brief"] = Q.brief(
         f"دورة الدماغ: "
         f"{sum(1 for x in cycle['processed'] if x['mizan']['decision'] == 'accept')} مقبولة، "

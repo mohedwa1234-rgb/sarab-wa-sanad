@@ -51,6 +51,7 @@ CRITICAL_FILES = (
     'sarab/team.py',
     'sarab/brain.py',
     'sarab/prospecting.py',
+    'sarab/job_hunt.py',
     'sarab/quality.py',
     'sarab/knowledge.py',
     'sarab/workqueue.py',
