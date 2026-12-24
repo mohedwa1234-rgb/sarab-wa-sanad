@@ -41,6 +41,7 @@ CRITICAL_FILES = (
     'sarab/live_defense.py',
     'sarab/firewall.py',
     'sarab/deception_defense.py',
+    'sarab/defense_pipeline.py',
     'sarab/near_connector.py',
     'sarab/github_radar.py',
     'sarab/referral.py',
