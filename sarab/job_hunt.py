@@ -178,7 +178,7 @@ def _get_json(url, headers=None, transport=None):
 def _job(source, jid, title, value, url, deadline=None,
          description="", **extra):
     row = {"source": source, "id": str(jid), "title": title or "",
-           "description": (description or "")[:2000],
+           "description": (description or "")[:300],
            "value_usd": value, "url": url, "deadline": deadline,
            "agent_access": None, "funded": None,
            "competition_entries": None,
@@ -530,7 +530,16 @@ def run_hunt(root=ROOT, fetchers=None, today=None, write=True):
                     new_accepted.append(key)
                     seen.add(key)
             else:
-                rejected.append({**job, "reject_reasons": rejects})
+                # Slim rejected rows: long platform IDs in a
+                # committed report trip the secret scanner and
+                # add nothing a reader needs.
+                rejected.append({
+                    "source": job["source"],
+                    "title": job["title"],
+                    "value_usd": job["value_usd"],
+                    "url": job["url"],
+                    "deadline": job["deadline"],
+                    "reject_reasons": rejects})
                 stats["rejected"] += 1
         sources[name] = stats
     accepted.sort(key=lambda r: (-r["score"],
