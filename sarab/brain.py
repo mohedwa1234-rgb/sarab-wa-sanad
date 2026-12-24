@@ -33,6 +33,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import knowledge as K
+from . import quality as Q
 from .instant_scan import scan_files
 from .self_heal import verify as integrity_verify
 
@@ -348,7 +349,7 @@ def _learn(root, entry):
 
 # ---------- one autonomous cycle ----------
 def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
-              write=True):
+              write=True, prospecting_runner=None):
     root = Path(root)
     env = os.environ if env is None else env
     now = now or datetime.now(timezone.utc).isoformat()
@@ -408,7 +409,36 @@ def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
             prospecting["sent"] = saved.get("sent", 0)
         except (ValueError, OSError):
             prospecting["error"] = "unreadable prospecting report"
+    # Autonomous prospecting (Mohammed: «خليهم يشتغلو لحالهم»):
+    # due weekly or when strong drafts run low; drafts only,
+    # sent=False, no sender — sending stays Mohammed's approval.
+    # Only on the real repo root, never in test sandboxes.
+    if Path(root).resolve() == ROOT.resolve() \
+            or prospecting_runner is not None:
+        from . import prospecting as P
+        try:
+            cycle["autonomous_prospecting"] = \
+                P.maybe_run_autonomous(
+                    root, runner=prospecting_runner)
+        except Exception as exc:
+            cycle["autonomous_prospecting"] = {
+                "ran": False, "sent": 0,
+                "error": type(exc).__name__}
+    else:
+        cycle["autonomous_prospecting"] = {
+            "ran": False, "sent": 0,
+            "reason": "sandbox root — autonomous prospecting "
+                      "runs on the real repo only"}
     cycle["prospecting"] = prospecting
+    cycle["quality_brief"] = Q.brief(
+        f"دورة الدماغ: "
+        f"{sum(1 for x in cycle['processed'] if x['mizan']['decision'] == 'accept')} مقبولة، "
+        f"{sum(1 for x in cycle['processed'] if x['mizan']['decision'] == 'reject')} مرفوضة، أُرسل 0.",
+        ["الصيد الذاتي: "
+         + str(cycle["autonomous_prospecting"].get("reason")
+               or cycle["autonomous_prospecting"].get("error")),
+         "كل مسودة sent=False وبانتظار موافقة محمد"],
+        "راجع القوية أولاً قبل أي إرسال")
     cycle["summary"] = {
         "intake": len(opps),
         "accepted": sum(1 for p in cycle["processed"]
