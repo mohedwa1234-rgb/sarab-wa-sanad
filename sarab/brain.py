@@ -396,6 +396,19 @@ def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
                                 "with a qualified variant",
                     "retest": "next cycle"})
         cycle["processed"].append(stages)
+    prospecting = {"checked": 0, "eligible_drafts": 0,
+                   "rejected": 0, "sent": 0}
+    prospecting_path = root / "work" / "results" / \
+        "prospecting-latest.json"
+    if prospecting_path.exists():
+        try:
+            saved = json.loads(prospecting_path.read_text(
+                encoding="utf-8"))
+            prospecting.update(saved.get("counts", {}))
+            prospecting["sent"] = saved.get("sent", 0)
+        except (ValueError, OSError):
+            prospecting["error"] = "unreadable prospecting report"
+    cycle["prospecting"] = prospecting
     cycle["summary"] = {
         "intake": len(opps),
         "accepted": sum(1 for p in cycle["processed"]

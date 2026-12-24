@@ -50,6 +50,7 @@ CRITICAL_FILES = (
     'sarab/self_heal.py',
     'sarab/team.py',
     'sarab/brain.py',
+    'sarab/prospecting.py',
     'sarab/knowledge.py',
     'sarab/workqueue.py',
     'sarab/mind.py',
