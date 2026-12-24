@@ -100,6 +100,27 @@ PLAYBOOKS = {
                'On a dangerous finding: block the merge and rotate '
                'the secret.',
                'Review the actor and branch before approving.']},
+    'firewall_attack': {
+        'ar': ['الجدار يحجب الآن: لا تطفئوا الحماية أثناء الموجة.',
+               'تحققوا أن الموقع الشرعي يعمل وقائمة السماح تمر.',
+               'شدّدوا حد المعدل مؤقتاً على المسار المستهدف.',
+               'وثّقوا العدد والوقت وبصمة الدليل، وصعّدوا للعميل.'],
+        'en': ['The wall is blocking now: do not disable protection '
+               'during the wave.',
+               'Verify the legitimate site works and the allowlist '
+               'passes.',
+               'Tighten the rate limit temporarily on the targeted '
+               'path.',
+               'Document count, time and evidence hash; escalate to '
+               'the client.']},
+    'firewall_probe': {
+        'ar': ['سجّلوا النمط: مسار وقاعدة ووقت، بلا IP خام.',
+               'إن تكرر على مسار حساس: حوّلوا القاعدة للحجب.',
+               'راجعوا أسبوعياً مع سجل الجدار عند العميل.'],
+        'en': ['Log the pattern: path, rule and time, no raw IP.',
+               'If it repeats on a sensitive path: switch the rule '
+               'to block.',
+               'Review weekly with the client firewall log.']},
     'generic': {
         'ar': ['راجعوا الحدث والفاعل والوقت.',
                'إن كان غير متوقع: اعزلوا وصعّدوا مع بصمة الدليل.'],
