@@ -1,26 +1,26 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-24 06:25 UTC · Scanned: 131 · Qualified: 41 · New: 23
+Last run: 2026-12-24 18:57 UTC · Scanned: 121 · Qualified: 26 · New: 11
 
-- [NEW 100] [[BOUNTY][Docs] Original zh-CN guide: log redaction & reproducible issue reports — $100 proposal](https://github.com/NoFxAiOS/nofx/issues/1758) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 70] [[Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/4) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Directcode2/floky-board/issues/116) — paid signal, scope fit, low competition
-- [NEW 70] [Make each Python Tutor link say which day it is](https://github.com/riverside-pirates/shipyard/issues/20) — paid signal, scope fit, low competition
-- [NEW 70] [Add "tuple" to the glossary](https://github.com/riverside-pirates/shipyard/issues/16) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 — [BOUNTY][Docs] Arabic (ar) README (RE](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 — [BOUNTY][Docs] 日本語](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY][Docs] Brazilian Portuguese (pt-BR) README (README.pt-BR.md) — $50 USDC proposal](https://github.com/hanzoai/mcp/issues/121) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] Python lexer raises IndexError at EOF after a character literal opener or escape](https://github.com/bad-antics/lateralus-lang/issues/2817) — paid signal, scope fit, low competition
-- [NEW 70] [Bounty proposal: Korean (ko-KR) localization dictionary for storefront & cart plugins ($50 USDC)](https://github.com/vivirony955/ShopVerse/issues/51) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY][Corpus] Portuguese (pt-BR) translation preload (preload/r9v2_base_pt-BR.md) — $75 proposal](https://github.com/liana-banyan/librarian-mcp/issues/64) — paid signal, scope fit, low competition
-- [NEW 70] [[bug bounty] kivaloo-kvlds: dispatch_alive() ignores buffered PARAMS responses, truncating output on client half-close](https://github.com/Tarsnap/kivaloo/issues/484) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY][Docs] zh-CN translation of docs/i18n/STYLE_GUIDE.md — ¥300 Starter / ¥500 Standard proposal](https://github.com/AI-WorkDeck/aiworkdeck/issues/2619) — paid signal, scope fit, low competition
-- [NEW 70] [[bug bounty] kivaloo-lbs: dispatch_alive() ignores buffered responses, truncating GET output on client half-close](https://github.com/Tarsnap/kivaloo/issues/482) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] Preview effective listeners and detect deployment conflicts - Dolos](https://github.com/alwaystrueio/devx-bounties/issues/31) — paid signal, scope fit, low competition
+- [NEW 70] [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Ikalus1988/MisakaNet/issues/6972) — paid signal, scope fit, low competition
+- [NEW 70] [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) — paid signal, scope fit, low competition
+- [70] [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) — paid signal, scope fit, low competition
+- [70] [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Directcode2/floky-board/issues/116) — paid signal, scope fit, low competition
+- [70] [Make each Python Tutor link say which day it is](https://github.com/riverside-pirates/shipyard/issues/20) — paid signal, scope fit, low competition
+- [70] [Add "tuple" to the glossary](https://github.com/riverside-pirates/shipyard/issues/16) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty Proposal] Compare best reps at a chosen weight across workouts](https://github.com/nick-transition/fitapp/issues/281) — paid signal, scope fit, low competition
+- [NEW 70] [[bounty] Port an idiomatic Python program to Lateralus](https://github.com/bad-antics/lateralus-lang/issues/2845) — paid signal, scope fit, low competition
+- [NEW 70] [[QA][P1] Hand reconstruction — preserve absent, zero and progressive KO/PKO bounties across SQL and replay](https://github.com/jejellyroll-fr/fpdb-3/issues/1618) — paid signal, scope fit, low competition
+- [NEW 70] [[bug bounty] kvlds: callback_clean() leaks an empty cleaning group, permanently enabling cleaning and aborting kvlds -1 (assert C->head == NULL)](https://github.com/Tarsnap/kivaloo/issues/500) — paid signal, scope fit, low competition
+- [NEW 70] [contracts: document bounties](https://github.com/Orbit-xyz/orbit-docs/issues/65) — paid signal, scope fit, low competition
+- [NEW 70] [[Phase 4/7] Authorized open-source audits and responsible-disclosure workflow (no external findings yet)](https://github.com/GoodCryptographers/GC-Exchange/issues/5) — paid signal, scope fit, low competition
+- [70] [[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540) — paid signal, scope fit, low competition
+- [70] [[Bounty] Detect outdated examples after a release - Docs Drift](https://github.com/alwaystrueio/devx-bounties/issues/23) — paid signal, scope fit, low competition
+- [70] [Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework](https://github.com/siccfo/sic-escrow/issues/111) — paid signal, agents explicitly allowed
+- [70] [[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka](https://github.com/alwaystrueio/devx-bounties/issues/12) — paid signal, scope fit, low competition
+- [70] [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
