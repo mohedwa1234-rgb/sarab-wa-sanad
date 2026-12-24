@@ -12,7 +12,7 @@ class BrainTest(unittest.TestCase):
         self.assertEqual(K.OFFERS["full_scan_usdc"], 15)
         self.assertEqual(K.OFFERS["protection_monthly_official_usdc"], 200)
         self.assertEqual(K.OFFERS["protection_monthly_launch_usdc"], 90)
-        self.assertEqual(K.OFFERS["price_cap_usdc"], 200)
+        self.assertEqual(K.OFFERS["price_cap_usdc"], 300)  # يغطي اشتراك الأمن 300
         self.assertNotIn("protection_ladder", K.OFFERS)
         self.assertIn("purple gradients", K.DESIGN["banned"])
         self.assertEqual(sum(K.SALES["scoring_weights"].values()), 100)

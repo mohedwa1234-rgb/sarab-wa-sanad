@@ -84,10 +84,25 @@ OFFERS = {
                        "launch 90 USDC/month for first five clients "
                        "only, then back to 200; no $30 ladder",
     "referral_commission_pct": 30,
+    "security_monthly_official_usdc": 300,
+    "security_monthly_launch_usdc": 150,
+    "security_rule": "separate defensive cybersecurity "
+                     "subscription (Mohammed 2026-12-24): official "
+                     "300 USDC/month, launch 150 for first five "
+                     "only; Cloudflare firewall setup/tuning/"
+                     "monitoring, live defense, deception and "
+                     "traps, graded isolation with prior written "
+                     "approval, sealed IP evidence log, layered "
+                     "walls, stolen-value neutralisation, alerts "
+                     "and monthly AR+EN report; activation only "
+                     "after agreement, permission and install at "
+                     "the client; flood absorption is Cloudflare's "
+                     "network, never promise stopping every attack",
     "referral_rule": "30% permanent while referred client stays "
                      "subscribed, no time limit; 27/month at 90, "
-                     "60/month at 200; self-referral prohibited, "
-                     "first commission held for review",
+                     "60/month at 200, 45/month at security 150, "
+                     "90/month at security 300; self-referral "
+                     "prohibited, first commission held for review",
     "near_fee_pct": 5,
     "quote_every_task": True,
     "payout": "USDC receive-only; withdrawal is Mohammed's own step",
@@ -99,7 +114,7 @@ OFFERS = {
     "first_subscription_funds": "always-on hosting (~$7/month) "
                                 "before promising frequent checks",
     "price_floor_usdc": 5,
-    "price_cap_usdc": 200,
+    "price_cap_usdc": 300,
 }
 
 DESIGN = {

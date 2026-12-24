@@ -144,6 +144,46 @@ def rasid_score(opp):
 
 
 # ---------- صائغ drafting ----------
+
+def security_offer_text():
+    """Separate defensive-cybersecurity subscription offer.
+
+    Arabic block first, English block second, never mixed lines.
+    Honest limits inside the offer itself.
+    """
+    launch = K.OFFERS["security_monthly_launch_usdc"]
+    official = K.OFFERS["security_monthly_official_usdc"]
+    ar = (
+        "اشتراك الأمن السيبراني الدفاعي — سراب وسند\n"
+        f"سعر الإطلاق {launch} USDC شهرياً لأول خمسة عملاء، "
+        f"والسعر الرسمي {official} USDC شهرياً.\n"
+        "يشمل: تركيب جدار Cloudflare وضبطه ومراقبته، دفاعاً "
+        "لحظياً على أحداث المستودع، تمويهاً وفخاخ كشف، عزلاً "
+        "بدرجات بموافقة مسبقة مكتوبة، تسجيل IP مختوماً "
+        "للتصعيد الرسمي، جدران متعددة الطبقات، إلغاء قيمة "
+        "المسروق، تنبيهات وتقريراً شهرياً.\n"
+        "التفعيل بعد الاتفاق والإذن والتركيب عند العميل فقط. "
+        "صد الإغراق من شبكة Cloudflare، ولا وعد بصد كل هجوم. "
+        "بعد تأكيد الدفع مفتاح 30 يوماً مع نقاط، وبعد أخذه لا "
+        "إلغاء ولا استرجاع عن ذلك الشهر.")
+    en = (
+        "Defensive Cybersecurity Subscription — Sarab & Sanad\n"
+        f"Launch price {launch} USDC/month for the first five "
+        f"clients; official price {official} USDC/month.\n"
+        "Includes: Cloudflare firewall setup, tuning and "
+        "monitoring, live defense on repository events, "
+        "deception and detection traps, graded isolation with "
+        "prior written approval, sealed IP evidence log for "
+        "formal escalation, layered walls, stolen-value "
+        "neutralisation, alerts and a monthly report.\n"
+        "Activation only after agreement, permission and "
+        "install at the client. Flood absorption is "
+        "Cloudflare's network; no promise to stop every attack. "
+        "After payment confirmation, a 30-day key with points; "
+        "once taken, no cancellation or refund for that month.")
+    return ar + "\n\n" + en
+
+
 def saigh_draft(opp, scored):
     """Bilingual offer using OFFERS pricing + DESIGN rules."""
     amount = min(max(scored["amount"], K.OFFERS["price_floor_usdc"]),
@@ -159,7 +199,11 @@ def saigh_draft(opp, scored):
                   "accent, no purple gradients, one primary button, "
                   "Arabic RTL first.")
     cadence = ""
-    if any(w in title.lower() for w in ("security", "secret",
+    if any(w in (title + " " + str(opp.get("description", ""))).lower()
+           for w in ("cybersecurity", "firewall", "أمن سيبراني",
+                     "جدار حماية")):
+        cadence = "\n\n" + security_offer_text()
+    elif any(w in title.lower() for w in ("security", "secret",
                                         "حماية", "فحص")):
         cadence = ("\nإيقاع الحماية: فحص خفيف يومي، أسبوعي "
                    "للاعتماديات والصلاحيات، شهري كامل مع تقرير، "
