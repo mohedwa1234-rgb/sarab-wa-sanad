@@ -50,6 +50,19 @@ RULES = (
     ('url_credentials', re.compile(
         r'\b[a-zA-Z][a-zA-Z0-9+.\-]*://[^/\s:@]+:([^/\s:@]{4,})@')),
     ('bearer_token', re.compile(r'(?i)\bBearer\s+([A-Za-z0-9._\-]{20,})')),
+    ('sendgrid_key', re.compile(
+        r'\b(SG\.[A-Za-z0-9_\-]{16,}\.[A-Za-z0-9_\-]{16,})\b')),
+    ('telegram_bot_token', re.compile(
+        r'\b(\d{8,12}:AA[A-Za-z0-9_\-]{30,})\b')),
+    ('discord_webhook', re.compile(
+        r'https://discord(?:app)?\.com/api/webhooks/\d{15,}/'
+        r'([A-Za-z0-9_\-]{20,})')),
+    ('auth_header_token', re.compile(
+        r'(?i)Authorization["\']?\s*[:=]\s*["\'](?:Token|Basic)\s+'
+        r'([A-Za-z0-9+/=._\-]{16,})')),
+    ('url_query_secret', re.compile(
+        r'(?i)[?&](?:api[_-]?key|access[_-]?token|secret|password)='
+        r'([A-Za-z0-9._\-]{12,})')),
 )
 _SECRET_NAME = (r'(?:api[_-]?key|secret|password|passwd|token|auth|'
                 r'credential|private[_-]?key|access[_-]?key)')
@@ -70,11 +83,29 @@ GENERIC_MULTILINE = re.compile(
     r'(?is)\b' + _SECRET_NAME + r'\b\s*=\s*\(?\s*(' + _QUOTED +
     r'(?:\s*\+?\s*' + _QUOTED + r')*)(?!\s*\+(?!\s*["\']))')
 QUOTED_STRING = re.compile(r'["\']([A-Za-z0-9+/=_\-]{24,})["\']')
+# name = value (INI / shell / comment), lowercase included; env lookups
+# are excluded by the value shape + placeholder check on the value.
+GENERIC_UNQUOTED_ASSIGN = re.compile(
+    r'(?i)\b' + _SECRET_NAME + r'\b\s*[:=]\s*([A-Za-z0-9._\-+/=]{12,})')
+XML_SECRET = re.compile(
+    r'(?i)<(?:' + _SECRET_NAME + r')>\s*([A-Za-z0-9._\-+/=]{12,})\s*</')
+# Encoded / assembled secrets assigned to a secret-named variable:
+# bytes.fromhex("..."), "".join(map(chr,[...])), "-".join([...parts]),
+# f"...{x}...", codecs.decode("...", "rot_13"), b64decode("...").
+ENCODED_ASSIGN = re.compile(
+    r'(?i)\b' + _SECRET_NAME + r'\b\s*[:=].{0,80}?'
+    r'(?:fromhex\(\s*["\'][0-9a-fA-F]{24,}["\']'
+    r'|join\(\s*map\(\s*chr\s*,\s*\[[0-9,\s]{20,}\]'
+    r'|join\(\s*\[(?:\s*["\'][^"\']{3,}["\']\s*,?){3,}\]'
+    r'|f["\'][^"\']{8,}\{[^}]+\}[^"\']{8,}["\']'
+    r'|(?:b64decode|codecs\.decode|a2b_base64)\(\s*["\']'
+    r'[A-Za-z0-9+/=_\-]{16,}["\'])')
 
-DANGEROUS_NAMES = {'.env', 'id_rsa', 'id_ed25519', 'credentials.json',
-                   '.npmrc', '.pypirc'}
+DANGEROUS_NAMES = {'.env', '.envrc', 'id_rsa', 'id_ed25519', 'id_ecdsa',
+                   'id_dsa', 'credentials.json', '.npmrc', '.pypirc',
+                   '.netrc', 'auth.json', 'wallet.dat'}
 DANGEROUS_SUFFIXES = ('.pem', '.key', '.db', '.sqlite', '.sqlite3',
-                      '.p12', '.pfx')
+                      '.p12', '.pfx', '.jks', '.keystore', '.env')
 SAFE_ENV_SUFFIXES = ('.example', '.sample', '.template', '.dist')
 ALLOWLIST_SEGMENTS = {'tests', 'test', 'examples', 'example', 'docs',
                       'doc', 'fixtures', '__tests__'}
@@ -95,13 +126,24 @@ def _is_allowlisted(path):
     return False
 
 
-def _is_dangerous_name(name):
-    low = name.lower()
+def _is_dangerous_name(path):
+    parts = [p.lower() for p in Path(path).parts]
+    low = parts[-1] if parts else ''
     if low.startswith('.env') and low.endswith(SAFE_ENV_SUFFIXES):
         return False
+    if parts[-2:] == ['.aws', 'credentials']:
+        return True
+    stem = low.split('.')[0]
     return (low in DANGEROUS_NAMES or low.startswith('.env.') or
-            low.startswith('id_rsa') or low.startswith('id_ed25519') or
-            low.endswith(DANGEROUS_SUFFIXES))
+            low.startswith(('id_rsa', 'id_ed25519', 'id_ecdsa',
+                            'id_dsa')) or
+            low.endswith(DANGEROUS_SUFFIXES) or
+            '.pem.' in low or '.key.' in low or
+            stem in ('credentials', 'secrets') and
+            low.rsplit('.', 1)[-1] in ('json', 'yml', 'yaml', 'toml',
+                                       'ini') or
+            low.startswith('service-account') and
+            low.endswith('.json'))
 
 
 def _shannon(value):
@@ -162,7 +204,11 @@ def _scan_line(path, number, line, allowlisted, findings, seen):
             add(rule, m.group(1))
     if allowlisted or any(n == number for n, _ in seen):
         return
-    for pattern in (GENERIC_QUOTED, GENERIC_ENV, GENERIC_UNQUOTED):
+    if ENCODED_ASSIGN.search(line):
+        add('encoded_secret_assignment', line)
+        return
+    for pattern in (GENERIC_QUOTED, GENERIC_ENV, GENERIC_UNQUOTED,
+                    GENERIC_UNQUOTED_ASSIGN, XML_SECRET):
         m = pattern.search(line)
         if m:
             value = _clean_value(m.group(1))
@@ -188,8 +234,7 @@ def scan_files(files):
     findings, scanned = [], 0
     for path, text in files:
         scanned += 1
-        name = Path(path).name
-        if _is_dangerous_name(name):
+        if _is_dangerous_name(path):
             findings.append(_finding(path, 0, 'dangerous_file_committed',
                                      path))
             continue
