@@ -39,11 +39,18 @@ python -m sarab.access_keys revoke <key> --reason "..."
 ومرجع دفع مستعمل لا يُقبل مرتين.
 
 ## للعميل | For the client
-بعد تأكيد دفعك يصلك مفتاحك الخاص الصالح 30 يوماً مع رصيد نقاطك.
-احتفظ به سراً: من يملكه يستطيع صرف نقاطك. عند انتهائه أو نفاد
-النقاط جدّد/اشحن بدفعة جديدة. After your payment is confirmed you
-receive your personal 30-day key with your points balance; keep it
-secret — whoever holds it can spend your points.
+بعد تأكيد دفعك يصلك مفتاحك الخاص الصالح 30 يوماً مع رصيد نقاطك؛
+بعد الشهر يموت المفتاح مع النقاط المتبقية، لا تجديد ولا خصم
+تلقائي، وبعد أخذ المفتاح لا إلغاء ولا استرجاع عن ذلك الشهر —
+التراجع ممكن قبل إصدار المفتاح/تأكيد الدفع فقط. احتفظ به سراً:
+من يملكه يستطيع صرف نقاطك، والتجديد/الشحن بدفعة جديدة. After
+your payment is confirmed you receive your personal 30-day key with
+your points balance; after the month the key dies with any remaining
+points, there is no automatic renewal or charge, and once you have
+the key there is no cancellation or refund for that month — you may
+back out only before the key is issued/payment is confirmed. Keep it
+secret — whoever holds it can spend your points; renewal/top-up is
+by a new payment.
 
 ## الأمان | Security
 - مفتاح عشوائي قوي يُعرض مرة واحدة؛ يُحفظ SHA-256 hash فقط.
