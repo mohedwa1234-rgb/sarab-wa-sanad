@@ -61,6 +61,62 @@ if __name__ == '__main__':
     unittest.main()
 
 
+class EvasionRegressionTests(unittest.TestCase):
+    """2026-12-24 adversarial round: 17/30 + 2/15 names before fix."""
+
+    V = 'Q7mZ2xKp' + '9vR4tN8w' + 'Ld3Hs6Yb' + '1Cf5Gj0x'
+
+    def test_encoded_and_assembled_secrets_block(self):
+        lines = [
+            'token = bytes.fromhex("' + '736b2d70' * 6 + '").decode()',
+            'password = "".join(map(chr,[81,55,109,90,50,120,75,112]))',
+            'secret = "-".join(["Q7mZ2xKp","9vR4tN8w","Ld3Hs6Yb"])',
+            'url = "https://x.test/?api_key=' + self.V + '"',
+            'h = {"Authorization": "Token ' + self.V + '"}',
+            '<password>' + self.V + '</password>',
+            'password=' + self.V,
+        ]
+        for line in lines:
+            result = instant_scan.scan_files([('src/app.py', line)])
+            self.assertEqual(result['verdict'], 'FAIL', line[:40])
+            self.assertNotIn(self.V, str(result))
+
+    def test_provider_shapes_block(self):
+        lines = [
+            'k = "SG.' + self.V[:20] + '.' + self.V + '"',
+            'b = "7312456890:AA' + self.V + '"',
+            'h = "https://discord.com/api/webhooks/'
+            '731245689012345678/' + self.V + '"',
+        ]
+        for line in lines:
+            self.assertEqual(
+                instant_scan.scan_files(
+                    [('src/app.py', line)])['verdict'], 'FAIL')
+
+    def test_twisted_dangerous_names_block(self):
+        for name in ('.envrc', 'prod.env', 'credentials.yml',
+                     'service-account.json', 'keystore.jks',
+                     '.aws/credentials', 'private.key.txt',
+                     'backup.pem.bak', 'id_ecdsa', '.netrc',
+                     'secrets.yaml', 'wallet.dat'):
+            self.assertEqual(
+                instant_scan.scan_files([(name, 'x=1')])['verdict'],
+                'FAIL', name)
+
+    def test_near_clean_stays_clean(self):
+        lines = [
+            'api_key = os.environ["API_KEY"]',
+            'token = os.getenv("TOKEN")',
+            'digest = "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b"',
+            'request_id = "550e8400-e29b-41d4-a716-446655440000"',
+            'token_count = 12345678',
+        ]
+        for line in lines:
+            self.assertEqual(
+                instant_scan.scan_files(
+                    [('src/app.py', line)])['verdict'], 'PASS', line)
+
+
 class BilingualCommentTests(unittest.TestCase):
     def test_pass_and_fail_are_arabic_and_english(self):
         ok = instant_scan.comment_bilingual(
