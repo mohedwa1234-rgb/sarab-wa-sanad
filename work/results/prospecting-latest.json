@@ -13,11 +13,12 @@
       "host": "iscosoft.com",
       "offer": "security",
       "signal": "expansion",
-      "body": "مرحباً فريق شركة اسراء للبرمجة والكمبيوتر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا على موقعكم العام: لنا لعملاء جدد. فرع رام الله توسعت آفاقنا مع افتتاح فرعنا في رام الله، وهو خطوة استراتيجية نحو تعزيز.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "body": "مرحباً فريق شركة اسراء للبرمجة والكمبيوتر،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا إعلانكم افتتاح فرع في رام الله.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
       "sent": false,
       "needs_approval": true,
-      "email": "info@tamkeen.ps",
+      "email": "info@iscosoft.com",
       "email_source": "https://www.iscosoft.com/",
+      "email_domain_status": "same",
       "score": 90
     },
     {
@@ -25,11 +26,12 @@
       "host": "adham.ps",
       "offer": "website",
       "signal": "online_sales_gap",
-      "body": "مرحباً فريق ADHAM Inc.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا على موقعكم العام: لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD عبر Escrow.com. نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "body": "مرحباً فريق ADHAM Inc.،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لم نجد في موقعكم طلباً أو حجزاً أونلاين.\n\nعرضنا واحد وواضح: موقع شركة احترافي بسعر 150 USD. نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد قبل أي التزام، والدفع عبر Escrow.com، وملكية الدومين والمحتوى باسمكم.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
       "sent": false,
       "needs_approval": true,
       "email": "info@adham.ps",
       "email_source": "https://www.adham.ps/",
+      "email_domain_status": "same",
       "score": 65
     }
   ],
@@ -269,12 +271,14 @@
           "sector/city fit 15/15"
         ],
         "rejects": [],
+        "email_domain_status": "same",
         "eligible": true
       },
       "email_published": true,
       "email_source": "https://www.iscosoft.com/",
       "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval"
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "email_domain_status": "same"
     },
     {
       "name": "الحجاوي للأزياء",
@@ -365,12 +369,14 @@
           "sector/city fit 15/15"
         ],
         "rejects": [],
+        "email_domain_status": "same",
         "eligible": true
       },
       "email_published": true,
       "email_source": "https://www.adham.ps/",
       "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval"
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "email_domain_status": "same"
     }
   ],
   "send_policy": {
@@ -388,5 +394,6 @@
     "tracking": false,
     "live_sender": false
   },
-  "brains": "deterministic rules; Groq/Gemini optional advisors only, quota-guarded in brain.py"
+  "brains": "deterministic rules; Groq/Gemini optional advisors only, quota-guarded in brain.py",
+  "email_verification_note": "Esraa: info@tamkeen.ps on iscosoft.com belongs to a listed agent; company contact block publishes info@iscosoft.com (same domain), verified 2026-12-24. Cross-domain emails are now flagged and block acceptance."
 }
