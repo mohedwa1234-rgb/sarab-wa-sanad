@@ -19,6 +19,8 @@ jobs:
     env:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NEAR_SARAB_SCAN_TOKEN: ${{ secrets.NEAR_SARAB_SCAN_TOKEN }}
+      NEAR_SARAB_SUB_TOKEN: ${{ secrets.NEAR_SARAB_SUB_TOKEN }}
       SARAB_GEMINI_FREE_CONFIRMED: ${{ vars.SARAB_GEMINI_FREE_CONFIRMED }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -33,7 +35,7 @@ jobs:
       - name: Commit cycle evidence if changed
         run: |
           set -euo pipefail
-          git add -- work/results work/learning_log.jsonl work/prospecting_state.json 2>/dev/null || true
+          git add -- work/results work/learning_log.jsonl work/prospecting_state.json work/job_hunt_state.json work/job_hunt_seen.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -m 'Autonomy brain cycle evidence'
