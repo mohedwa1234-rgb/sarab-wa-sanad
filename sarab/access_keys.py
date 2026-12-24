@@ -40,13 +40,24 @@ STORE = ROOT / 'work' / 'access_keys.json'
 
 KEY_PREFIX = 'ss_live_'
 VALID_DAYS = 30
-PLANS = {'launch': {'price_usdt': 90, 'points': 900},
-         'official': {'price_usdt': 200, 'points': 2000}}
+PLANS = {'launch': {'price_usdt': 90, 'points': 900,
+                    'service': 'code_protection'},
+         'official': {'price_usdt': 200, 'points': 2000,
+                      'service': 'code_protection'},
+         # اشتراك الأمن السيبراني الدفاعي المنفصل (قرار محمد
+         # 2026-12-24): إطلاق 150 لأول خمسة، رسمي 300 شهرياً
+         'security_launch': {'price_usdt': 150, 'points': 1500,
+                             'service': 'cybersecurity'},
+         'security_official': {'price_usdt': 300, 'points': 3000,
+                               'service': 'cybersecurity'}}
 POINTS_PER_USDT = 10
 # كلفة كل عملية بالنقاط — معلنة للعميل قبل الخصم
 SCAN_COSTS = {'instant_scan': 5, 'light_scan': 10,
               'weekly_check': 50, 'full_scan': 100,
-              'monthly_report': 200}
+              'monthly_report': 200,
+              # عمليات اشتراك الأمن السيبراني
+              'firewall_audit': 100, 'deception_check': 50,
+              'isolation_drill': 100, 'incident_review': 200}
 
 
 class AccessKeyError(ValueError):
@@ -135,7 +146,8 @@ class AccessKeyStore:
         record = {
             'key_hash': hash_key(raw),
             'email': email, 'company': str(company).strip(),
-            'plan': plan, 'price_usdt': PLANS[plan]['price_usdt'],
+            'plan': plan, 'service': PLANS[plan]['service'],
+            'price_usdt': PLANS[plan]['price_usdt'],
             'points_balance': points,
             'issued_at': _iso(now),
             'expires_at': _iso(now + timedelta(days=VALID_DAYS)),
@@ -177,6 +189,7 @@ class AccessKeyStore:
         return {'status': self._status(record, now),
                 'email': record['email'], 'company': record['company'],
                 'plan': record['plan'],
+                'service': record.get('service', 'code_protection'),
                 'points_balance': record['points_balance'],
                 'issued_at': record['issued_at'],
                 'expires_at': record['expires_at']}
@@ -265,6 +278,7 @@ class AccessKeyStore:
             base = max(now, _parse(record['expires_at']))
             record['expires_at'] = _iso(base + timedelta(days=VALID_DAYS))
             record['plan'] = plan
+            record['service'] = PLANS[plan]['service']
             record['points_balance'] += PLANS[plan]['points']
             record['movements'].append(
                 {'kind': 'renew', 'points': PLANS[plan]['points'],
