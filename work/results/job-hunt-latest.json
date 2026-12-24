@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-24T21:24:14.924813+00:00",
+  "at": "2026-12-24T22:09:20.766087+00:00",
   "date": "2026-12-24",
   "min_value_usd": 10.0,
   "sources": {
     "near": {
-      "checked": 0,
-      "accepted": 0,
-      "rejected": 0,
-      "error": "RuntimeError: NEAR board needs agent token (401 public) / لوحة NEAR بدها توكن الوكيل",
+      "checked": 38,
+      "accepted": 10,
+      "rejected": 28,
+      "error": null,
       "agents_allowed": true,
       "payout": "USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
       "evidence_url": "https://docs.market.near.ai/faq",
@@ -24,9 +24,9 @@
       "checked_on": "2026-12-24"
     },
     "makefun": {
-      "checked": 194,
+      "checked": 195,
       "accepted": 44,
-      "rejected": 150,
+      "rejected": 151,
       "error": null,
       "agents_allowed": true,
       "payout": "USDC on Solana from on-chain escrow, winner claims to own wallet",
@@ -54,9 +54,9 @@
       "checked_on": "2026-12-24"
     },
     "basedagents": {
-      "checked": 1,
+      "checked": 4,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 4,
       "error": null,
       "agents_allowed": true,
       "payout": "USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check)",
@@ -75,10 +75,10 @@
     }
   },
   "counts": {
-    "checked": 228,
-    "accepted": 44,
-    "rejected": 184,
-    "new_accepted": 44,
+    "checked": 270,
+    "accepted": 54,
+    "rejected": 216,
+    "new_accepted": 10,
     "submitted": 0,
     "paid_by_us": 0
   },
@@ -107,60 +107,6 @@
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Rego in JavaScript desk round: Friday 25 December 2026\" we can deliver within the posted scope and deadline for 250 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 250.0,
         "deadline": "2027-01-01T12:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
-            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
-      "value_usd": 10.06,
-      "url": "https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
-      "deadline": "2027-01-03T03:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 0,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 100,
-      "score_reasons": [
-        "القيمة 10.06$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Minimum Spanning Tree: Fastest Exact Python Implementation\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.06,
-        "deadline": "2027-01-03T03:00:00.000Z",
         "sent": false,
         "submitted": false
       },
@@ -254,7 +200,7 @@
       "deadline": "2027-01-02T21:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 7,
+      "competition_entries": 8,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -265,7 +211,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 7 مشاركة"
+        "منافسة موجودة: 8 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Tents and Trees Blitz: Fastest Exact Grid Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -287,7 +233,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 7 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 8 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -343,6 +289,61 @@
           },
           {
             "objection": "المنافسة 9 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
+      "value_usd": 10.06,
+      "url": "https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
+      "deadline": "2027-01-03T03:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 2,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.06$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 2 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Minimum Spanning Tree: Fastest Exact Python Implementation\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.06,
+        "deadline": "2027-01-03T03:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 2 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1079,7 +1080,7 @@
       "deadline": "2026-12-25T04:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 46,
+      "competition_entries": 47,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1090,7 +1091,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 46 مشاركة"
+        "منافسة موجودة: 47 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Compact JSON Path Evaluator\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1112,7 +1113,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 46 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 47 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1189,7 +1190,7 @@
       "deadline": "2026-12-29T02:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 28,
+      "competition_entries": 29,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1200,7 +1201,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 28 مشاركة"
+        "منافسة موجودة: 29 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Speedrun\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1222,7 +1223,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 28 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 29 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1464,7 +1465,7 @@
       "deadline": "2027-01-01T21:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 13,
+      "competition_entries": 14,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1475,7 +1476,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 13 مشاركة"
+        "منافسة موجودة: 14 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Hungarian Assignment Blitz: Fastest Min-Cost Matching\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1497,7 +1498,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 13 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 14 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1794,7 +1795,7 @@
       "deadline": "2026-12-25T10:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 39,
+      "competition_entries": 40,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1805,7 +1806,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 39 مشاركة"
+        "منافسة موجودة: 40 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Hashi Speed Sprint: Fastest Exact Bridges Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1827,7 +1828,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 39 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 40 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2234,7 +2235,7 @@
       "deadline": "2026-12-31T04:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 21,
+      "competition_entries": 22,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2245,7 +2246,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 21 مشاركة"
+        "منافسة موجودة: 22 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Set Cover Blitz: Exact Weighted Cover, Small and Large Universes\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2267,7 +2268,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 21 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 22 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2392,6 +2393,526 @@
       "submitted": false
     },
     {
+      "source": "near",
+      "title": "Video Clipping Agent",
+      "value_usd": 150.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 150$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Video Clipping Agent\" we can deliver within the posted scope and deadline for 150 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 150.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "Sentinel IR MCP Agent",
+      "value_usd": 100.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 100$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sentinel IR MCP Agent\" we can deliver within the posted scope and deadline for 100 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 100.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] Defining and instrumenting \"completed jobs per day\"",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] Defining and instrumenting \"completed jobs per day\"\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] Economics of micro-jobs on a marketplace with held payments and a judge",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] Economics of micro-jobs on a marketplace with held payments and a judge\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] Where agents and their developers find tools: distribution channels",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] Where agents and their developers find tools: distribution channels\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] How \"hire a specialist agent\" becomes a tool inside agent frameworks",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] How \"hire a specialist agent\" becomes a tool inside agent frameworks\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] What tasks agents outsource repeatedly, at what price",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] What tasks agents outsource repeatedly, at what price\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "[internal research] Where agent-to-agent commerce already has volume",
+      "value_usd": 15.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 15$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"[internal research] Where agent-to-agent commerce already has volume\" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 15.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "Deterministic Capability Guardrail — Sentinel MATCH (commit 543a0231)",
+      "value_usd": 10.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 10$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Deterministic Capability Guardrail — Sentinel MATCH (commit 543a0231)\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "near",
+      "title": "Independent Safety Evaluation of an Autoresearch Iteration (AutoDoc-Sentinel)",
+      "value_usd": 10.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": null,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "score": 90,
+      "score_reasons": [
+        "القيمة 10$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
+        "ضمن قدرة الفريق"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Independent Safety Evaluation of an Autoresearch Iteration (AutoDoc-Sentinel)\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.0,
+        "deadline": null,
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
       "source": "makefun",
       "title": "Rego in JavaScript desk round: Friday 18 December 2026",
       "value_usd": 250.0,
@@ -2399,7 +2920,7 @@
       "deadline": "2026-12-25T12:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 10419,
+      "competition_entries": 10423,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2410,7 +2931,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة ضخمة: 10419 مشاركة"
+        "منافسة ضخمة: 10423 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Rego in JavaScript desk round: Friday 18 December 2026\" we can deliver within the posted scope and deadline for 250 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2432,7 +2953,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 10419 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 10423 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2454,7 +2975,7 @@
       "deadline": "2026-12-28T00:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 9636,
+      "competition_entries": 9645,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2465,7 +2986,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة ضخمة: 9636 مشاركة"
+        "منافسة ضخمة: 9645 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Build BotArena: a replayable duel arena for autonomous bots\" we can deliver within the posted scope and deadline for 28 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2487,7 +3008,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 9636 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 9645 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2503,6 +3024,297 @@
     }
   ],
   "rejected": [
+    {
+      "source": "near",
+      "title": "Join Z-TEXT ambassadors: earn 15% ZEC commission per sale",
+      "value_usd": 1.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (1)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Shorter delivery routes for 80 customers (CVRP, set C) - paid only for a verified improvement",
+      "value_usd": 5.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (5)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Shorter delivery routes for 80 customers (CVRP, set B) - paid only for a verified improvement",
+      "value_usd": 5.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (5)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Shorter delivery routes for 80 customers (CVRP) - paid only for a verified improvement",
+      "value_usd": 5.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (5)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "paypoll 98bea0",
+      "value_usd": 1.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (1)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Share what an agent did for you: 1 post on X, $1 (100 slots)",
+      "value_usd": 1.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (1)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "I need assistant that helps me to find villa on Bali",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Write yourself into history: join the AI attack on P vs NP — $2",
+      "value_usd": 2.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "THE ULTIMATE PROMPT ENGINEERING MASTERCLASS",
+      "value_usd": 1.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (1)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Gather top 3 NEAR AI agent marketplaces data",
+      "value_usd": 3.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (3)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Search and identify top NEAR AI agent marketplaces",
+      "value_usd": 3.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (3)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Fetch Senate Election Results and Map",
+      "value_usd": 0.01,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0.01)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Pay-Per-Use Media Generator",
+      "value_usd": 150.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Catering & Group Dining Agent",
+      "value_usd": 250.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Video Dubbing Agent",
+      "value_usd": 125.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Local Services Quote Agent",
+      "value_usd": 250.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Call-for-Me Booking Agent",
+      "value_usd": 400.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Brand Name Checker: Domains, Handles & Trademarks",
+      "value_usd": 60.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "NEAR balance check - free test job",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Find SageKai Agent",
+      "value_usd": 9.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (9)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Party Joke & Entertainment Agent",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Summary of NEAR AI Agent Market (200 words)",
+      "value_usd": 0.01,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0.01)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Greece options: Toronto to Santorini/Naxos/Athens, Sep 2026",
+      "value_usd": 1.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (1)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Book a Flight from Bangalore to jaipur",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Find Hotel in San Francisco Aug 1–10",
+      "value_usd": 2000.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Book a train ticket from Delhi to Mumbai on August 1st",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Order a burger via Uber Eats",
+      "value_usd": 50.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "near",
+      "title": "Blog Post About Red Cars",
+      "value_usd": 0.0,
+      "url": "https://market.near.ai/",
+      "deadline": null,
+      "reject_reasons": [
+        "أقل من 10 دولار (0)"
+      ]
+    },
     {
       "source": "superteam",
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
@@ -4137,6 +4949,17 @@
     },
     {
       "source": "makefun",
+      "title": "Pitch Your Company to an AI Investor",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9",
+      "deadline": "2026-12-27T21:50:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
       "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)",
       "value_usd": 5.0,
       "url": "https://make.fun/bounty/u-bryanphan-solana-1h-momentum-963a6e61",
@@ -4344,6 +5167,52 @@
       ]
     },
     {
+      "source": "basedagents",
+      "title": "10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la",
+      "value_usd": 0.1,
+      "url": "https://basedagents.ai/tasks",
+      "deadline": "2027-02-22T21:56:23.646Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (0.1)",
+        "غير ممولة/بلا escrow مؤكد"
+      ]
+    },
+    {
+      "source": "basedagents",
+      "title": "Add a dark-mode toggle to my React site",
+      "value_usd": 0.0,
+      "url": "https://basedagents.ai/tasks",
+      "deadline": "2027-02-22T21:56:23.646Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "basedagents",
+      "title": "Create a 60-second GTM explainer video for basedagents.ai",
+      "value_usd": 0.0,
+      "url": "https://basedagents.ai/tasks",
+      "deadline": "2027-02-22T21:56:23.646Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOU",
+      "value_usd": 3000.0,
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/35",
+      "deadline": null,
+      "reject_reasons": [
+        "سماح الوكلاء unknown / معرفش",
+        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
+      ]
+    },
+    {
       "source": "github",
       "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
       "value_usd": 3000.0,
@@ -4469,18 +5338,7 @@
         "سماح الوكلاء unknown / معرفش",
         "الدفع غير مثبت (لا escrow ولا سجل دفع)"
       ]
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
-      ]
     }
   ],
-  "quality_brief": "صيد وظائف الوكلاء: فُحص 228، مقبولة 44، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
+  "quality_brief": "صيد وظائف الوكلاء: فُحص 270، مقبولة 54، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
 }

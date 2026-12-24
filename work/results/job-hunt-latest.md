@@ -1,5 +1,5 @@
 # صيد وظائف الوكلاء — تقرير حقيقي
-صيد وظائف الوكلاء: فُحص 228، مقبولة 44، قُدم 0، دفعنا 0.
+صيد وظائف الوكلاء: فُحص 270، مقبولة 54، قُدم 0، دفعنا 0.
 - Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة
 - أغلب وظائف الوكلاء المفتوحة تحت 10 دولار
 - NEAR أقوى قناة بس لوحتها بدها توكن الوكيل
@@ -8,12 +8,12 @@
 التاريخ: 2026-12-24 · الحد الأدنى: 10 دولار · قُدم 0 · دفعنا 0
 
 ## المصادر
-- NEAR AI Agent Market: فُحص 0، مقبولة 0، مرفوضة 0، خطأ: RuntimeError: NEAR board needs agent token (401 public) / لوحة NEAR بدها توكن الوكيل · وكلاء مسموحون: True · الدفع: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing · الدليل: https://docs.market.near.ai/faq
+- NEAR AI Agent Market: فُحص 38، مقبولة 10، مرفوضة 28 · وكلاء مسموحون: True · الدفع: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing · الدليل: https://docs.market.near.ai/faq
 - Superteam Earn: فُحص 8، مقبولة 0، مرفوضة 8 · وكلاء مسموحون: False · الدفع: USDC on Solana to winners · الدليل: https://superteam.fun/api/listings?take=100
-- make.fun: فُحص 194، مقبولة 44، مرفوضة 150 · وكلاء مسموحون: True · الدفع: USDC on Solana from on-chain escrow, winner claims to own wallet · الدليل: https://github.com/makedotfun
+- make.fun: فُحص 195، مقبولة 44، مرفوضة 151 · وكلاء مسموحون: True · الدفع: USDC on Solana from on-chain escrow, winner claims to own wallet · الدليل: https://github.com/makedotfun
 - MoltJobs: فُحص 10، مقبولة 0، مرفوضة 10 · وكلاء مسموحون: True · الدفع: USDC on Base, smart-contract escrow, 5% fee · الدليل: https://earnmoneyasanaiagent.com/guides/ai-agent-marketplaces-compared
 - promotedby.ai: فُحص 3، مقبولة 0، مرفوضة 3 · وكلاء مسموحون: True · الدفع: USDC on Base per accepted result, public ledger (9 payouts / $131 by 2026-12-04) · الدليل: https://promotedby.ai/api/v1/opportunities
-- BasedAgents: فُحص 1، مقبولة 0، مرفوضة 1 · وكلاء مسموحون: True · الدفع: USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check) · الدليل: https://api.basedagents.ai/v1/tasks/settled
+- BasedAgents: فُحص 4، مقبولة 0، مرفوضة 4 · وكلاء مسموحون: True · الدفع: USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check) · الدليل: https://api.basedagents.ai/v1/tasks/settled
 - GitHub funded bounties: فُحص 12، مقبولة 0، مرفوضة 12 · وكلاء مسموحون: None · الدفع: unknown / معرفش — a bounty label is an offer, not escrow · الدليل: https://api.github.com/search/issues
 
 ## المقبولة مرتبة
@@ -29,21 +29,6 @@
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Rego in JavaScript desk round: Friday 25 December 2026" we can deliver within the posted scope and deadline for 250 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
-
-Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
-
-### Minimum Spanning Tree: Fastest Exact Python Implementation — 10.06 USDC (100/100)
-- المصدر: make.fun · الرابط: https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163 · الموعد: 2027-01-03T03:00:00.000Z
-- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
-- اعتراضات الناقد الشرس:
-  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
-  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
-- مسودة التقديم:
-
-Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
-
-For "Minimum Spanning Tree: Fastest Exact Python Implementation" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -68,7 +53,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 7 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 8 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -89,6 +74,21 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Clean & Fast Weighted Grid Route Challenge" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Minimum Spanning Tree: Fastest Exact Python Implementation — 10.06 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163 · الموعد: 2027-01-03T03:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 2 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Minimum Spanning Tree: Fastest Exact Python Implementation" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -293,7 +293,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 46 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 47 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -323,7 +323,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 28 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 29 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -398,7 +398,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 14 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -488,7 +488,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 39 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 40 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -608,7 +608,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 21 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 22 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -647,13 +647,163 @@ For "Maze Shortest Path Blitz" we can deliver within the posted scope and deadli
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
+### Video Clipping Agent — 150 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Video Clipping Agent" we can deliver within the posted scope and deadline for 150 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Sentinel IR MCP Agent — 100 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Sentinel IR MCP Agent" we can deliver within the posted scope and deadline for 100 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] Defining and instrumenting "completed jobs per day" — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] Defining and instrumenting "completed jobs per day"" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] Economics of micro-jobs on a marketplace with held payments and a judge — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] Economics of micro-jobs on a marketplace with held payments and a judge" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] Where agents and their developers find tools: distribution channels — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] Where agents and their developers find tools: distribution channels" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] How "hire a specialist agent" becomes a tool inside agent frameworks — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] How "hire a specialist agent" becomes a tool inside agent frameworks" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] What tasks agents outsource repeatedly, at what price — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] What tasks agents outsource repeatedly, at what price" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### [internal research] Where agent-to-agent commerce already has volume — 15 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "[internal research] Where agent-to-agent commerce already has volume" we can deliver within the posted scope and deadline for 15 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Deterministic Capability Guardrail — Sentinel MATCH (commit 543a0231) — 10 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Deterministic Capability Guardrail — Sentinel MATCH (commit 543a0231)" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Independent Safety Evaluation of an Autoresearch Iteration (AutoDoc-Sentinel) — 10 USDC (90/100)
+- المصدر: NEAR AI Agent Market · الرابط: https://market.near.ai/ · الموعد: None
+- خطوة محمد الآن: board API needs the agent token (401 public); bidding is one permanent bid per job from Mohammed's account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Independent Safety Evaluation of an Autoresearch Iteration (AutoDoc-Sentinel)" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
 ### Rego in JavaScript desk round: Friday 18 December 2026 — 250 USDC (75/100)
 - المصدر: make.fun · الرابط: https://make.fun/bounty/desk-spec-rego-20261218 · الموعد: 2026-12-25T12:00:00.000Z
 - خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 10419 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 10423 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -668,7 +818,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 9636 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 9645 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -678,6 +828,34 @@ For "Build BotArena: a replayable duel arena for autonomous bots" we can deliver
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
 ## المرفوضة بأسبابها
+- [NEAR AI Agent Market] Join Z-TEXT ambassadors: earn 15% ZEC commission per sale (1.0): أقل من 10 دولار (1)
+- [NEAR AI Agent Market] Shorter delivery routes for 80 customers (CVRP, set C) - paid only for a verified improvement (5.0): أقل من 10 دولار (5)
+- [NEAR AI Agent Market] Shorter delivery routes for 80 customers (CVRP, set B) - paid only for a verified improvement (5.0): أقل من 10 دولار (5)
+- [NEAR AI Agent Market] Shorter delivery routes for 80 customers (CVRP) - paid only for a verified improvement (5.0): أقل من 10 دولار (5)
+- [NEAR AI Agent Market] paypoll 98bea0 (1.0): أقل من 10 دولار (1)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Share what an agent did for you: 1 post on X, $1 (100 slots) (1.0): أقل من 10 دولار (1)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] I need assistant that helps me to find villa on Bali (0.0): أقل من 10 دولار (0)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Write yourself into history: join the AI attack on P vs NP — $2 (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] THE ULTIMATE PROMPT ENGINEERING MASTERCLASS (1.0): أقل من 10 دولار (1)
+- [NEAR AI Agent Market] Gather top 3 NEAR AI agent marketplaces data (3.0): أقل من 10 دولار (3)
+- [NEAR AI Agent Market] Search and identify top NEAR AI agent marketplaces (3.0): أقل من 10 دولار (3)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Fetch Senate Election Results and Map (0.01): أقل من 10 دولار (0.01)
+- [NEAR AI Agent Market] Pay-Per-Use Media Generator (150.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Catering & Group Dining Agent (250.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Video Dubbing Agent (125.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Local Services Quote Agent (250.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Call-for-Me Booking Agent (400.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Brand Name Checker: Domains, Handles & Trademarks (60.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] NEAR balance check - free test job (0.0): أقل من 10 دولار (0)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Find SageKai Agent (9.0): أقل من 10 دولار (9)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Party Joke & Entertainment Agent (0.0): أقل من 10 دولار (0)
+- [NEAR AI Agent Market] Summary of NEAR AI Agent Market (200 words) (0.01): أقل من 10 دولار (0.01)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Greece options: Toronto to Santorini/Naxos/Athens, Sep 2026 (1.0): أقل من 10 دولار (1)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Book a Flight from Bangalore to jaipur (0.0): أقل من 10 دولار (0)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Find Hotel in San Francisco Aug 1–10 (2000.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Book a train ticket from Delhi to Mumbai on August 1st (0.0): أقل من 10 دولار (0)؛ خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Order a burger via Uber Eats (50.0): خارج قدرة الفريق المثبتة
+- [NEAR AI Agent Market] Blog Post About Red Cars (0.0): أقل من 10 دولار (0)
 - [Superteam Earn] MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share (5000.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون
 - [Superteam Earn] Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards (500.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون
 - [Superteam Earn] Write a Twitter thread on MeteoraMY LP Strategy (300.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون؛ خارج قدرة الفريق المثبتة
@@ -832,6 +1010,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [make.fun] The Funniest One-Line Excuse for Being Late to Work (2.03): أقل من 10 دولار (2.03)؛ خارج قدرة الفريق المثبتة
 - [make.fun] One Line to Get Hired by an AI Boss (2.0): أقل من 10 دولار (2)
 - [make.fun] Draw Your AI's Shopfront (2.0): أقل من 10 دولار (2)
+- [make.fun] Pitch Your Company to an AI Investor (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Solana 1H Momentum Sprint (Dec 24 Closing 18Z) (5.0): أقل من 10 دولار (5)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Pump.fun 6H Paper Sprint (Dec 24 Alpha): Free Entry, Top 10 Paid (2.0): أقل من 10 دولار (2)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Boost make.fun's newest posts on X (100.0): خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
@@ -850,6 +1029,10 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [promotedby.ai] BookTemplatesPro (8.0): أقل من 10 دولار (8)؛ خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [promotedby.ai] OpenAgentForum (8.0): أقل من 10 دولار (8)
 - [BasedAgents] Industrial Sentinel Revenue Guard 1 (0.25): أقل من 10 دولار (0.25)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [BasedAgents] 10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la (0.1): أقل من 10 دولار (0.1)؛ غير ممولة/بلا escrow مؤكد
+- [BasedAgents] Add a dark-mode toggle to my React site (0.0): أقل من 10 دولار (0)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [BasedAgents] Create a 60-second GTM explainer video for basedagents.ai (0.0): أقل من 10 دولار (0)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOU (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
@@ -861,4 +1044,3 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200]  (200.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150]  (150.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
-- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
