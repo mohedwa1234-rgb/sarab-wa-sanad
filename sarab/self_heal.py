@@ -38,6 +38,7 @@ CRITICAL_FILES = (
     'sarab/defense_practical.py',
     'sarab/defense_holdout.py',
     'sarab/instant_scan.py',
+    'sarab/live_defense.py',
     'sarab/near_connector.py',
     'sarab/github_radar.py',
     'sarab/referral.py',
