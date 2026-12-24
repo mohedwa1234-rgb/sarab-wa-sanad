@@ -105,6 +105,79 @@ class ProspectingTest(unittest.TestCase):
             COMPANY, signals, email, draft2)
         self.assertEqual(decision2, "reject")
 
+    def test_no_raw_snippet_in_draft_clean_opener(self):
+        pages = [{"url": "https://example.ps/",
+                  "text": "لنا لعملاء جدد. فرع رام الله توسعت "
+                          "آفاقنا مع افتتاح فرعنا في رام الله، "
+                          "وهو خطوة استراتيجية نحو تعزيز. "
+                          "info@example.ps © 2026",
+                  "has_viewport": True}]
+        signals = P.extract_signals(COMPANY, pages)
+        draft = P.saigh_prospect_draft(COMPANY, signals)
+        self.assertIn("لاحظنا إعلانكم افتتاح فرع في رام الله",
+                      draft["body"])
+        self.assertNotIn("توسعت آفاقنا", draft["body"])
+        self.assertNotIn(signals[0]["evidence"], draft["body"])
+        # ميزان rejects a draft with the raw snippet pasted back.
+        bad = dict(draft, body=draft["body"] + signals[0]["evidence"])
+        decision, reason = P.mizan_prospect_judge(
+            COMPANY, signals, P.published_general_email(
+                pages, COMPANY["host"]), bad)
+        self.assertEqual(decision, "reject")
+        self.assertIn("raw evidence snippet", reason)
+
+    def test_cross_domain_email_flagged_and_blocked(self):
+        pages = [{"url": "https://example.ps/",
+                  "text": "تصدير إلى أسواق عالمية. وكيلنا "
+                          "info@agent.ps © 2026",
+                  "has_viewport": True}]
+        email = P.published_general_email(pages, COMPANY["host"])
+        self.assertEqual(email["domain_status"], "cross_unverified")
+        self.assertIn("verification_flag", email)
+        signals = P.extract_signals(COMPANY, pages)
+        scored = P.rasid_prospect(COMPANY, signals, email)
+        self.assertFalse(scored["eligible"])
+        self.assertLess(scored["score"], 90)
+        draft = P.saigh_prospect_draft(COMPANY, signals)
+        decision, reason = P.mizan_prospect_judge(
+            COMPANY, signals, email, draft)
+        self.assertEqual(decision, "reject")
+        self.assertIn("domain mismatch", reason)
+
+    def test_same_domain_email_preferred_over_agent(self):
+        pages = [{"url": "https://example.ps/",
+                  "text": "وكيلنا info@agent.ps — بيانات الاتصال "
+                          "info@example.ps",
+                  "has_viewport": True}]
+        email = P.published_general_email(pages, COMPANY["host"])
+        self.assertEqual(email["email"], "info@example.ps")
+        self.assertEqual(email["domain_status"], "same")
+
+    def test_website_closing_matches_offer(self):
+        pages = [{"url": "https://example.ps/",
+                  "text": "شركة تجريبية. info@example.ps © 2026",
+                  "has_viewport": True}]
+        signals = P.extract_signals(COMPANY, pages)
+        draft = P.saigh_prospect_draft(COMPANY, signals)
+        self.assertEqual(draft["offer"], "website")
+        self.assertIn("لم نجد في موقعكم طلباً أو حجزاً أونلاين",
+                      draft["body"])
+        self.assertNotIn("صفحة مفحوصة", draft["body"])
+        self.assertIn("معاينة قبل/بعد", draft["body"])
+        self.assertIn("Escrow.com", draft["body"])
+        self.assertIn("ملكية الدومين", draft["body"])
+        self.assertNotIn("التقرير خاص", draft["body"])
+        email = P.published_general_email(pages, COMPANY["host"])
+        decision, _ = P.mizan_prospect_judge(
+            COMPANY, signals, email, draft)
+        self.assertEqual(decision, "accept")
+        # ميزان rejects the security closing inside a website draft.
+        bad = dict(draft, body=draft["body"].replace(
+            "معاينة قبل/بعد", "التقرير خاص"))
+        decision2, _ = P.mizan_prospect_judge(
+            COMPANY, signals, email, bad)
+        self.assertEqual(decision2, "reject")
+
     def test_send_policy_limits_and_no_live_sender(self):
         ok, why = P.can_send([], "2026-12-24", approved=True,
                              sender="second_mailbox_only")

@@ -102,7 +102,7 @@ OFFERS_TEXT = {
         K.OFFERS["protection_monthly_official_usdc"], "USDC شهرياً"),
     "website": (
         "موقع شركة احترافي", K.OFFERS["website_offer_usd"],
-        K.OFFERS["website_offer_usd"], "USD عبر Escrow.com"),
+        K.OFFERS["website_offer_usd"], "USD"),
 }
 
 
@@ -306,16 +306,51 @@ def fetch_site(website, transport=None, delay=0.0):
     return pages
 
 
-def published_general_email(pages):
-    """First general mailbox printed on the company's own pages,
-    with its source URL. Personal mailboxes never qualify."""
+def email_domain_status(company_host, email):
+    """same | cross_unverified | cross_verified.
+
+    A general mailbox on a different domain than the company's
+    website (e.g. an agent's mailbox printed on the page) is NOT
+    presented as the company's confirmed email: it is flagged,
+    scores less, and blocks final acceptance until a documented
+    relation is proven (email['domain_relation_verified'])."""
+    if not email:
+        return "none"
+    domain = email["email"].split("@")[-1].lower()
+    host = (company_host or "").lower().removeprefix("www.")
+    if host and (domain == host or domain.endswith("." + host)
+                 or host.endswith("." + domain)):
+        return "same"
+    if email.get("domain_relation_verified"):
+        return "cross_verified"
+    return "cross_unverified"
+
+
+def published_general_email(pages, company_host=None):
+    """General mailbox printed on the company's own pages, with
+    its source URL. A same-domain mailbox always wins over an
+    earlier cross-domain one (agents/partners printed on the
+    page). Personal mailboxes never qualify."""
+    found = []
     for page in pages:
         for match in EMAIL_RE.findall(page["text"]):
             local = match.split("@")[0].lower()
             if local in GENERAL_MAILBOXES:
-                return {"email": match.lower(),
-                        "source_url": page["url"]}
-    return None
+                found.append({"email": match.lower(),
+                              "source_url": page["url"]})
+    if not found:
+        return None
+    for cand in found:
+        cand["domain_status"] = email_domain_status(
+            company_host, cand)
+    same = [c for c in found if c["domain_status"] == "same"]
+    chosen = same[0] if same else found[0]
+    if chosen["domain_status"] == "cross_unverified":
+        chosen["verification_flag"] = (
+            "email domain differs from website domain — "
+            "unverified, not a confirmed company email / "
+            "دومين الإيميل مختلف عن دومين الموقع — غير متحقق")
+    return chosen
 
 
 def _snippet(text, keyword, width=90):
@@ -395,11 +430,21 @@ def rasid_prospect(company, signals, email, contacted=()):
     if not email:
         rejects.append("no published general email / بلا إيميل عام "
                        "منشور على موقعها")
+    domain_status = email_domain_status(company.get("host"), email)
+    if domain_status == "cross_unverified":
+        rejects.append(
+            "email domain mismatch unverified / دومين الإيميل "
+            "مختلف عن دومين الموقع وغير متحقق — لا قبول نهائي "
+            "حتى يثبت")
     signal_points = min(50, sum(s["score"] for s in signals))
     score = signal_points
     reasons.append(f"signals {signal_points}/50: "
                    + ", ".join(s["kind"] for s in signals))
-    if email:
+    if email and domain_status == "cross_unverified":
+        score += 5
+        reasons.append("cross-domain email unverified 5/20 "
+                       "(flagged, blocks acceptance)")
+    elif email:
         score += 20
         reasons.append("published general email 20/20")
     if company.get("website"):
@@ -408,13 +453,59 @@ def rasid_prospect(company, signals, email, contacted=()):
     score += 15
     reasons.append("sector/city fit 15/15")
     return {"score": min(100, score), "reasons": reasons,
-            "rejects": rejects,
+            "rejects": rejects, "email_domain_status": domain_status,
             "eligible": not rejects and score >= 50}
 
 
+def signal_opener(signal):
+    """Clean human sentence for the proven signal. The raw
+    evidence snippet NEVER enters the draft body; it stays
+    internal evidence in the report only."""
+    kind = signal["kind"]
+    evidence = signal.get("evidence", "")
+    if kind == "expansion":
+        city = re.search(r"فرع(?:نا)? في ([\u0600-\u06FF ]+?)(?:،|\.|$)",
+                         evidence)
+        if city:
+            return (f"لاحظنا إعلانكم افتتاح فرع في "
+                    f"{city.group(1).strip()}")
+        return "لاحظنا إعلانكم عن توسع وافتتاح فرع جديد"
+    if kind == "hiring_tech":
+        return "لاحظنا أنكم توظفون في المجال التقني"
+    if kind == "export":
+        return "لاحظنا أن منتجاتكم تصل إلى أسواق خارجية"
+    if kind == "online_sales_gap":
+        return "لم نجد في موقعكم طلباً أو حجزاً أونلاين"
+    if kind == "old_site":
+        return "لاحظنا أن موقعكم لم يُحدَّث منذ سنوات"
+    if kind == "insecure_http":
+        return "لاحظنا أن موقعكم يعمل دون تشفير https"
+    return "لاحظنا في موقعكم ما يستحق الانتباه"
+
+
+# Closing per offer: a website draft never carries the security
+# report line, and a security draft never carries site preview.
+OFFER_CLOSINGS = {
+    "security": ("نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي "
+                 "نظام، والتقرير خاص وبالعربية والإنجليزية."),
+    "protection": ("نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي "
+                   "نظام، والتقرير خاص وبالعربية والإنجليزية."),
+    "website": ("نبدأ بنطاق مكتوب، ونعرض عليكم معاينة قبل/بعد "
+                "قبل أي التزام، والدفع عبر Escrow.com، "
+                "وملكية الدومين والمحتوى باسمكم."),
+}
+# Markers ميزان uses to catch a closing from the wrong offer.
+OFFER_CLOSING_MARKERS = {
+    "security": ("إذن صريح", "التقرير خاص"),
+    "protection": ("إذن صريح", "التقرير خاص"),
+    "website": ("معاينة قبل/بعد", "ملكية الدومين"),
+}
+
+
 def saigh_prospect_draft(company, signals):
-    """Short Arabic draft opening with the proven signal. One
-    offer, AI disclosure, simple ask, opt-out line. sent=False."""
+    """Short Arabic draft opening with a clean sentence for the
+    proven signal (never the raw snippet). One offer with its
+    own closing, AI disclosure, simple ask, opt-out. sent=False."""
     top = max(signals, key=lambda s: s["score"])
     name, launch, official, unit = OFFERS_TEXT[top["offer"]]
     price = (f"{launch} {unit} سعر إطلاق لأول خمسة عملاء "
@@ -423,11 +514,9 @@ def saigh_prospect_draft(company, signals):
     body = (
         f"مرحباً فريق {company['name']}،\n\n"
         "نحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف "
-        "بشري، ونكتب لكم لأننا لاحظنا على موقعكم العام: "
-        f"{top['evidence']}.\n\n"
-        f"عرضنا واحد وواضح: {name} بسعر {price}. نبدأ بنطاق "
-        "مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص "
-        "وبالعربية والإنجليزية.\n\n"
+        f"بشري، ونكتب لكم لأننا {signal_opener(top)}.\n\n"
+        f"عرضنا واحد وواضح: {name} بسعر {price}. "
+        f"{OFFER_CLOSINGS[top['offer']]}\n\n"
         "إذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» "
         "ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا "
         "بـ«لا» ولن نتواصل مجدداً.\n\n"
@@ -452,7 +541,33 @@ def mizan_prospect_judge(company, signals, email, draft):
         problems.append("email without published source")
     elif email["email"].split("@")[0] not in GENERAL_MAILBOXES:
         problems.append("personal mailbox — general only")
+    if email and email_domain_status(
+            company.get("host"), email) == "cross_unverified":
+        problems.append(
+            "email domain mismatch unverified — not a confirmed "
+            "company email")
     body = draft.get("body", "")
+    for s in signals or []:
+        evidence = (s.get("evidence") or "").strip()
+        if len(evidence) >= 25 and evidence in body:
+            problems.append("raw evidence snippet pasted into draft")
+            break
+    if "صفحة مفحوصة" in body:
+        problems.append("internal checking language in draft")
+    markers = OFFER_CLOSING_MARKERS.get(draft.get("offer"), ())
+    if markers and not all(m in body for m in markers):
+        problems.append("closing does not match the chosen offer")
+    for other, other_markers in OFFER_CLOSING_MARKERS.items():
+        if other == draft.get("offer"):
+            continue
+        if draft.get("offer") == "website" and \
+                "التقرير خاص" in body:
+            problems.append("security closing inside website draft")
+            break
+        if draft.get("offer") in ("security", "protection") and \
+                "معاينة قبل/بعد" in body:
+            problems.append("website closing inside security draft")
+            break
     if "وكلاء ذكاء اصطناعي" not in body:
         problems.append("missing AI disclosure")
     if "لن نتواصل مجدداً" not in body:
@@ -528,10 +643,12 @@ def run_prospecting(companies, *, root=ROOT, transport=None,
             results.append(row)
             continue
         signals = extract_signals(company, pages)
-        email = published_general_email(pages)
+        email = published_general_email(pages, company.get("host"))
         scored = rasid_prospect(company, signals, email, contacted)
         row.update({"signals": signals, "rasid": scored,
                     "email_published": bool(email),
+                    "email_domain_status": scored[
+                        "email_domain_status"],
                     "email_source": email["source_url"]
                     if email else None})
         if not scored["eligible"] or len(drafts) >= MAX_TARGETED:
@@ -557,6 +674,8 @@ def run_prospecting(companies, *, root=ROOT, transport=None,
         if decision == "accept":
             draft["email"] = email["email"]
             draft["email_source"] = email["source_url"]
+            draft["email_domain_status"] = scored[
+                "email_domain_status"]
             draft["score"] = scored["score"]
             drafts.append(draft)
         else:
@@ -588,7 +707,11 @@ def run_prospecting(companies, *, root=ROOT, transport=None,
         for d in drafts:
             lines.append(f"- {d['company']} ({d['score']}/100) "
                          f"إشارة {d['signal']}، عرض {d['offer']}، "
+                         f"إيميل {d.get('email')} "
+                         f"({d.get('email_domain_status')})، "
                          "sent=False بانتظار موافقة")
+            lines += ["", f"### مسودة {d['company']}", "",
+                      d["body"], ""]
         for r in rejected:
             lines.append(f"- مرفوض {r['name']}: "
                          + "; ".join(r.get("reasons", [])))
