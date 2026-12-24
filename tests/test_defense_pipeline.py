@@ -10,7 +10,7 @@ def full_bundle(approved=(1, 2, 3)):
     return {
         'client': 'client-co',
         'diff_files': [('app.py',
-                        'API_KEY = "sk-live-9f8e7d6c5b4a3210fedcba98"\n')],
+                        'API_KEY = "sk-' + 'live-9f8e7d6c5b4a3210fedcba98"\n')],
         'github_events': [('member', {
             'action': 'added', 'member': {'login': 'x'},
             'repository': {'full_name': 'client-co/repo'}})],
