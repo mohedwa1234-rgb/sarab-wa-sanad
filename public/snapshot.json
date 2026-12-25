@@ -2,9 +2,9 @@
   "checked": {
     "Algora": "2026-12-21T23:00:41+00:00",
     "Devpost": "2026-12-21T23:00:41+00:00",
-    "Grants.gov": "2026-12-24T16:30:04+00:00",
+    "Grants.gov": "2026-12-25T02:35:16+00:00",
     "Grants.gov RSS": "2026-12-21T23:00:41+00:00",
-    "Remotive": "2026-12-24T16:30:04+00:00"
+    "Remotive": "2026-12-25T02:35:16+00:00"
   },
   "episodes": [
     {
@@ -511,6 +511,23 @@
       "id": "2026-12-24T21",
       "new": 0,
       "sources": {}
+    },
+    {
+      "day": "2026-12-25",
+      "id": "2026-12-25T02",
+      "new": 0,
+      "sources": {
+        "Grants.gov": {
+          "examined": 25,
+          "qualified": 2,
+          "status": "ok"
+        },
+        "Remotive": {
+          "examined": 12,
+          "qualified": 1,
+          "status": "ok"
+        }
+      }
     }
   ],
   "runs": [
@@ -573,15 +590,15 @@
     }
   ],
   "seen": {
-    "2d4e5b3264d237a5a1384e055e891f8eb79161e285bf8ef117d33e9ed3ea071d": "2026-12-24",
+    "2d4e5b3264d237a5a1384e055e891f8eb79161e285bf8ef117d33e9ed3ea071d": "2026-12-25",
     "301fb37117d5825cf7315712e433689d5bf1825bac2c0827dbc0578c39760f00": "2026-12-22",
-    "33dd81d608641a6732a2b68eba6878d39d8b5ec54d3c263b18894eb782d04c2f": "2026-12-24",
+    "33dd81d608641a6732a2b68eba6878d39d8b5ec54d3c263b18894eb782d04c2f": "2026-12-25",
     "3bfe1fadc9fdb2068e03274a02f69e682837bd865f426fdb5d733f137b936dc7": "2026-12-22",
     "40dc9066b27d68392ee3e4ca66156c40bf721a57caae469990c740429356530e": "2026-12-22",
     "66edc59b359aa1183953d7490f5fe1cc78c6af6e8e5124d9762af54b8c29340a": "2026-12-22",
     "7bf233dadd6c02c3e738e8e3af67e0ca802105107823ff07a17b2acb3f278790": "2026-12-22",
     "9d9e35f4dede5fccf34445edb4729def92ebd4d41bd0b59e990476527e1f3ae0": "2026-12-21",
-    "9edd1655375a8e6c392f0b73f48882611520f4e18a9e4dc8df675457c4eb566b": "2026-12-24",
+    "9edd1655375a8e6c392f0b73f48882611520f4e18a9e4dc8df675457c4eb566b": "2026-12-25",
     "b20b8891c17ea0d3b42cdd39f21b17866eb96f1e99ab3dc5cf346fc93caffa3a": "2026-12-22",
     "dc8d19f0f83559a380d3c34524b56feda0c1930d7a866c9f548876710688aa0c": "2026-12-22",
     "fb6be0ee02777f466cd40a93d94b47d6dc84016f63280f1181ab2d72f34367ad": "2026-12-22"
@@ -589,12 +606,12 @@
   "start": "2026-12-20",
   "total": 5,
   "totals": {
-    "examined": 603,
+    "examined": 640,
     "new": 12,
-    "pulses": 20,
-    "qualified": 106,
-    "sweeps": 36
+    "pulses": 21,
+    "qualified": 109,
+    "sweeps": 38
   },
-  "updated": "2026-12-24T21:59:17+00:00",
+  "updated": "2026-12-25T02:35:16+00:00",
   "version": 1
 }
