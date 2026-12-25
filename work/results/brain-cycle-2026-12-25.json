@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T02:44:30.182213+00:00",
+  "at": "2026-12-25T10:09:04.192237+00:00",
   "integrity_ok": true,
   "advisors": {
     "groq_teacher": "selected",
@@ -7,6 +7,209 @@
     "fallback": "deterministic rules (knowledge.py)"
   },
   "processed": [
+    {
+      "id": "github-31-7c6e04",
+      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
+      "source": "github-radar",
+      "rasid": {
+        "score": 20,
+        "checks": {
+          "paid": false,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: no (0/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 0.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 5,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
+    {
+      "id": "github-6972-afe760",
+      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
+      "source": "github-radar",
+      "rasid": {
+        "score": 20,
+        "checks": {
+          "paid": false,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: no (0/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 0.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 5,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
+    {
+      "id": "github-6971-464c9a",
+      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
+      "source": "github-radar",
+      "rasid": {
+        "score": 20,
+        "checks": {
+          "paid": false,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: no (0/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 0.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 5,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
+    {
+      "id": "github-4556-2978b1",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob",
+      "source": "github-radar",
+      "rasid": {
+        "score": 45,
+        "checks": {
+          "paid": true,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: yes (25/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 50.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 50.0,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
+    {
+      "id": "github-4557-180f3a",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+      "source": "github-radar",
+      "rasid": {
+        "score": 45,
+        "checks": {
+          "paid": true,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: yes (25/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 50.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 50.0,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
     {
       "id": "github-117-1dee6d",
       "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
@@ -86,295 +289,13 @@
         "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
       },
       "delivery": null
-    },
-    {
-      "id": "github-20-abf7b4",
-      "title": "Make each Python Tutor link say which day it is",
-      "source": "github-radar",
-      "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-16-e266e1",
-      "title": "Add \"tuple\" to the glossary",
-      "source": "github-radar",
-      "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-4540-849a0d",
-      "title": "[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g",
-      "source": "github-radar",
-      "rasid": {
-        "score": 55,
-        "checks": {
-          "paid": true,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": true,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: yes (25/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: yes (10/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت"
-        ],
-        "amount": 250.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 250.0,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-23-200cae",
-      "title": "[Bounty] Detect outdated examples after a release - Docs Drift",
-      "source": "github-radar",
-      "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-111-5f3ce4",
-      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "source": "github-radar",
-      "rasid": {
-        "score": 90,
-        "checks": {
-          "paid": true,
-          "agent_allowed": true,
-          "payout_route": true,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: yes (25/25)",
-          "agent_allowed: yes (25/25)",
-          "payout_route: yes (20/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 25.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 25.0,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-12-fe86e9",
-      "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
-      "source": "github-radar",
-      "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-4500-ecccc8",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
-      "source": "github-radar",
-      "rasid": {
-        "score": 45,
-        "checks": {
-          "paid": true,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: yes (25/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 50.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 50.0,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
     }
   ],
   "autonomous_prospecting": {
-    "ran": true,
-    "reason": "strong drafts low (2<5)",
+    "ran": false,
+    "reason": "not due (age 0d, strong 0)",
     "sent": 0,
-    "strong": 0,
-    "brief": "من 30 مسودة بقي 0 قوية فعلاً، 6 ضعيفة، وسقط 0 بالناقد الشرس؛ أُرسل 0.\n- http لحاله سبب ضعيف: تفعيل https كبسة مجانية ما بتبرر 150 بالشهر\n- غياب طلب أونلاين ما بيقنع شركة ذخائر/عقارية/أدوية/استثمار\n- القوي: توظيف تقني، توسع، أو بيع للجمهور بلا طلب\nالترشيح: اعرض القوية على محمد أولاً، والضعيفة ما تنبعت قبل سبب أقوى"
+    "strong": 0
   },
   "prospecting": {
     "checked": 16,
@@ -383,18 +304,16 @@
     "sent": 1
   },
   "autonomous_job_hunt": {
-    "ran": true,
-    "reason": "يومي: مر يوم على آخر صيد",
+    "ran": false,
+    "reason": "انصاد اليوم أصلاً",
     "submitted": 0,
-    "accepted": 54,
-    "new_accepted": 0,
-    "brief": null
+    "accepted": 54
   },
-  "quality_brief": "دورة الدماغ: 0 مقبولة، 9 مرفوضة، أُرسل 0.\n- الصيد الذاتي: strong drafts low (2<5)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
+  "quality_brief": "دورة الدماغ: 0 مقبولة، 7 مرفوضة، أُرسل 0.\n- الصيد الذاتي: not due (age 0d, strong 0)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
   "summary": {
-    "intake": 9,
+    "intake": 7,
     "accepted": 0,
-    "rejected": 9,
+    "rejected": 7,
     "returned": 0
   }
 }
