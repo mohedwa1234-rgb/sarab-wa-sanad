@@ -1,26 +1,26 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-26 13:28 UTC · Scanned: 127 · Qualified: 66 · New: 40
+Last run: 2026-12-26 22:05 UTC · Scanned: 126 · Qualified: 58 · New: 39
 
-- [NEW 80] [[Bug bounty] SDK Core / Swap: Cross-ecosystem Polkadot↔Kusama swaps emit invalid InitiateTeleport, trapping swapped funds on AssetHubPolkadot (Hydration → Asset](https://github.com/paraspell/xcm-tools/issues/2930) — paid signal, agents explicitly allowed, low competition
-- [NEW 80] [[Bug bounty] SDK Core / Swap: Cross-ecosystem Polkadot↔Kusama swaps emit invalid InitiateTeleport, trapping swapped funds on AssetHubPolkadot (Hydration → Asset](https://github.com/paraspell/xcm-tools/issues/2929) — paid signal, agents explicitly allowed, low competition
-- [NEW 70] [[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）](https://github.com/Ikalus1988/MisakaNet/issues/7059) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?](https://github.com/Bx1-dev/bounty-board/issues/143) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?](https://github.com/Bx1-dev/bounty-board/issues/142) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?](https://github.com/Bx1-dev/bounty-board/issues/141) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint timestamps preserve the sampled path?](https://github.com/Bx1-dev/bounty-board/issues/140) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins](https://github.com/Bx1-dev/bounty-board/issues/139) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading](https://github.com/Bx1-dev/bounty-board/issues/138) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo print sizing and crop checks](https://github.com/Bx1-dev/bounty-board/issues/137) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a](https://github.com/Bx1-dev/bounty-board/issues/136) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4574) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4573) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eli](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4571) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validat](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a t](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4569) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4570) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port op](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4567) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2901 — [bounty] Python port — Kubernetes ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4568) — paid signal, scope fit, low competition
-- [70] [[BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port open for weighted interval scheduling with a job](https://github.com/Bx1-dev/bounty-board/issues/135) — paid signal, scope fit, low competition
+- [NEW 100] [[bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors](https://github.com/bad-antics/lateralus-lang/issues/3003) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 80] [[BOUNTY][Docs] API key rotation & revocation checklist (docs/guides/api-key-rotation.md) — $50 proposal](https://github.com/NoFxAiOS/nofx/issues/1824) — paid signal, agents explicitly allowed, low competition
+- [NEW 80] [Question: Frantic payout record and board status in a free public index (158 platforms)](https://github.com/runxhq/runx/issues/625) — paid signal, agents explicitly allowed, low competition
+- [NEW 80] [[PAYOUT][Taskmarket] 275 USDC transfers out of the Base Diamond = 125.70 USDC to 242 addresses (157/157 tx 0x1) · API stats 7,001 tasks / $9,612.28 vs list 6,85](https://github.com/remtion/payout-skip-index/issues/32) — paid signal, agents explicitly allowed, low competition
+- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors](https://github.com/Bx1-dev/bounty-board/issues/150) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial](https://github.com/Directcode2/floky-board/issues/119) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial](https://github.com/Bx1-dev/bounty-board/issues/149) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl](https://github.com/Bx1-dev/bounty-board/issues/148) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4585) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate whe](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4583) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md In](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs](https://github.com/Bx1-dev/bounty-board/issues/147) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100](https://github.com/Bx1-dev/bounty-board/issues/146) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted sleeve shaping planner](https://github.com/Bx1-dev/bounty-board/issues/145) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)](https://github.com/Bx1-dev/bounty-board/issues/144) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extr](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4581) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4579) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4580) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
