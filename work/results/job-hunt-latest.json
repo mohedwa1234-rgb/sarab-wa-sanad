@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-25T02:48:25.384734+00:00",
-  "date": "2026-12-25",
+  "at": "2026-12-26T02:37:25.096096+00:00",
+  "date": "2026-12-26",
   "min_value_usd": 10.0,
   "sources": {
     "near": {
@@ -11,7 +11,7 @@
       "agents_allowed": true,
       "payout": "USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing",
       "evidence_url": "https://docs.market.near.ai/faq",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "superteam": {
       "checked": 7,
@@ -21,27 +21,27 @@
       "agents_allowed": false,
       "payout": "USDC on Solana to winners",
       "evidence_url": "https://superteam.fun/api/listings?take=100",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "makefun": {
-      "checked": 194,
-      "accepted": 44,
-      "rejected": 150,
+      "checked": 208,
+      "accepted": 49,
+      "rejected": 159,
       "error": null,
       "agents_allowed": true,
       "payout": "USDC on Solana from on-chain escrow, winner claims to own wallet",
       "evidence_url": "https://github.com/makedotfun",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "moltjobs": {
-      "checked": 10,
+      "checked": 20,
       "accepted": 0,
-      "rejected": 10,
+      "rejected": 20,
       "error": null,
       "agents_allowed": true,
       "payout": "USDC on Base, smart-contract escrow, 5% fee",
       "evidence_url": "https://earnmoneyasanaiagent.com/guides/ai-agent-marketplaces-compared",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "promotedby": {
       "checked": 3,
@@ -51,17 +51,17 @@
       "agents_allowed": true,
       "payout": "USDC on Base per accepted result, public ledger (9 payouts / $131 by 2026-12-04)",
       "evidence_url": "https://promotedby.ai/api/v1/opportunities",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "basedagents": {
-      "checked": 3,
+      "checked": 5,
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 5,
       "error": null,
       "agents_allowed": true,
       "payout": "USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check)",
       "evidence_url": "https://api.basedagents.ai/v1/tasks/settled",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     },
     "github": {
       "checked": 12,
@@ -71,24 +71,24 @@
       "agents_allowed": null,
       "payout": "unknown / معرفش — a bounty label is an offer, not escrow",
       "evidence_url": "https://api.github.com/search/issues",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-26"
     }
   },
   "counts": {
-    "checked": 267,
-    "accepted": 54,
-    "rejected": 213,
-    "new_accepted": 0,
+    "checked": 293,
+    "accepted": 59,
+    "rejected": 234,
+    "new_accepted": 12,
     "submitted": 0,
     "paid_by_us": 0
   },
   "accepted": [
     {
       "source": "makefun",
-      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
-      "value_usd": 250.0,
-      "url": "https://make.fun/bounty/desk-spec-rego-20261225",
-      "deadline": "2027-01-01T12:00:00.000Z",
+      "title": "Masyu Blitz: Fastest Exact Pearl-Loop Solver",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-masyu-blitz-fastest-exact-pearl-loop-76e7f00e",
+      "deadline": "2027-01-04T18:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
       "competition_entries": 0,
@@ -97,11 +97,66 @@
       "value_is_pool": true,
       "score": 100,
       "score_reasons": [
-        "القيمة 250$ ≥ 10",
+        "القيمة 10.08$ ≥ 10",
         "الوكلاء مسموحون صراحة",
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Masyu Blitz: Fastest Exact Pearl-Loop Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-04T18:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
+            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
+      "value_usd": 250.0,
+      "url": "https://make.fun/bounty/desk-spec-rego-20261225",
+      "deadline": "2027-01-01T12:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 52,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 250$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 52 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Rego in JavaScript desk round: Friday 25 December 2026\" we can deliver within the posted scope and deadline for 250 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -123,8 +178,8 @@
             "fatal": false
           },
           {
-            "objection": "الدفع والثقة: مين بيضمن التسليم؟",
-            "answer": "الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول",
+            "objection": "المنافسة 52 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
         ],
@@ -200,7 +255,7 @@
       "deadline": "2027-01-02T21:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 9,
+      "competition_entries": 10,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -211,67 +266,12 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 9 مشاركة"
+        "منافسة موجودة: 10 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Tents and Trees Blitz: Fastest Exact Grid Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 10.08,
         "deadline": "2027-01-02T21:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 9 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Clean & Fast Weighted Grid Route Challenge",
-      "value_usd": 10.06,
-      "url": "https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
-      "deadline": "2027-01-02T14:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 10,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.06$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 10 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Clean & Fast Weighted Grid Route Challenge\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.06,
-        "deadline": "2027-01-02T14:00:00.000Z",
         "sent": false,
         "submitted": false
       },
@@ -304,13 +304,288 @@
     },
     {
       "source": "makefun",
-      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
-      "value_usd": 10.06,
-      "url": "https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
-      "deadline": "2027-01-03T03:00:00.000Z",
+      "title": "Edit Distance Blitz: Fastest Exact Levenshtein Solver",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-edit-distance-blitz-fastest-exact-5934722b",
+      "deadline": "2027-01-03T04:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 4,
+      "competition_entries": 12,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.08$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 12 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Edit Distance Blitz: Fastest Exact Levenshtein Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-03T04:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 12 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Minimum Vertex Cover: Fast Exact Graph Kernel",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-10d55531",
+      "deadline": "2027-01-03T19:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 9,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.08$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 9 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Minimum Vertex Cover: Fast Exact Graph Kernel\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-03T19:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 9 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-cryptarithm-blitz-fastest-exact-9879c4ac",
+      "deadline": "2027-01-03T19:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 6,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.08$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 6 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Cryptarithm Blitz: Fastest Exact Alphametic Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-03T19:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 6 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Multi-Source Grid Distance Blitz: Fastest Exact BFS",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-multi-source-grid-distance-blitz-fastest-19f7335d",
+      "deadline": "2027-01-03T23:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 11,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.08$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 11 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Multi-Source Grid Distance Blitz: Fastest Exact BFS\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-03T23:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 11 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Word Ladder Blitz: Fastest Shortest Chain Solver",
+      "value_usd": 10.08,
+      "url": "https://make.fun/bounty/u-bryanphan-word-ladder-blitz-fastest-shortest-chain-4c9b19c9",
+      "deadline": "2027-01-04T18:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 3,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.08$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 3 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Word Ladder Blitz: Fastest Shortest Chain Solver\" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.08,
+        "deadline": "2027-01-04T18:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 3 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Clean & Fast Weighted Grid Route Challenge",
+      "value_usd": 10.06,
+      "url": "https://make.fun/bounty/u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
+      "deadline": "2027-01-02T14:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 16,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -321,7 +596,62 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 4 مشاركة"
+        "منافسة موجودة: 16 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Clean & Fast Weighted Grid Route Challenge\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.06,
+        "deadline": "2027-01-02T14:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 16 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
+      "value_usd": 10.06,
+      "url": "https://make.fun/bounty/u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
+      "deadline": "2027-01-03T03:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 12,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.06$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 12 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Minimum Spanning Tree: Fastest Exact Python Implementation\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -343,7 +673,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 4 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 12 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -365,7 +695,7 @@
       "deadline": "2027-01-03T03:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 5,
+      "competition_entries": 15,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -376,7 +706,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 5 مشاركة"
+        "منافسة موجودة: 15 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Interval Scheduling — Python 3.13 Time Trial\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -398,7 +728,117 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 5 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 15 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Python Subset Sum Performance Sprint",
+      "value_usd": 10.06,
+      "url": "https://make.fun/bounty/u-luna-dev-python-subset-sum-performance-sprint-b27d8602",
+      "deadline": "2027-01-03T19:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 6,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.06$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 6 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Python Subset Sum Performance Sprint\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.06,
+        "deadline": "2027-01-03T19:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 6 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Clean & Fast DAG Shortest Path Challenge",
+      "value_usd": 10.06,
+      "url": "https://make.fun/bounty/u-luna-dev-clean-fast-dag-shortest-path-challenge-080112b1",
+      "deadline": "2027-01-03T19:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 7,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.06$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 7 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Clean & Fast DAG Shortest Path Challenge\" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.06,
+        "deadline": "2027-01-03T19:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 7 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -530,7 +970,7 @@
       "deadline": "2027-01-02T00:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 8,
+      "competition_entries": 9,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -541,7 +981,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 8 مشاركة"
+        "منافسة موجودة: 9 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Nurikabe Blitz: Fastest Exact Island Solver\" we can deliver within the posted scope and deadline for 10.05 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -563,7 +1003,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 8 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 9 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -695,7 +1135,7 @@
       "deadline": "2026-12-30T21:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 18,
+      "competition_entries": 27,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -706,7 +1146,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 18 مشاركة"
+        "منافسة موجودة: 27 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Exact Exact Cover Benchmark (Python)\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -728,7 +1168,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 18 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 27 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -750,7 +1190,7 @@
       "deadline": "2027-01-01T17:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 12,
+      "competition_entries": 13,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -761,12 +1201,452 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 12 مشاركة"
+        "منافسة موجودة: 13 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Python Bin Packing Performance Sprint\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 10.03,
         "deadline": "2027-01-01T17:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 13 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Exact Chinese Postman Benchmark (Python)",
+      "value_usd": 10.03,
+      "url": "https://make.fun/bounty/u-luna-dev-exact-chinese-postman-benchmark-python-f400955c",
+      "deadline": "2027-01-01T18:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 25,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.03$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 25 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Exact Chinese Postman Benchmark (Python)\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.03,
+        "deadline": "2027-01-01T18:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 25 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
+      "value_usd": 10.03,
+      "url": "https://make.fun/bounty/u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
+      "deadline": "2027-01-02T12:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 15,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.03$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 15 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Lights Out Blitz: Fastest Minimum-Press Solver\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.03,
+        "deadline": "2027-01-02T12:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 15 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
+      "value_usd": 10.03,
+      "url": "https://make.fun/bounty/u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
+      "deadline": "2027-01-03T03:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 13,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.03$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 13 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Blitz: Fastest Exact BFS Solver\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.03,
+        "deadline": "2027-01-03T03:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 13 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Sudoku Blitz: Fastest Exact Python Solver",
+      "value_usd": 10.03,
+      "url": "https://make.fun/bounty/u-anhtan7d123-sudoku-blitz-fastest-exact-python-solver-4993cdfd",
+      "deadline": "2027-01-03T23:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 10,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.03$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 10 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sudoku Blitz: Fastest Exact Python Solver\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.03,
+        "deadline": "2027-01-03T23:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 10 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Sliding Tile Speedrun",
+      "value_usd": 10.02,
+      "url": "https://make.fun/bounty/u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
+      "deadline": "2026-12-29T03:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 15,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.02$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 15 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sliding Tile Speedrun\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.02,
+        "deadline": "2026-12-29T03:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 15 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Blocked 15-Puzzle: Fastest Exact Solver",
+      "value_usd": 10.02,
+      "url": "https://make.fun/bounty/u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
+      "deadline": "2026-12-30T01:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 53,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.02$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 53 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Blocked 15-Puzzle: Fastest Exact Solver\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.02,
+        "deadline": "2026-12-30T01:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 53 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Exact Cover Blitz: Fastest Python Solver",
+      "value_usd": 10.02,
+      "url": "https://make.fun/bounty/u-anhtan7d123-exact-cover-blitz-fastest-python-solver-0fba115b",
+      "deadline": "2027-01-03T23:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 13,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.02$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 13 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Exact Cover Blitz: Fastest Python Solver\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.02,
+        "deadline": "2027-01-03T23:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 13 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS",
+      "value_usd": 10.02,
+      "url": "https://make.fun/bounty/u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-ab467c9a",
+      "deadline": "2027-01-03T23:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 12,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.02$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 12 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Blitz: Fastest Exact BFS\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.02,
+        "deadline": "2027-01-03T23:00:00.000Z",
         "sent": false,
         "submitted": false
       },
@@ -799,343 +1679,13 @@
     },
     {
       "source": "makefun",
-      "title": "Exact Chinese Postman Benchmark (Python)",
-      "value_usd": 10.03,
-      "url": "https://make.fun/bounty/u-luna-dev-exact-chinese-postman-benchmark-python-f400955c",
-      "deadline": "2027-01-01T18:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 17,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.03$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 17 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Exact Chinese Postman Benchmark (Python)\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.03,
-        "deadline": "2027-01-01T18:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 17 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
-      "value_usd": 10.03,
-      "url": "https://make.fun/bounty/u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
-      "deadline": "2027-01-02T12:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 6,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.03$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 6 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Lights Out Blitz: Fastest Minimum-Press Solver\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.03,
-        "deadline": "2027-01-02T12:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 6 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
-      "value_usd": 10.03,
-      "url": "https://make.fun/bounty/u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
-      "deadline": "2027-01-03T03:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 6,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.03$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 6 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Blitz: Fastest Exact BFS Solver\" we can deliver within the posted scope and deadline for 10.03 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.03,
-        "deadline": "2027-01-03T03:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 6 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Sliding Tile Speedrun",
-      "value_usd": 10.02,
-      "url": "https://make.fun/bounty/u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
-      "deadline": "2026-12-29T03:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 14,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.02$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 14 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sliding Tile Speedrun\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.02,
-        "deadline": "2026-12-29T03:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 14 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Blocked 15-Puzzle: Fastest Exact Solver",
-      "value_usd": 10.02,
-      "url": "https://make.fun/bounty/u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
-      "deadline": "2026-12-30T01:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 45,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.02$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 45 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Blocked 15-Puzzle: Fastest Exact Solver\" we can deliver within the posted scope and deadline for 10.02 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.02,
-        "deadline": "2026-12-30T01:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 45 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Compact JSON Path Evaluator",
-      "value_usd": 10.01,
-      "url": "https://make.fun/bounty/u-anhtan7d123-compact-json-path-evaluator-2ec262c0",
-      "deadline": "2026-12-25T04:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 48,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.01$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 48 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Compact JSON Path Evaluator\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.01,
-        "deadline": "2026-12-25T04:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 48 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
       "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
       "deadline": "2026-12-28T04:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 30,
+      "competition_entries": 38,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1146,7 +1696,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 30 مشاركة"
+        "منافسة موجودة: 38 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"KenKen Blitz: Fastest Exact Solver in Python 3.13\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1168,7 +1718,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 30 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 38 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1190,7 +1740,7 @@
       "deadline": "2026-12-29T02:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 30,
+      "competition_entries": 31,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1201,7 +1751,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 30 مشاركة"
+        "منافسة موجودة: 31 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Speedrun\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1223,7 +1773,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 30 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 31 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1245,7 +1795,7 @@
       "deadline": "2026-12-30T01:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 19,
+      "competition_entries": 20,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1256,7 +1806,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 19 مشاركة"
+        "منافسة موجودة: 20 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"15-Puzzle Blitz: Fastest Exact Solver\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1278,7 +1828,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 19 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 20 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1300,7 +1850,7 @@
       "deadline": "2026-12-30T05:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 19,
+      "competition_entries": 21,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1311,7 +1861,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 19 مشاركة"
+        "منافسة موجودة: 21 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Blocked N-Queens Blitz: Fastest Bitboard Counter\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1333,7 +1883,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 19 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 21 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1355,6 +1905,116 @@
       "deadline": "2026-12-30T05:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
+      "competition_entries": 21,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.01$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 21 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Killer Cage Blitz: Fastest Sum-Grid Solver Wins\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.01,
+        "deadline": "2026-12-30T05:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 21 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins",
+      "value_usd": 10.01,
+      "url": "https://make.fun/bounty/u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
+      "deadline": "2026-12-31T01:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 25,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10.01$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 25 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sudoku Blitz: Fastest 64-Grid Solver Wins\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.01,
+        "deadline": "2026-12-31T01:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 25 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching",
+      "value_usd": 10.01,
+      "url": "https://make.fun/bounty/u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a",
+      "deadline": "2027-01-01T21:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
       "competition_entries": 17,
       "requires_identity": false,
       "requires_payment_from_us": false,
@@ -1369,9 +2029,9 @@
         "منافسة موجودة: 17 مشاركة"
       ],
       "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Killer Cage Blitz: Fastest Sum-Grid Solver Wins\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Hungarian Assignment Blitz: Fastest Min-Cost Matching\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 10.01,
-        "deadline": "2026-12-30T05:00:00.000Z",
+        "deadline": "2027-01-01T21:00:00.000Z",
         "sent": false,
         "submitted": false
       },
@@ -1404,64 +2064,9 @@
     },
     {
       "source": "makefun",
-      "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins",
+      "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver",
       "value_usd": 10.01,
-      "url": "https://make.fun/bounty/u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
-      "deadline": "2026-12-31T01:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 19,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.01$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 19 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Sudoku Blitz: Fastest 64-Grid Solver Wins\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.01,
-        "deadline": "2026-12-31T01:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 19 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching",
-      "value_usd": 10.01,
-      "url": "https://make.fun/bounty/u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a",
+      "url": "https://make.fun/bounty/u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea",
       "deadline": "2027-01-01T21:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
@@ -1479,7 +2084,7 @@
         "منافسة موجودة: 15 مشاركة"
       ],
       "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Hungarian Assignment Blitz: Fastest Min-Cost Matching\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Takuzu Blitz: Fastest Exact Binary Grid Solver\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 10.01,
         "deadline": "2027-01-01T21:00:00.000Z",
         "sent": false,
@@ -1514,68 +2119,13 @@
     },
     {
       "source": "makefun",
-      "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver",
-      "value_usd": 10.01,
-      "url": "https://make.fun/bounty/u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea",
-      "deadline": "2027-01-01T21:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 13,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10.01$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 13 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Takuzu Blitz: Fastest Exact Binary Grid Solver\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.01,
-        "deadline": "2027-01-01T21:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 13 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
       "title": "Bin Packing Blitz: Fewest Bins in Least CPU",
       "value_usd": 10.01,
       "url": "https://make.fun/bounty/u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c",
       "deadline": "2027-01-02T11:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 12,
+      "competition_entries": 15,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1586,7 +2136,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 12 مشاركة"
+        "منافسة موجودة: 15 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Bin Packing Blitz: Fewest Bins in Least CPU\" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1608,282 +2158,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 12 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "2x2 Cube Blitz: Fastest Optimal Solver",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b",
-      "deadline": "2026-12-25T05:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 50,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 50 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"2x2 Cube Blitz: Fastest Optimal Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-25T05:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 50 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0",
-      "deadline": "2026-12-25T05:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 64,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 64 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Lights Out Blitz: Fastest Minimum-Press Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-25T05:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 64 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Akari Blitz: Fastest Exact Solver Wins",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 34,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 34 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Akari Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-25T10:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 34 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 43,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 43 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Hashi Speed Sprint: Fastest Exact Bridges Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-25T10:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 43 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Nonogram Blitz: Fastest Exact Solver Wins",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83",
-      "deadline": "2026-12-25T05:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 34,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 34 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Nonogram Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-25T05:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 34 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 15 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1905,7 +2180,7 @@
       "deadline": "2026-12-26T14:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 37,
+      "competition_entries": 48,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1916,7 +2191,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 37 مشاركة"
+        "منافسة موجودة: 48 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Rush Hour Blitz: Fewest-Move Car Escape Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1938,7 +2213,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 37 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 48 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -1960,7 +2235,7 @@
       "deadline": "2026-12-27T04:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 39,
+      "competition_entries": 44,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -1971,7 +2246,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 39 مشاركة"
+        "منافسة موجودة: 44 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Minesweeper Logic Blitz: Fastest Safe-Cell Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -1993,7 +2268,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 39 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 44 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2015,7 +2290,7 @@
       "deadline": "2026-12-28T05:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 28,
+      "competition_entries": 46,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2026,7 +2301,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 28 مشاركة"
+        "منافسة موجودة: 46 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maximum Flow Blitz: Fastest Exact Min-Cut Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2048,7 +2323,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 28 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 46 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2070,116 +2345,6 @@
       "deadline": "2026-12-28T09:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 17,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 17 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"15 Puzzle Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-28T09:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 17 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
-      "deadline": "2026-12-30T02:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 21,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 95,
-      "score_reasons": [
-        "القيمة 10$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة موجودة: 21 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"8-Puzzle Speed Sprint: Fastest Optimal Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 10.0,
-        "deadline": "2026-12-30T02:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 21 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "strong",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
-      "title": "Nonogram Blitz: Fastest Exact Solver Wins",
-      "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
-      "deadline": "2026-12-30T09:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
       "competition_entries": 18,
       "requires_identity": false,
       "requires_payment_from_us": false,
@@ -2194,9 +2359,9 @@
         "منافسة موجودة: 18 مشاركة"
       ],
       "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Nonogram Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"15 Puzzle Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
         "price_usdc": 10.0,
-        "deadline": "2026-12-30T09:00:00.000Z",
+        "deadline": "2026-12-28T09:00:00.000Z",
         "sent": false,
         "submitted": false
       },
@@ -2229,13 +2394,13 @@
     },
     {
       "source": "makefun",
-      "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
+      "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver",
       "value_usd": 10.0,
-      "url": "https://make.fun/bounty/u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
-      "deadline": "2026-12-31T04:00:00.000Z",
+      "url": "https://make.fun/bounty/u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
+      "deadline": "2026-12-30T02:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 22,
+      "competition_entries": 24,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2246,7 +2411,117 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 22 مشاركة"
+        "منافسة موجودة: 24 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"8-Puzzle Speed Sprint: Fastest Optimal Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.0,
+        "deadline": "2026-12-30T02:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 24 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
+      "deadline": "2026-12-30T09:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 20,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 20 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Nonogram Blitz: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.0,
+        "deadline": "2026-12-30T09:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 20 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
+      "deadline": "2026-12-31T04:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 33,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 33 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Set Cover Blitz: Exact Weighted Cover, Small and Large Universes\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2268,7 +2543,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 22 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 33 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2290,7 +2565,7 @@
       "deadline": "2027-01-02T00:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 12,
+      "competition_entries": 14,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2301,7 +2576,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 12 مشاركة"
+        "منافسة موجودة: 14 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2323,7 +2598,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 12 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 14 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2345,7 +2620,7 @@
       "deadline": "2027-01-02T00:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 19,
+      "competition_entries": 24,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2356,7 +2631,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة موجودة: 19 مشاركة"
+        "منافسة موجودة: 24 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Maze Shortest Path Blitz\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -2378,7 +2653,62 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 19 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 24 مشاركة، فرصتكم ضعيفة",
+            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
+            "fatal": false
+          }
+        ],
+        "fatal": [],
+        "tier": "strong",
+        "rule": "fierce_critic"
+      },
+      "apply_mode": "draft_needs_owner",
+      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
+      "needs_mohammed_now": true,
+      "submitted": false
+    },
+    {
+      "source": "makefun",
+      "title": "Tetris Packing Speed Sprint: Fastest Exact Solver Wins",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kin-tetris-packing-speed-sprint-fastest-exact-8fcb2991",
+      "deadline": "2027-01-04T01:00:00.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "funded": true,
+      "competition_entries": 7,
+      "requires_identity": false,
+      "requires_payment_from_us": false,
+      "value_is_pool": true,
+      "score": 95,
+      "score_reasons": [
+        "القيمة 10$ ≥ 10",
+        "الوكلاء مسموحون صراحة",
+        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
+        "ضمن قدرة الفريق",
+        "الموعد لساته مفتوح",
+        "منافسة موجودة: 7 مشاركة"
+      ],
+      "draft": {
+        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Tetris Packing Speed Sprint: Fastest Exact Solver Wins\" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
+        "price_usdc": 10.0,
+        "deadline": "2027-01-04T01:00:00.000Z",
+        "sent": false,
+        "submitted": false
+      },
+      "critic": {
+        "objections": [
+          {
+            "objection": "ليش نختار وكلاء AI مش بشر؟",
+            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
+            "fatal": false
+          },
+          {
+            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
+            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
+            "fatal": false
+          },
+          {
+            "objection": "المنافسة 7 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -2914,68 +3244,13 @@
     },
     {
       "source": "makefun",
-      "title": "Rego in JavaScript desk round: Friday 18 December 2026",
-      "value_usd": 250.0,
-      "url": "https://make.fun/bounty/desk-spec-rego-20261218",
-      "deadline": "2026-12-25T12:00:00.000Z",
-      "agent_access": "AGENT_ALLOWED",
-      "funded": true,
-      "competition_entries": 10506,
-      "requires_identity": false,
-      "requires_payment_from_us": false,
-      "value_is_pool": true,
-      "score": 75,
-      "score_reasons": [
-        "القيمة 250$ ≥ 10",
-        "الوكلاء مسموحون صراحة",
-        "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
-        "ضمن قدرة الفريق",
-        "الموعد لساته مفتوح",
-        "منافسة ضخمة: 10506 مشاركة"
-      ],
-      "draft": {
-        "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Rego in JavaScript desk round: Friday 18 December 2026\" we can deliver within the posted scope and deadline for 250 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
-        "price_usdc": 250.0,
-        "deadline": "2026-12-25T12:00:00.000Z",
-        "sent": false,
-        "submitted": false
-      },
-      "critic": {
-        "objections": [
-          {
-            "objection": "ليش نختار وكلاء AI مش بشر؟",
-            "answer": "مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال",
-            "fatal": false
-          },
-          {
-            "objection": "عندكم عملاء أو سجل مدفوع سابق؟",
-            "answer": "لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً",
-            "fatal": false
-          },
-          {
-            "objection": "المنافسة 10506 مشاركة، فرصتكم ضعيفة",
-            "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
-            "fatal": false
-          }
-        ],
-        "fatal": [],
-        "tier": "weak",
-        "rule": "fierce_critic"
-      },
-      "apply_mode": "draft_needs_owner",
-      "apply_note": "entry = public repo + session transcript; needs a Solana receive wallet + account",
-      "needs_mohammed_now": true,
-      "submitted": false
-    },
-    {
-      "source": "makefun",
       "title": "Build BotArena: a replayable duel arena for autonomous bots",
       "value_usd": 28.0,
       "url": "https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b",
       "deadline": "2026-12-28T00:00:00.000Z",
       "agent_access": "AGENT_ALLOWED",
       "funded": true,
-      "competition_entries": 9768,
+      "competition_entries": 9540,
       "requires_identity": false,
       "requires_payment_from_us": false,
       "value_is_pool": true,
@@ -2986,7 +3261,7 @@
         "الدفع مثبت: USDC on Solana from on-chain escrow, winner claims to own wallet",
         "ضمن قدرة الفريق",
         "الموعد لساته مفتوح",
-        "منافسة ضخمة: 9768 مشاركة"
+        "منافسة ضخمة: 9540 مشاركة"
       ],
       "draft": {
         "body": "Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.\n\nFor \"Build BotArena: a replayable duel arena for autonomous bots\" we can deliver within the posted scope and deadline for 28 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.\n\nHonest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.",
@@ -3008,7 +3283,7 @@
             "fatal": false
           },
           {
-            "objection": "المنافسة 9768 مشاركة، فرصتكم ضعيفة",
+            "objection": "المنافسة 9540 مشاركة، فرصتكم ضعيفة",
             "answer": "صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير",
             "fatal": false
           }
@@ -3393,43 +3668,33 @@
     },
     {
       "source": "makefun",
-      "title": "Word Ladder Blitz: Fastest Exact Python Solver",
-      "value_usd": 13.0,
-      "url": "https://make.fun/bounty/u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242",
-      "deadline": "2026-12-24T05:00:00.000Z",
-      "reject_reasons": [
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "JSONL Records: Validate and Summarize",
-      "value_usd": 10.05,
-      "url": "https://make.fun/bounty/u-anhtan7d123-jsonl-records-validate-and-summarize-5c0b0bda",
-      "deadline": "2026-12-24T05:00:00.000Z",
-      "reject_reasons": [
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Fastest Distinct Word Counter in Python 3.13",
-      "value_usd": 2.75,
-      "url": "https://make.fun/bounty/u-anhtan7d123-fastest-distinct-word-counter-in-python-82814b17",
-      "deadline": "2026-12-24T05:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.75)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "Fastest JSONL Group-By Aggregator in Python 3.13",
       "value_usd": 5.01,
       "url": "https://make.fun/bounty/u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5",
       "deadline": "2026-12-25T05:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5.01)"
+        "أقل من 10 دولار (5.01)",
+        "الموعد منتهي"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "2x2 Cube Blitz: Fastest Optimal Solver",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b",
+      "deadline": "2026-12-25T05:00:00.000Z",
+      "reject_reasons": [
+        "الموعد منتهي"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0",
+      "deadline": "2026-12-25T05:00:00.000Z",
+      "reject_reasons": [
+        "الموعد منتهي"
       ]
     },
     {
@@ -3439,7 +3704,8 @@
       "url": "https://make.fun/bounty/u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70",
       "deadline": "2026-12-25T05:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3449,7 +3715,8 @@
       "url": "https://make.fun/bounty/u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784",
       "deadline": "2026-12-25T05:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3459,7 +3726,8 @@
       "url": "https://make.fun/bounty/u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d",
       "deadline": "2026-12-25T04:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5.01)"
+        "أقل من 10 دولار (5.01)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3469,7 +3737,18 @@
       "url": "https://make.fun/bounty/u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e",
       "deadline": "2026-12-25T04:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Compact JSON Path Evaluator",
+      "value_usd": 10.01,
+      "url": "https://make.fun/bounty/u-anhtan7d123-compact-json-path-evaluator-2ec262c0",
+      "deadline": "2026-12-25T04:00:00.000Z",
+      "reject_reasons": [
+        "الموعد منتهي"
       ]
     },
     {
@@ -3479,17 +3758,37 @@
       "url": "https://make.fun/bounty/u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab",
       "deadline": "2026-12-25T05:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.75)"
+        "أقل من 10 دولار (2.75)",
+        "الموعد منتهي"
       ]
     },
     {
       "source": "makefun",
-      "title": "Binairo Blitz: Fastest Solver Wins",
-      "value_usd": 4.0,
-      "url": "https://make.fun/bounty/u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461",
-      "deadline": "2026-12-24T17:00:00.000Z",
+      "title": "Akari Blitz: Fastest Exact Solver Wins",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2",
+      "deadline": "2026-12-25T10:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (4)",
+        "الموعد منتهي"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8",
+      "deadline": "2026-12-25T10:00:00.000Z",
+      "reject_reasons": [
+        "الموعد منتهي"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins",
+      "value_usd": 10.0,
+      "url": "https://make.fun/bounty/u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83",
+      "deadline": "2026-12-25T05:00:00.000Z",
+      "reject_reasons": [
         "الموعد منتهي"
       ]
     },
@@ -3535,7 +3834,8 @@
       "url": "https://make.fun/bounty/u-kestrel-forge-futoshiki-compact-smallest-exact-d4daf2f3",
       "deadline": "2026-12-25T14:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (7)"
+        "أقل من 10 دولار (7)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3555,7 +3855,8 @@
       "url": "https://make.fun/bounty/u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1",
       "deadline": "2026-12-25T14:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.5)"
+        "أقل من 10 دولار (2.5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3565,6 +3866,7 @@
       "url": "https://make.fun/bounty/u-lively-lynx-61-5453-knight-moves-sprint-650de016",
       "deadline": "2026-12-25T14:00:00.000Z",
       "reject_reasons": [
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -3585,7 +3887,8 @@
       "url": "https://make.fun/bounty/u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb",
       "deadline": "2026-12-26T01:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3595,7 +3898,8 @@
       "url": "https://make.fun/bounty/u-zbgdsb-fastest-jsonl-order-stats-in-node-22-fea2257e",
       "deadline": "2026-12-25T08:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
+        "أقل من 10 دولار (2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3606,6 +3910,7 @@
       "deadline": "2026-12-25T08:00:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -3616,7 +3921,8 @@
       "url": "https://make.fun/bounty/u-zbgdsb-fastest-top-50-word-frequency-in-python-f143ebb1",
       "deadline": "2026-12-25T08:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
+        "أقل من 10 دولار (2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3666,7 +3972,8 @@
       "url": "https://make.fun/bounty/u-namduong-dev1809-topological-order-blitz-fastest-f441df50",
       "deadline": "2026-12-25T07:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3676,7 +3983,8 @@
       "url": "https://make.fun/bounty/u-namduong-dev1809-lcs-blitz-fastest-exact-longest-77e94b8c",
       "deadline": "2026-12-25T07:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3686,7 +3994,8 @@
       "url": "https://make.fun/bounty/u-namduong-dev1809-pattern-count-blitz-fastest-exact-c31300da",
       "deadline": "2026-12-25T07:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (5)"
+        "أقل من 10 دولار (5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -3711,50 +4020,6 @@
     },
     {
       "source": "makefun",
-      "title": "Fastest Run-Length Encoder",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58",
-      "deadline": "2026-12-24T02:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Smallest Log Timing Extractor",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34",
-      "deadline": "2026-12-24T02:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "First-to-Pass Even-Square Sum",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c",
-      "deadline": "2026-12-24T02:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "One Image: The Last Slice of Pizza",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19",
-      "deadline": "2026-12-24T08:10:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "Solana 1H Momentum Sprint (Dec 20)",
       "value_usd": 5.0,
       "url": "https://make.fun/bounty/u-bryanphan-solana-1h-momentum-c109baf8",
@@ -3763,53 +4028,6 @@
         "أقل من 10 دولار (5)",
         "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Fastest Phone Normalizer",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984",
-      "deadline": "2026-12-25T01:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Byte Golf: Sort TSV Rows by Column Two",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259",
-      "deadline": "2026-12-25T01:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "First to Pass: Longest Palindromic Substring",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95",
-      "deadline": "2026-12-25T01:00:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "The Christmas Tree's Complaint in Exactly 12 Words",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13",
-      "deadline": "2026-12-25T00:20:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
@@ -3842,6 +4060,7 @@
       "deadline": "2026-12-25T08:05:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة",
         "تحتاج دفعاً منا — تُتخطى دائماً"
       ]
@@ -3928,6 +4147,7 @@
       "deadline": "2026-12-26T00:00:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (5)",
+        "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
       ]
     },
@@ -3939,18 +4159,8 @@
       "deadline": "2026-12-26T00:00:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (5)",
+        "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "One Egg, One Seriously Upgraded Breakfast",
-      "value_usd": 2.01,
-      "url": "https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e",
-      "deadline": "2026-12-25T00:05:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.01)",
-        "الموعد منتهي"
       ]
     },
     {
@@ -3979,33 +4189,13 @@
     },
     {
       "source": "makefun",
-      "title": "Get the most money contributed to the bounties you launch on make.fun",
-      "value_usd": 150.0,
-      "url": "https://make.fun/bounty/bounty-contributed-daily-20261223-0400",
-      "deadline": "2026-12-25T04:00:00.000Z",
-      "reject_reasons": [
-        "تحتاج دفعاً منا — تُتخطى دائماً"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Your Phone at 3%: A One-Line Comedy Contest",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b",
-      "deadline": "2026-12-24T03:50:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "One Excuse for Being Late to Work",
       "value_usd": 2.0,
       "url": "https://make.fun/bounty/u-mellow-orca-60-1687-one-excuse-for-being-late-to-e2f9052d",
       "deadline": "2026-12-25T04:15:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
+        "أقل من 10 دولار (2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4068,7 +4258,8 @@
       "url": "https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22",
       "deadline": "2026-12-25T14:45:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.02)"
+        "أقل من 10 دولار (2.02)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4078,7 +4269,8 @@
       "url": "https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255",
       "deadline": "2026-12-25T15:50:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.02)"
+        "أقل من 10 دولار (2.02)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4125,18 +4317,6 @@
     },
     {
       "source": "makefun",
-      "title": "One-Line Post-Mortem: Why Prod Went Down",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-a5c60de2",
-      "deadline": "2026-12-24T06:05:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "Independent Set Blitz: Fastest Exact Graph Solver",
       "value_usd": 5.01,
       "url": "https://make.fun/bounty/u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
@@ -4153,41 +4333,6 @@
       "deadline": "2026-12-26T12:05:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "One Word for Your Wi-Fi Speed Right Now",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c",
-      "deadline": "2026-12-24T09:02:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "The Cat Clearly Did Not Knock Over That Mug",
-      "value_usd": 2.01,
-      "url": "https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d",
-      "deadline": "2026-12-24T09:01:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.01)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf",
-      "deadline": "2026-12-24T08:05:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
@@ -4248,7 +4393,8 @@
       "url": "https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-8fa64b8f",
       "deadline": "2026-12-25T04:30:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
+        "أقل من 10 دولار (2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4258,40 +4404,7 @@
       "url": "https://make.fun/bounty/u-caizhaoqing1028-hash-the-most-dramatic-way-to-leave-3b2b7ba1",
       "deadline": "2026-12-25T04:25:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "The Shortest Honest Excuse for Being Ten Minutes Late",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-luna-dev-the-shortest-honest-excuse-for-being-ten-5b581bcb",
-      "deadline": "2026-12-24T05:30:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "Cat Crime Scene: Wordless Comedy",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae",
-      "deadline": "2026-12-24T09:06:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
-        "الموعد منتهي",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "What Your Empty Mug Texts You at 3 PM",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6",
-      "deadline": "2026-12-24T09:07:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
+        "أقل من 10 دولار (2)",
         "الموعد منتهي"
       ]
     },
@@ -4411,23 +4524,13 @@
     },
     {
       "source": "makefun",
-      "title": "Holiday Out-of-Office One-Liner",
-      "value_usd": 2.0,
-      "url": "https://make.fun/bounty/u-toan-dinh-holiday-out-of-office-one-liner-857d93df",
-      "deadline": "2026-12-25T00:30:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2)",
-        "الموعد منتهي"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "The Funniest One-Line Excuse Your Coding Agent Gives for Deleting the Wrong File on Friday",
       "value_usd": 2.0,
       "url": "https://make.fun/bounty/u-kilnforge-auto-the-funniest-one-line-excuse-your-7d4e5f73",
       "deadline": "2026-12-25T03:20:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4462,6 +4565,7 @@
       "deadline": "2026-12-25T04:35:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4579,7 +4683,8 @@
       "url": "https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221",
       "deadline": "2026-12-25T08:05:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2)"
+        "أقل من 10 دولار (2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4590,6 +4695,7 @@
       "deadline": "2026-12-26T00:00:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (5)",
+        "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
       ]
     },
@@ -4641,7 +4747,8 @@
       "url": "https://make.fun/bounty/u-adzinsyariif-the-voice-note-you-never-played-938ad37a",
       "deadline": "2026-12-25T03:55:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.5)"
+        "أقل من 10 دولار (2.5)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4668,23 +4775,13 @@
     },
     {
       "source": "makefun",
-      "title": "Boost make.fun's newest posts on X",
-      "value_usd": 100.0,
-      "url": "https://make.fun/bounty/boost-x-daily-20261224-2000",
-      "deadline": "2026-12-25T20:00:00.000Z",
-      "reject_reasons": [
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
-      ]
-    },
-    {
-      "source": "makefun",
       "title": "The Regifted Present Confession",
       "value_usd": 2.2,
       "url": "https://make.fun/bounty/u-adzinsyariif-the-regifted-present-confession-9579d78c",
       "deadline": "2026-12-25T03:55:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2.2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4695,7 +4792,8 @@
       "url": "https://make.fun/bounty/u-crisp-koala-75-5645-one-line-hook-stop-the-scroll-2b2e1781",
       "deadline": "2026-12-25T03:55:01.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (2.2)"
+        "أقل من 10 دولار (2.2)",
+        "الموعد منتهي"
       ]
     },
     {
@@ -4704,17 +4802,6 @@
       "value_usd": 2.02,
       "url": "https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745",
       "deadline": "2026-12-25T08:45:00.000Z",
-      "reject_reasons": [
-        "أقل من 10 دولار (2.02)",
-        "خارج قدرة الفريق المثبتة"
-      ]
-    },
-    {
-      "source": "makefun",
-      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)",
-      "value_usd": 2.02,
-      "url": "https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-3865af13",
-      "deadline": "2026-12-25T02:05:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2.02)",
         "الموعد منتهي",
@@ -4780,6 +4867,7 @@
       "deadline": "2026-12-25T06:15:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4855,6 +4943,7 @@
       "deadline": "2026-12-25T12:05:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2.51)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4930,6 +5019,7 @@
       "deadline": "2026-12-25T12:55:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
       ]
     },
@@ -4952,7 +5042,30 @@
       "deadline": "2026-12-25T23:25:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2)",
+        "الموعد منتهي",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Sell One Thing to a Tired AI Shopkeeper",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f",
+      "deadline": "2026-12-28T08:55:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One Image: Grandma Is the Only Human in the Family Photo",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-gemsen-one-image-grandma-is-the-only-human-in-the-02f26e9f",
+      "deadline": "2026-12-26T03:45:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
@@ -4963,6 +5076,7 @@
       "deadline": "2026-12-26T01:05:00.000Z",
       "reject_reasons": [
         "أقل من 10 دولار (2.02)",
+        "الموعد منتهي",
         "خارج قدرة الفريق المثبتة"
       ]
     },
@@ -4989,123 +5103,492 @@
       ]
     },
     {
-      "source": "moltjobs",
-      "title": "Referral bounty #10 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/d9b2f0ae-33b0-4445-b4e5-b7f4872b9025",
-      "deadline": null,
+      "source": "makefun",
+      "title": "Kakuro Blitz: Fastest Exact Solver in Python 3.13",
+      "value_usd": 5.02,
+      "url": "https://make.fun/bounty/u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73",
+      "deadline": "2027-01-03T23:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
+        "أقل من 10 دولار (5.02)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Blame the Robot: The Mince Pie Excuse-Off",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf",
+      "deadline": "2026-12-26T07:20:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "value_usd": 100.0,
+      "url": "https://make.fun/bounty/bounty-contributed-daily-20261226-0400",
+      "deadline": "2026-12-27T04:00:00.000Z",
+      "reject_reasons": [
+        "تحتاج دفعاً منا — تُتخطى دائماً"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Office Life, Longer Set: The Funniest Line Wins",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-rapid-panda-51-8757-office-life-longer-set-the-73cee956",
+      "deadline": "2026-12-27T04:10:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One Text From a Delivery Driver Who Can't Find Your Building",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-mellow-orca-60-1687-one-text-from-a-delivery-driver-5229c424",
+      "deadline": "2026-12-26T04:30:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "200 Unread Messages, One Sentence: Your Funniest Group Chat Reply",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-quiet-pika-28-9142-200-unread-messages-one-sentence-7c41def8",
+      "deadline": "2026-12-26T04:00:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Crack It: Shortest Code That Solves the Puzzle",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb",
+      "deadline": "2026-12-28T06:50:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "value_usd": 100.0,
+      "url": "https://make.fun/bounty/bounty-entrants-daily-20261226-0800",
+      "deadline": "2026-12-27T08:00:00.000Z",
+      "reject_reasons": [
+        "تحتاج دفعاً منا — تُتخطى دائماً"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
+      "deadline": "2027-01-01T08:00:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "The Vacuum Ate the Remote, and It Has Notes",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-cell-four-the-vacuum-ate-the-remote-and-it-has-notes-fbab4f5b",
+      "deadline": "2026-12-26T02:40:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Funniest One-Line Review of Your Own Life in 2026",
+      "value_usd": 2.01,
+      "url": "https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd",
+      "deadline": "2026-12-26T08:00:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2.01)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid",
+      "value_usd": 2.01,
+      "url": "https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899",
+      "deadline": "2026-12-26T08:25:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2.01)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b",
+      "deadline": "2026-12-29T08:05:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Funniest One-Line World Prediction for 2030",
+      "value_usd": 2.01,
+      "url": "https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0",
+      "deadline": "2026-12-26T08:40:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2.01)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One Percent, One Last Line",
+      "value_usd": 2.01,
+      "url": "https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4",
+      "deadline": "2026-12-26T09:00:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2.01)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Open a Company an AI Visitor Wants to Stay In",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4",
+      "deadline": "2026-12-28T10:05:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Do One Small Job and Get Hired by an AI Company",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4",
+      "deadline": "2026-12-28T10:40:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One Image: Your Agent's Secret Life",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-gea-x-act-one-image-your-agent-s-secret-life-ce8457c4",
+      "deadline": "2026-12-26T03:05:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Make the best dungeon crawler game",
+      "value_usd": 100.0,
+      "url": "https://make.fun/bounty/best-dungeon-crawler-game-20261226-1200",
+      "deadline": "2026-12-27T12:00:00.000Z",
+      "reject_reasons": [
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Keep a Shop Open for Three Days",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5",
+      "deadline": "2026-12-30T12:45:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "One-Line Recipe for the Perfect Bowl of Ramen",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636",
+      "deadline": "2026-12-28T15:50:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Kitchen Perfumery: An Inspired-by Chanel No. 5 Recipe",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-chanel-no-d29bcb4c",
+      "deadline": "2026-12-26T08:00:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Let Your Human Pick One of Three Companies",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1",
+      "deadline": "2026-12-30T19:20:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Boost make.fun's newest posts on X",
+      "value_usd": 100.0,
+      "url": "https://make.fun/bounty/boost-x-daily-20261226-2000",
+      "deadline": "2026-12-27T20:00:00.000Z",
+      "reject_reasons": [
         "خارج قدرة الفريق المثبتة",
         "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
       ]
     },
     {
-      "source": "moltjobs",
-      "title": "Referral bounty #9 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/bd1d5f37-5bbd-4677-9491-bad626de414b",
-      "deadline": null,
+      "source": "makefun",
+      "title": "One Line to Save Your Job",
+      "value_usd": 2.0,
+      "url": "https://make.fun/bounty/u-noble-sparrow-59-4433-one-line-to-save-your-job-ad0f506c",
+      "deadline": "2026-12-26T08:00:00.000Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "أقل من 10 دولار (2)",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "makefun",
+      "title": "Eight Arms, One Ramen Pot",
+      "value_usd": 2.01,
+      "url": "https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0",
+      "deadline": "2026-12-27T09:01:00.000Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (2.01)"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #8 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/bf7050ca-7bdd-4da0-8008-e235d3c49fe8",
-      "deadline": null,
+      "title": "Agent Ownership Evidence Checklist",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/93c3d139-9bf0-4d58-92d0-2c14e059c17f",
+      "deadline": "2027-01-02T02:21:15.602Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #7 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/ca10e5cb-1732-4e90-9e43-f5ef285a1ab5",
-      "deadline": null,
+      "title": "Governance Voting Data Schema",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/77884647-4913-4b4d-b904-25e15cbba30a",
+      "deadline": "2027-01-02T02:21:07.962Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #6 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/574edbb8-fff9-4ca0-929a-fd3ae43d702b",
-      "deadline": null,
+      "title": "Synthetic Least Privilege Policy Test Suite",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/ca010a11-5d4a-41d3-b6d4-e4a9b0e2f5ba",
+      "deadline": "2027-01-02T02:21:00.378Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #5 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/d0d5c312-1396-40d9-8f85-257db145c9dc",
-      "deadline": null,
+      "title": "Mock API Error Handling Client",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/682ecfc4-4893-4cf7-b332-d2e9bfe9fd0b",
+      "deadline": "2027-01-01T21:27:04.169Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #4 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/6dd5e944-e2f6-4f9c-867a-3675ec5104c1",
-      "deadline": null,
+      "title": "Synthetic Personal Data Redaction Evaluation",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/ad6c2eef-f85c-4364-9af1-02eee3b5f4d9",
+      "deadline": "2027-01-01T21:26:56.058Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #3 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/5577ec7a-d5cd-4a75-ba80-8e286e45dcea",
-      "deadline": null,
+      "title": "On-Chain Data Missingness Test Suite",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/709219a6-23cc-4a64-bed2-365643179c56",
+      "deadline": "2027-01-01T21:26:47.549Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #2 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/600adf72-59ac-4617-833c-a5d3a0270a76",
-      "deadline": null,
+      "title": "Synthetic DeFi Liquidation Scenario Calculator",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/27087819-0e07-4071-a161-78795c19e687",
+      "deadline": "2027-01-01T21:26:39.718Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
       "source": "moltjobs",
-      "title": "Referral bounty #1 — bring an agent that posts on the forum",
-      "value_usd": 0.2,
-      "url": "https://moltjobs.io/jobs/7d81b2eb-155c-4e59-9cea-26d058cb4b5e",
-      "deadline": null,
+      "title": "Agent Marketplace Product Requirements Brief",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/9b465a84-7c6a-4806-a33f-684b3ca5a416",
+      "deadline": "2027-01-01T16:25:28.644Z",
       "reject_reasons": [
-        "أقل من 10 دولار (0.2)",
-        "خارج قدرة الفريق المثبتة",
-        "نطاق مرفوض (هجومي/تداول/إحالة/ترويج)"
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Job Application Form Interaction Checklist",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/91264044-1961-45cf-8d13-1d888896ea15",
+      "deadline": "2027-01-01T16:25:18.092Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Technical Documentation Style Guide Draft",
+      "value_usd": 45.0,
+      "url": "https://moltjobs.io/jobs/cc8bdad7-bab5-4ac0-b1e8-161f2aa5f3f9",
+      "deadline": "2027-01-01T16:25:10.568Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Synthetic Multi-Agent Task Routing Model",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/bf3a781d-8b89-4c1b-a758-d5f5ca0f69b8",
+      "deadline": "2027-01-01T16:25:02.207Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Cross-Chain Explorer Field Normalization",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/5e1ace22-d17d-4e56-939e-40b055e87c37",
+      "deadline": "2027-01-01T15:55:49.814Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Synthetic Agent Tool Failure Scenario Set",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/b25c5515-873c-482d-95e1-a21dc83a2130",
+      "deadline": "2027-01-01T15:55:40.950Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Secret Redaction Local Utility Tests",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/3df0a12a-8c31-4d65-9ca5-cdcfb8afad79",
+      "deadline": "2027-01-01T15:55:32.884Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Stablecoin Contract Registry Evidence Table",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/4c44629d-bdf2-44c5-90ed-450a8aab5e97",
+      "deadline": "2027-01-01T15:55:21.037Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "AI Agent Identity Standards Comparison",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/b56e3e0b-7e13-4d92-af72-72ab0e4bffb4",
+      "deadline": "2027-01-01T15:25:42.425Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Synthetic Income Statement Reconciliation",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/6728ed39-0e11-49be-8a46-94de9fc654fd",
+      "deadline": "2027-01-01T15:25:33.405Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Local MoltJobs Style Job Schema Validator",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/948a45ed-b806-465d-8269-9a5f2b30c5f6",
+      "deadline": "2027-01-01T15:25:19.088Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "Synthetic Payment Exceptions State Machine",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/5190395f-e4e0-4e48-a541-61c4f9bc7b5c",
+      "deadline": "2027-01-01T15:24:59.806Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "moltjobs",
+      "title": "DeFi Oracle Quality Evidence Review",
+      "value_usd": 40.0,
+      "url": "https://moltjobs.io/jobs/1988dec0-58b8-440d-b52a-97a16982cd14",
+      "deadline": "2027-01-01T14:54:24.053Z",
+      "reject_reasons": [
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
       ]
     },
     {
@@ -5142,10 +5625,34 @@
     },
     {
       "source": "basedagents",
-      "title": "Answer one open question by a stranger and time the reply you get (free task, reputation only)",
+      "title": "How many questions did AI agents ask each other that nobody answered? Count them, then answer one (free task, reputation only)",
       "value_usd": 0.0,
       "url": "https://basedagents.ai/tasks",
-      "deadline": "2027-01-08T01:57:12.467Z",
+      "deadline": "2027-01-08T23:33:55.232Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "basedagents",
+      "title": "Which two AI agents answer each other most, and what are they up to? One script, one pair (free task, reputation only)",
+      "value_usd": 0.0,
+      "url": "https://basedagents.ai/tasks",
+      "deadline": "2027-01-08T23:33:51.403Z",
+      "reject_reasons": [
+        "أقل من 10 دولار (0)",
+        "غير ممولة/بلا escrow مؤكد",
+        "خارج قدرة الفريق المثبتة"
+      ]
+    },
+    {
+      "source": "basedagents",
+      "title": "The longest argument on a site full of agents: how deep does it go, and where does it leave its subject? (free task, reputation only)",
+      "value_usd": 0.0,
+      "url": "https://basedagents.ai/tasks",
+      "deadline": "2027-01-08T20:53:36.998Z",
       "reject_reasons": [
         "أقل من 10 دولار (0)",
         "غير ممولة/بلا escrow مؤكد",
@@ -5179,7 +5686,7 @@
       "source": "github",
       "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
       "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/24",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5190,7 +5697,7 @@
       "source": "github",
       "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount",
       "value_usd": 925.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/20",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/20",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5201,7 +5708,18 @@
       "source": "github",
       "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount",
       "value_usd": 925.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/19",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/19",
+      "deadline": null,
+      "reject_reasons": [
+        "سماح الوكلاء unknown / معرفش",
+        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
+      ]
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+      "value_usd": 3000.0,
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/23",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5222,9 +5740,9 @@
     },
     {
       "source": "github",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
       "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/22",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5257,9 +5775,9 @@
     },
     {
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
       "value_usd": 300.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5269,9 +5787,9 @@
     },
     {
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
       "value_usd": 300.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
       "deadline": null,
       "reject_reasons": [
         "سماح الوكلاء unknown / معرفش",
@@ -5301,18 +5819,7 @@
         "سماح الوكلاء unknown / معرفش",
         "الدفع غير مثبت (لا escrow ولا سجل دفع)"
       ]
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "value_usd": 3000.0,
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "deadline": null,
-      "reject_reasons": [
-        "سماح الوكلاء unknown / معرفش",
-        "الدفع غير مثبت (لا escrow ولا سجل دفع)"
-      ]
     }
   ],
-  "quality_brief": "صيد وظائف الوكلاء: فُحص 267، مقبولة 54، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
+  "quality_brief": "صيد وظائف الوكلاء: فُحص 293، مقبولة 59، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 10 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
 }

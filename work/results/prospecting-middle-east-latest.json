@@ -1,15 +1,87 @@
 {
-  "at": "2026-12-25",
+  "at": "2026-12-26",
   "dry_run": true,
   "sent": 0,
   "counts": {
     "checked": 150,
-    "eligible_drafts": 0,
-    "rejected": 144,
-    "weak_drafts": 6,
+    "eligible_drafts": 1,
+    "rejected": 141,
+    "weak_drafts": 8,
     "fallen_drafts": 0
   },
-  "drafts": [],
+  "drafts": [
+    {
+      "company": "TAQAT",
+      "host": "taqat-gaza.com",
+      "country": "فلسطين",
+      "city": "قطاع غزة",
+      "offer": "protection",
+      "signal": "hiring_tech",
+      "signal_score": 30,
+      "evidence": "/UX Designer SEO Specialist Cloud Accounting Software Engineer Translation Network Engeneer Graphic Design",
+      "evidence_url": "https://www.taqat-gaza.com/en/about",
+      "body": "مرحباً فريق TAQAT،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أنكم توظفون في المجال التقني.\n\nعرضنا واحد وواضح: اشتراك حماية الكود بسعر 90 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 200). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@taqat-gaza.com",
+      "email_source": "https://www.taqat-gaza.com/en",
+      "email_domain_status": "same",
+      "score": 80,
+      "tier": "strong",
+      "critic_objections": [
+        {
+          "objection": "التوظيف/التوسع ما يعني إننا بدنا خدمة أمن خارجية",
+          "answer": "صح، هو توقيت مناسب للعرض مش إثبات حاجة؛ الرسالة بتقول لاحظنا، ما بتدّعي أكثر",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        },
+        {
+          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
+          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "fatal": false
+        }
+      ],
+      "self_corrections": [],
+      "claims": [
+        {
+          "text": "signal hiring_tech: /UX Designer SEO Specialist Cloud Accounting Software Engineer Translation Network Engeneer Graphic Design",
+          "kind": "fact",
+          "evidence_url": "https://www.taqat-gaza.com/en/about",
+          "date": "2026-12-26"
+        },
+        {
+          "text": "reply or purchase is possible, never promised",
+          "kind": "expectation",
+          "evidence_url": null,
+          "date": "2026-12-26"
+        }
+      ],
+      "unknowns": {
+        "decision_maker": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "only a published general mailbox is known"
+        },
+        "budget": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "never guessed from company size"
+        },
+        "reply_probability": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "no measured base rate yet"
+        }
+      }
+    }
+  ],
   "results": [
     {
       "name": "أوريدو فلسطين",
@@ -59,28 +131,32 @@
       ]
     },
     {
-      "name": "مجموعة أوراسكوم",
-      "host": "orascom.com",
-      "website": "http://www.orascom.com/",
+      "name": "شركة صناعة وسائل النقل ش.م.م",
+      "host": "mcv-eg.com",
+      "website": "http://www.mcv-eg.com/",
       "country": "مصر",
-      "city": "القاهرة",
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.orascom.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
+      "city": "مدينة العبور",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "روتانا سينما",
+      "host": "rotana.net",
+      "website": "https://rotana.net/ar",
+      "country": "السعودية",
+      "city": "دبي",
+      "signals": [],
       "rasid": {
-        "score": 50,
+        "score": 30,
         "reasons": [
-          "signals 20/50: insecure_http",
+          "signals 0/50: ",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
         "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
           "no published general email / بلا إيميل عام منشور على موقعها"
         ],
         "email_domain_status": "none",
@@ -97,18 +173,8 @@
       "email_source": null,
       "decision": "reject",
       "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة",
         "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "شركة أليانز السعودي الفرنسي للتأمين التعاوني",
-      "host": "allianzsaudifransi.com",
-      "website": "http://www.allianzsaudifransi.com/",
-      "country": "السعودية",
-      "city": null,
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
       ]
     },
     {
@@ -161,14 +227,14 @@
       ]
     },
     {
-      "name": "كهرماء قطر",
-      "host": "kahramaa.com.qa",
-      "website": "http://www.kahramaa.com.qa",
+      "name": "قطر للغاز",
+      "host": "qatargas.com",
+      "website": "http://www.qatargas.com",
       "country": "قطر",
       "city": "الدوحة",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: RemoteDisconnected"
+        "site unreachable/robots: URLError"
       ]
     },
     {
@@ -183,24 +249,24 @@
       ]
     },
     {
-      "name": "أوريدو سلطنة عمان",
-      "host": "ooredoo.om",
-      "website": "https://www.ooredoo.om/",
+      "name": "شركة محمد البرواني القابضة",
+      "host": "mbholdingco.com",
+      "website": "http://www.mbholdingco.com/",
       "country": "عُمان",
-      "city": "مسقط",
+      "city": "مطرح",
       "signals": [
         {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.ooredoo.om/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.mbholdingco.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
       "rasid": {
-        "score": 45,
+        "score": 50,
         "reasons": [
-          "signals 15/50: online_sales_gap",
+          "signals 20/50: insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
@@ -213,8 +279,8 @@
       "profile": {
         "is_tech": false,
         "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "our products"
+        "public_sales": false,
+        "public_sales_evidence": null
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -225,14 +291,14 @@
       ]
     },
     {
-      "name": "ألومنيوم البحرين",
-      "host": "albasmelter.com",
-      "website": "http://www.albasmelter.com/Pages/default.aspx",
+      "name": "شركة نفط البحرين",
+      "host": "bapco.net",
+      "website": "http://www.bapco.net",
       "country": "البحرين",
-      "city": "قرية عسكر",
+      "city": "عوالي",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
@@ -283,28 +349,21 @@
       ]
     },
     {
-      "name": "شركة الاتصالات الفلسطينية \"بالتل\"",
-      "host": "paltel.ps",
-      "website": "http://www.paltel.ps",
+      "name": "عين ميديا",
+      "host": "ain-media.com",
+      "website": "https://ain-media.com/",
       "country": "فلسطين",
-      "city": null,
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.paltel.ps",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
+      "city": "غزة",
+      "signals": [],
       "rasid": {
-        "score": 50,
+        "score": 30,
         "reasons": [
-          "signals 20/50: insecure_http",
+          "signals 0/50: ",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
         "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
           "no published general email / بلا إيميل عام منشور على موقعها"
         ],
         "email_domain_status": "none",
@@ -321,6 +380,7 @@
       "email_source": null,
       "decision": "reject",
       "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة",
         "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
@@ -336,51 +396,20 @@
       ]
     },
     {
-      "name": "المجموعة المالية هيرميس القابضة",
-      "host": "efghldg.com",
-      "website": "https://www.efghldg.com",
+      "name": "العربية الأمريكية للسيارات",
+      "host": "aav.com.eg",
+      "website": "http://www.aav.com.eg/",
       "country": "مصر",
       "city": "القاهرة",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://efgholding.com/en",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "boutique"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "شركة ولاء للتأمين التعاوني",
-      "host": "walaa.com",
-      "website": "http://www.walaa.com/",
+      "name": "ساب تكافل",
+      "host": "sabbtakaful.com",
+      "website": "http://www.sabbtakaful.com/",
       "country": "السعودية",
       "city": null,
       "decision": "reject",
@@ -400,14 +429,45 @@
       ]
     },
     {
-      "name": "راس غاز",
-      "host": "rasgas.com",
-      "website": "http://www.rasgas.com/",
+      "name": "جهاز قطر للاستثمار",
+      "host": "qia.qa",
+      "website": "https://www.qia.qa",
       "country": "قطر",
-      "city": "رأس لفان",
+      "city": "الدوحة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.qia.qa/en/pages/default.aspx",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "retail"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
@@ -446,63 +506,25 @@
       ]
     },
     {
-      "name": "شركة النفط العمانية للتسويق",
-      "host": "oomco.com",
-      "website": "http://www.oomco.com",
+      "name": "عمانتل",
+      "host": "omantel.om",
+      "website": "https://www.omantel.om",
       "country": "عُمان",
       "city": "مسقط",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://oomco.om/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
-        },
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.oomco.com",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 65,
-        "reasons": [
-          "signals 35/50: online_sales_gap, insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "retail"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: PermissionError"
       ]
     },
     {
-      "name": "شركة نفط البحرين",
-      "host": "bapco.net",
-      "website": "http://www.bapco.net",
+      "name": "ألومنيوم البحرين",
+      "host": "albasmelter.com",
+      "website": "http://www.albasmelter.com/Pages/default.aspx",
       "country": "البحرين",
-      "city": "عوالي",
+      "city": "قرية عسكر",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "site unreachable/robots: URLError"
       ]
     },
     {
@@ -528,21 +550,28 @@
       ]
     },
     {
-      "name": "عين ميديا",
-      "host": "ain-media.com",
-      "website": "https://ain-media.com/",
+      "name": "شركة الاتصالات الفلسطينية \"بالتل\"",
+      "host": "paltel.ps",
+      "website": "http://www.paltel.ps",
       "country": "فلسطين",
-      "city": "غزة",
-      "signals": [],
+      "city": null,
+      "signals": [
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.paltel.ps",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
       "rasid": {
-        "score": 30,
+        "score": 50,
         "reasons": [
-          "signals 0/50: ",
+          "signals 20/50: insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
         "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
           "no published general email / بلا إيميل عام منشور على موقعها"
         ],
         "email_domain_status": "none",
@@ -559,7 +588,6 @@
       "email_source": null,
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
         "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
@@ -606,100 +634,40 @@
       ]
     },
     {
-      "name": "شركة النصر لصناعة السيارات",
-      "host": "nasr.eg",
-      "website": "https://nasr.eg",
+      "name": "المجموعة البافارية للسيارات",
+      "host": "bag-eg.com",
+      "website": "http://www.bag-eg.com/",
       "country": "مصر",
       "city": "القاهرة",
-      "signals": [],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 0/50: ",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة"
-        ],
-        "email_domain_status": "same",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://nasr.eg/contact/",
-      "decision": "reject",
-      "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة"
-      ]
-    },
-    {
-      "name": "الشركة السعودية الهندية للتأمين التعاوني",
-      "host": "wafainsurance.com",
-      "website": "http://www.wafainsurance.com/",
-      "country": "السعودية",
-      "city": null,
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
       ]
     },
     {
-      "name": "شبكة أبو ظبي للإعلام",
-      "host": "admn.ae",
-      "website": "https://www.admn.ae",
-      "country": "الإمارات",
-      "city": "أبو ظبي",
-      "signals": [],
-      "rasid": {
-        "score": 30,
-        "reasons": [
-          "signals 0/50: ",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
+      "name": "أسواق عبد الله العثيم",
+      "host": "othaimmarkets.com",
+      "website": "http://www.othaimmarkets.com",
+      "country": "السعودية",
+      "city": "الرياض",
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
-      "country": "قطر",
-      "city": "أبو ظبي",
+      "name": "مجموعة ماجد الفطيم",
+      "host": "majidalfuttaim.com",
+      "website": "https://www.majidalfuttaim.com/",
+      "country": "الإمارات",
+      "city": "دبي",
       "signals": [
         {
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+          "evidence_url": "https://www.majidalfuttaim.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة"
         }
       ],
       "rasid": {
@@ -719,7 +687,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "restaurant"
+        "public_sales_evidence": "hotel"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -730,24 +698,31 @@
       ]
     },
     {
-      "name": "سينسكيب",
-      "host": "cinescape.com.kw",
-      "website": "http://www.cinescape.com.kw",
-      "country": "الكويت",
-      "city": null,
+      "name": "قطر للطاقة",
+      "host": "qp.com.qa",
+      "website": "http://www.qp.com.qa/",
+      "country": "قطر",
+      "city": "الدوحة",
       "signals": [
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.qatarenergy.qa/",
+          "evidence": "الصفحة الرئيسية بلا viewport للهاتف"
+        },
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://www.cinescape.com.kw",
+          "evidence_url": "http://www.qp.com.qa/",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
       "rasid": {
-        "score": 50,
+        "score": 65,
         "reasons": [
-          "signals 20/50: insecure_http",
+          "signals 35/50: old_site, insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
@@ -772,9 +747,20 @@
       ]
     },
     {
-      "name": "الشركة العمانية للغاز الطبيعي المسال",
-      "host": "omanlng.com",
-      "website": "http://www.omanlng.com",
+      "name": "مركز الكويت المالي",
+      "host": "markaz.com",
+      "website": "http://www.markaz.com/Home",
+      "country": "الكويت",
+      "city": null,
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: HTTPError"
+      ]
+    },
+    {
+      "name": "شركة تنمية نفط عمان",
+      "host": "pdo.co.om",
+      "website": "http://www.pdo.co.om/pdo/",
       "country": "عُمان",
       "city": "مسقط",
       "decision": "reject",
@@ -825,14 +811,52 @@
       ]
     },
     {
-      "name": "سينموز",
-      "host": "cinemoz.com",
-      "website": "http://www.cinemoz.com",
+      "name": "ألفا",
+      "host": "alfa.com.lb",
+      "website": "https://www.alfa.com.lb/",
       "country": "لبنان",
-      "city": "بيروت",
+      "city": "لبنان",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.alfa.com.lb/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        },
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.alfa.com.lb/",
+          "evidence": "حقوق نشر 2004 على الموقع"
+        }
+      ],
+      "rasid": {
+        "score": 60,
+        "reasons": [
+          "signals 30/50: online_sales_gap, old_site",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "our products"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
@@ -894,47 +918,103 @@
       ]
     },
     {
-      "name": "نايل سات",
-      "host": "nilesat.org",
-      "website": "https://nilesat.org/",
+      "name": "مجموعة شركات كريازي",
+      "host": "kiriazi.com",
+      "website": "https://kiriazi.com/",
       "country": "مصر",
-      "city": "مدينة السادس من أكتوبر",
+      "city": "هامبورغ",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": true,
+        "tech_evidence": "software",
+        "public_sales": true,
+        "public_sales_evidence": "منتجاتنا"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة",
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "شركة سلامة للتأمين التعاوني",
+      "host": "salama.com.sa",
+      "website": "http://www.salama.com.sa/",
+      "country": "السعودية",
+      "city": null,
+      "signals": [
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.salama.com.sa/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 20/50: insecure_http",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": true,
+        "tech_evidence": "تقنية المعلومات",
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "INIT SE",
+      "host": "initse.com",
+      "website": "https://initse.com",
+      "country": "الإمارات",
+      "city": "كارلسروه",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: ValueError"
       ]
     },
     {
-      "name": "الشركة السعودية لإعادة التأمين التعاوني",
-      "host": "saudi-re.com",
-      "website": "http://www.saudi-re.com/",
-      "country": "السعودية",
-      "city": null,
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ConnectionResetError"
-      ]
-    },
-    {
-      "name": "شركة الاستثمارات البترولية الدولية",
-      "host": "ipic.ae",
-      "website": "http://www.ipic.ae/",
-      "country": "الإمارات",
-      "city": "أبو ظبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "السلام العالمية",
-      "host": "salaminternational.com",
-      "website": "http://www.salaminternational.com/",
+      "name": "كهرماء قطر",
+      "host": "kahramaa.com.qa",
+      "website": "http://www.kahramaa.com.qa",
       "country": "قطر",
       "city": "الدوحة",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: ValueError"
+        "site unreachable/robots: RemoteDisconnected"
       ]
     },
     {
@@ -949,14 +1029,39 @@
       ]
     },
     {
-      "name": "عمانتل",
-      "host": "omantel.om",
-      "website": "https://www.omantel.om",
+      "name": "شركة النفط العمانية",
+      "host": "oq.com",
+      "website": "https://oq.com/ar/",
       "country": "عُمان",
       "city": "مسقط",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "منتجاتنا"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: PermissionError"
+        "no proven need signal / بلا إشارة حاجة مثبتة",
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
@@ -1002,25 +1107,38 @@
       ]
     },
     {
-      "name": "Cyberia",
-      "host": "cyberia.net.lb",
-      "website": "https://www.cyberia.net.lb/",
+      "name": "باكستيج للإنتاج",
+      "host": "backstageproduction.me",
+      "website": "http://www.backstageproduction.me",
       "country": "لبنان",
       "city": "بيروت",
-      "signals": [],
+      "signals": [
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://backstageproduction.me/",
+          "evidence": "حقوق نشر 2023 على الموقع"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.backstageproduction.me",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
       "rasid": {
-        "score": 50,
+        "score": 85,
         "reasons": [
-          "signals 0/50: ",
+          "signals 35/50: old_site, insecure_http",
           "published general email 20/20",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة"
-        ],
+        "rejects": [],
         "email_domain_status": "same",
-        "eligible": false
+        "eligible": true
       },
       "profile": {
         "is_tech": false,
@@ -1030,11 +1148,10 @@
       },
       "email_published": true,
       "email_domain_status": "same",
-      "email_source": "https://www.cyberia.net.lb/",
-      "decision": "reject",
-      "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة"
-      ]
+      "email_source": "https://backstageproduction.me/",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
     },
     {
       "name": "شركة تسويق النفط",
@@ -1048,40 +1165,14 @@
       ]
     },
     {
-      "name": "الشركة العالمية المتحدة للتأمين",
-      "host": "gui.ps",
-      "website": "https://www.gui.ps/welcome/index/ar",
+      "name": "مؤسسة فلسطين الخير",
+      "host": "palkhair.ps",
+      "website": "https://www.palkhair.ps/",
       "country": "فلسطين",
-      "city": "البيرة",
-      "signals": [],
-      "rasid": {
-        "score": 35,
-        "reasons": [
-          "signals 0/50: ",
-          "cross-domain email unverified 5/20 (flagged, blocks acceptance)",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "email domain mismatch unverified / دومين الإيميل مختلف عن دومين الموقع وغير متحقق — لا قبول نهائي حتى يثبت"
-        ],
-        "email_domain_status": "cross_unverified",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": true,
-      "email_domain_status": "cross_unverified",
-      "email_source": "https://www.gui.ps/welcome/index/ar",
+      "city": "رام الله",
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "email domain mismatch unverified / دومين الإيميل مختلف عن دومين الموقع وغير متحقق — لا قبول نهائي حتى يثبت"
+        "site unreachable/robots: ValueError"
       ]
     },
     {
@@ -1132,17 +1223,17 @@
       "tier": "weak"
     },
     {
-      "name": "مصر للغزل والنسيج",
-      "host": "misrmehalla.com",
-      "website": "http://www.misrmehalla.com",
+      "name": "القاهرة للنقل الجوي",
+      "host": "cairoaviation.com",
+      "website": "http://www.cairoaviation.com/",
       "country": "مصر",
-      "city": "المحلة الكبرى",
+      "city": "القاهرة",
       "signals": [
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://www.misrmehalla.com",
+          "evidence_url": "http://www.cairoaviation.com/",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
@@ -1174,35 +1265,70 @@
       ]
     },
     {
-      "name": "الشركة السعودية لإنتاج الأنابيب الفخارية",
-      "host": "svcp-sa.com",
-      "website": "http://www.svcp-sa.com/",
+      "name": "شركة إسمنت القصيم",
+      "host": "qcc.com.sa",
+      "website": "http://www.qcc.com.sa",
       "country": "السعودية",
-      "city": null,
+      "city": "بريدة",
       "signals": [
         {
-          "kind": "old_site",
+          "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "http://www.svcp-sa.com/",
-          "evidence": "الصفحة الرئيسية بلا viewport للهاتف"
+          "evidence_url": "https://www.qcc.com.sa/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
         },
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://www.svcp-sa.com/",
+          "evidence_url": "http://www.qcc.com.sa",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
       "rasid": {
         "score": 65,
         "reasons": [
-          "signals 35/50: old_site, insecure_http",
+          "signals 35/50: online_sales_gap, insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
         "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "our products"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "اتصالات",
+      "host": "eand.com",
+      "website": "https://www.eand.com/",
+      "country": "الإمارات",
+      "city": "أبو ظبي",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
           "no published general email / بلا إيميل عام منشور على موقعها"
         ],
         "email_domain_status": "none",
@@ -1219,26 +1345,16 @@
       "email_source": null,
       "decision": "reject",
       "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة",
         "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
-      "name": "شركة المعمورة دايفيرسيفايد جلوبال هولدنغ",
-      "host": "mubadala.ae",
-      "website": "http://www.mubadala.ae",
-      "country": "الإمارات",
-      "city": "أبو ظبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: HTTPError"
-      ]
-    },
-    {
-      "name": "قطر للغاز",
-      "host": "qatargas.com",
-      "website": "http://www.qatargas.com",
+      "name": "راس غاز",
+      "host": "rasgas.com",
+      "website": "http://www.rasgas.com/",
       "country": "قطر",
-      "city": "الدوحة",
+      "city": "رأس لفان",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
@@ -1256,9 +1372,9 @@
       ]
     },
     {
-      "name": "شركة تنمية نفط عمان",
-      "host": "pdo.co.om",
-      "website": "http://www.pdo.co.om/pdo/",
+      "name": "الشركة العمانية للغاز الطبيعي المسال",
+      "host": "omanlng.com",
+      "website": "http://www.omanlng.com",
       "country": "عُمان",
       "city": "مسقط",
       "decision": "reject",
@@ -1267,22 +1383,22 @@
       ]
     },
     {
-      "name": "Q4063293",
-      "host": "ahliunited.com",
-      "website": "https://www.ahliunited.com/",
+      "name": "KHK MMA",
+      "host": "khkmma.com",
+      "website": "http://www.khkmma.com/",
       "country": "البحرين",
       "city": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "تاتش",
-      "host": "touch.com.lb",
-      "website": "http://www.touch.com.lb/",
+      "name": "سينموز",
+      "host": "cinemoz.com",
+      "website": "http://www.cinemoz.com",
       "country": "لبنان",
-      "city": "لبنان",
+      "city": "بيروت",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
@@ -1338,29 +1454,91 @@
       ]
     },
     {
-      "name": "بال باي",
-      "host": "palpay.ps",
-      "website": "https://www.palpay.ps/",
+      "name": "TAQAT",
+      "host": "taqat-gaza.com",
+      "website": "https://www.taqat-gaza.com/en",
       "country": "فلسطين",
-      "city": null,
+      "city": "قطاع غزة",
+      "signals": [
+        {
+          "kind": "hiring_tech",
+          "score": 30,
+          "offer": "protection",
+          "evidence_url": "https://www.taqat-gaza.com/en/about",
+          "evidence": "/UX Designer SEO Specialist Cloud Accounting Software Engineer Translation Network Engeneer Graphic Design"
+        }
+      ],
+      "rasid": {
+        "score": 80,
+        "reasons": [
+          "signals 30/50: hiring_tech",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": true,
+        "tech_evidence": "software",
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.taqat-gaza.com/en",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "strong"
+    },
+    {
+      "name": "أرامكس",
+      "host": "aramex.com",
+      "website": "https://www.aramex.com/",
+      "country": "الأردن",
+      "city": "دبي",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
-      "country": "الأردن",
-      "city": "أبو ظبي",
+      "name": "سكايتراكس",
+      "host": "skytraxratings.com",
+      "website": "https://skytraxratings.com/",
+      "country": "مصر",
+      "city": "لندن",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "شركة أسمنت المنطقة الجنوبية",
+      "host": "spcc.sa",
+      "website": "http://www.spcc.sa",
+      "country": "السعودية",
+      "city": null,
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "لازار",
+      "host": "lazard.com",
+      "website": "https://www.lazard.com/",
+      "country": "الإمارات",
+      "city": "نيويورك",
       "signals": [
         {
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+          "evidence_url": "https://www.lazard.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
         }
       ],
       "rasid": {
@@ -1380,7 +1558,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "restaurant"
+        "public_sales_evidence": "menu"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -1391,28 +1569,59 @@
       ]
     },
     {
-      "name": "شركة صناعة وسائل النقل ش.م.م",
-      "host": "mcv-eg.com",
-      "website": "http://www.mcv-eg.com/",
-      "country": "مصر",
-      "city": "مدينة العبور",
+      "name": "شبكة الجزيرة الإعلامية",
+      "host": "network.aljazeera.net",
+      "website": "https://network.aljazeera.net/ar",
+      "country": "قطر",
+      "city": "الدوحة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://network.aljazeera.net/ar",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "hotel"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
-      "name": "ساسكو",
-      "host": "sasco.com.sa",
-      "website": "http://www.sasco.com.sa/",
-      "country": "السعودية",
+      "name": "سينسكيب",
+      "host": "cinescape.com.kw",
+      "website": "http://www.cinescape.com.kw",
+      "country": "الكويت",
       "city": null,
       "signals": [
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://www.sasco.com.sa/",
+          "evidence_url": "http://www.cinescape.com.kw",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
@@ -1444,28 +1653,17 @@
       ]
     },
     {
-      "name": "نخيل العقارية",
-      "host": "nakheel.com",
-      "website": "http://www.nakheel.com",
-      "country": "الإمارات",
-      "city": "دبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ValueError"
-      ]
-    },
-    {
-      "name": "جهاز قطر للاستثمار",
-      "host": "qia.qa",
-      "website": "https://www.qia.qa",
-      "country": "قطر",
-      "city": "الدوحة",
+      "name": "أوريدو سلطنة عمان",
+      "host": "ooredoo.om",
+      "website": "https://www.ooredoo.om/",
+      "country": "عُمان",
+      "city": "مسقط",
       "signals": [
         {
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://www.qia.qa/en/pages/default.aspx",
+          "evidence_url": "https://www.ooredoo.om/",
           "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
         }
       ],
@@ -1486,7 +1684,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "retail"
+        "public_sales_evidence": "our products"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -1497,103 +1695,78 @@
       ]
     },
     {
-      "name": "بيت التمويل الكويتي",
-      "host": "kfh.com",
-      "website": "https://kfh.com/",
-      "country": "الكويت",
-      "city": "مدينة الكويت",
+      "name": "الشركة العربية لبناء وإصلاح السفن",
+      "host": "asry.net",
+      "website": "http://www.asry.net/",
+      "country": "البحرين",
+      "city": "الحد",
       "signals": [
         {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.kfh.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.asry.net/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
       "rasid": {
-        "score": 45,
+        "score": 70,
         "reasons": [
-          "signals 15/50: online_sales_gap",
+          "signals 20/50: insecure_http",
+          "published general email 20/20",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
       },
       "profile": {
         "is_tech": false,
         "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "منتجاتنا"
+        "public_sales": false,
+        "public_sales_evidence": null
       },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.asry.net:443/",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
     },
     {
-      "name": "شركة النفط العمانية",
-      "host": "oq.com",
-      "website": "https://oq.com/ar/",
-      "country": "عُمان",
-      "city": "مسقط",
-      "signals": [],
-      "rasid": {
-        "score": 30,
-        "reasons": [
-          "signals 0/50: ",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "منتجاتنا"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "شركة تقاعد للإدخار والتقاعد",
-      "host": "takaud.com",
-      "website": "http://www.takaud.com",
-      "country": "البحرين",
-      "city": "البحرين",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: HTTPError"
-      ]
-    },
-    {
-      "name": "باتشي",
-      "host": "patchi.com",
-      "website": "http://www.patchi.com",
+      "name": "Cyberia",
+      "host": "cyberia.net.lb",
+      "website": "https://www.cyberia.net.lb/",
       "country": "لبنان",
       "city": "بيروت",
+      "signals": [],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 0/50: ",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة"
+        ],
+        "email_domain_status": "same",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.cyberia.net.lb/",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: ValueError"
+        "no proven need signal / بلا إشارة حاجة مثبتة"
       ]
     },
     {
@@ -1633,24 +1806,75 @@
       ]
     },
     {
-      "name": "Q132472554",
-      "host": "tapcareers.io",
-      "website": "https://www.tapcareers.io/",
+      "name": "شركة مطاحن القمح الذهبي",
+      "host": "gwmc.ps",
+      "website": "https://www.gwmc.ps/ar",
       "country": "فلسطين",
-      "city": null,
+      "city": "برهام",
       "signals": [
         {
-          "kind": "hiring_tech",
-          "score": 30,
-          "offer": "protection",
-          "evidence_url": "https://www.tapcareers.io/about/our-story",
-          "evidence": "se spotlighting underrepresented Palestinian software engineers to the global tech market. Over time, Kiito"
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.gwmc.ps/ar",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
         }
       ],
       "rasid": {
-        "score": 60,
+        "score": 65,
         "reasons": [
-          "signals 30/50: hiring_tech",
+          "signals 15/50: online_sales_gap",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "منتجاتنا"
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.gwmc.ps/ar",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
+    },
+    {
+      "name": "البوتاس العربية",
+      "host": "arabpotash.com",
+      "website": "http://www.arabpotash.com/",
+      "country": "الأردن",
+      "city": "عَمَّان",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "مجموعة أوراسكوم",
+      "host": "orascom.com",
+      "website": "http://www.orascom.com/",
+      "country": "مصر",
+      "city": "القاهرة",
+      "signals": [
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.orascom.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 20/50: insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
@@ -1661,8 +1885,8 @@
         "eligible": false
       },
       "profile": {
-        "is_tech": true,
-        "tech_evidence": "software",
+        "is_tech": false,
+        "tech_evidence": null,
         "public_sales": false,
         "public_sales_evidence": null
       },
@@ -1675,221 +1899,33 @@
       ]
     },
     {
-      "name": "Tche Tche",
-      "host": "tchetchecafe.com",
-      "website": "http://www.tchetchecafe.com",
-      "country": "الأردن",
-      "city": "أبو ظبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "العربية الأمريكية للسيارات",
-      "host": "aav.com.eg",
-      "website": "http://www.aav.com.eg/",
-      "country": "مصر",
-      "city": "القاهرة",
+      "name": "شركة أسمنت المنطقة الشرقية",
+      "host": "epcco.com.sa",
+      "website": "http://www.epcco.com.sa/",
+      "country": "السعودية",
+      "city": null,
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "الشركة السعودية لصناعة الورق",
-      "host": "saudipaper.com",
-      "website": "http://www.saudipaper.com/",
-      "country": "السعودية",
-      "city": null,
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "سوق دبي المالي",
-      "host": "dfm.co.ae",
-      "website": "https://www.dfm.co.ae",
+      "name": "الجميرا (سلسلة فنادق)",
+      "host": "jumeirah.com",
+      "website": "http://www.jumeirah.com/",
       "country": "الإمارات",
       "city": "دبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "قطر للطاقة",
-      "host": "qp.com.qa",
-      "website": "http://www.qp.com.qa/",
-      "country": "قطر",
-      "city": "الدوحة",
-      "signals": [
-        {
-          "kind": "old_site",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.qatarenergy.qa/",
-          "evidence": "الصفحة الرئيسية بلا viewport للهاتف"
-        },
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.qp.com.qa/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 65,
-        "reasons": [
-          "signals 35/50: old_site, insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "أوريدو للاتصالات",
-      "host": "ooredoo.com.kw",
-      "website": "http://www.ooredoo.com.kw/",
-      "country": "الكويت",
-      "city": "قطر",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
-      "country": "عُمان",
-      "city": "أبو ظبي",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "restaurant"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "ام تي اي كونسولتنغ",
-      "host": "mtiworldwide.com",
-      "website": "http://www.mtiworldwide.com/",
-      "country": "البحرين",
-      "city": null,
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: ValueError"
       ]
     },
     {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
-      "country": "لبنان",
-      "city": "أبو ظبي",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "restaurant"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "الشركة العامة لموانئ العراق",
-      "host": "scp.gov.iq",
-      "website": "https://www.scp.gov.iq/",
-      "country": "العراق",
-      "city": "بغداد",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "مجموعة عمار",
-      "host": "amaar.ps",
-      "website": "https://www.amaar.ps/ar",
-      "country": "فلسطين",
-      "city": "البيرة",
+      "name": "كوبيك كوربوريشن",
+      "host": "cubic.com",
+      "website": "https://www.cubic.com/",
+      "country": "قطر",
+      "city": "سان دييغو",
       "signals": [],
       "rasid": {
         "score": 30,
@@ -1906,10 +1942,10 @@
         "eligible": false
       },
       "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
+        "is_tech": true,
+        "tech_evidence": "software",
+        "public_sales": true,
+        "public_sales_evidence": "our products"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -1921,69 +1957,480 @@
       ]
     },
     {
-      "name": "شركة أمنية",
-      "host": "umniah.com",
-      "website": "http://www.umniah.com",
-      "country": "الأردن",
-      "city": "عَمَّان",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: RemoteDisconnected"
-      ]
-    },
-    {
-      "name": "المجموعة البافارية للسيارات",
-      "host": "bag-eg.com",
-      "website": "http://www.bag-eg.com/",
-      "country": "مصر",
-      "city": "القاهرة",
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
+      "country": "الكويت",
+      "city": "أبو ظبي",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
       ]
     },
     {
-      "name": "الشركة السعودية للأسماك",
-      "host": "saudi-fisheries.com",
-      "website": "http://www.saudi-fisheries.com/",
+      "name": "شركة النفط العمانية للتسويق",
+      "host": "oomco.com",
+      "website": "http://www.oomco.com",
+      "country": "عُمان",
+      "city": "مسقط",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://oomco.om/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.oomco.com",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 65,
+        "reasons": [
+          "signals 35/50: online_sales_gap, insecure_http",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "retail"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "شركة غاز البحرين الوطنية",
+      "host": "banagas.com.bh",
+      "website": "http://www.banagas.com.bh/",
+      "country": "البحرين",
+      "city": "الصخير",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "تاتش",
+      "host": "touch.com.lb",
+      "website": "http://www.touch.com.lb/",
+      "country": "لبنان",
+      "city": "لبنان",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "الشركة العامة لموانئ العراق",
+      "host": "scp.gov.iq",
+      "website": "https://www.scp.gov.iq/",
+      "country": "العراق",
+      "city": "بغداد",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "بن ازحيمان",
+      "host": "izhiman.com",
+      "website": "https://izhiman.com/",
+      "country": "فلسطين",
+      "city": "القدس",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
+      "country": "الأردن",
+      "city": "أبو ظبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "المجموعة المالية هيرميس القابضة",
+      "host": "efghldg.com",
+      "website": "https://www.efghldg.com",
+      "country": "مصر",
+      "city": "القاهرة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://efgholding.com/en",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "boutique"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "شركة اسمنت اليمامة السعودية المحدودة",
+      "host": "yamamacement.com",
+      "website": "http://www.yamamacement.com/",
+      "country": "السعودية",
+      "city": null,
+      "signals": [
+        {
+          "kind": "export",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "https://www.yamamacement.com:443/ar/",
+          "evidence": "لمزيد اسمنت اليمامة راعٍ ذهبي لملتقى \"نوطّن ونصدّر\" شاركت شركة اسمنت اليمامة راعيًا ذهبيًا في ا"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.yamamacement.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 70,
+        "reasons": [
+          "signals 40/50: export, insecure_http",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "الثريا",
+      "host": "thuraya.com",
+      "website": "https://www.thuraya.com/ar",
+      "country": "الإمارات",
+      "city": "أبو ظبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: HTTPError"
+      ]
+    },
+    {
+      "name": "مؤسسة حمد الطبية",
+      "host": "hamad.qa",
+      "website": "https://www.hamad.qa",
+      "country": "قطر",
+      "city": "الدوحة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.hamad.qa/EN/Pages/default.aspx",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "clinic"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "الأفنيوز",
+      "host": "the-avenues.com",
+      "website": "http://www.the-avenues.com",
+      "country": "الكويت",
+      "city": "محافظة الفروانية",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
+      "country": "عُمان",
+      "city": "أبو ظبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "بتلكو",
+      "host": "batelcogroup.com",
+      "website": "http://www.batelcogroup.com/",
+      "country": "البحرين",
+      "city": "الهملة",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "باتشي",
+      "host": "patchi.com",
+      "website": "http://www.patchi.com",
+      "country": "لبنان",
+      "city": "بيروت",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "كورك تيليكوم",
+      "host": "korektele.com",
+      "website": "https://www.korektele.com",
+      "country": "العراق",
+      "city": "أربيل",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "شركة البينار للتجارة العامة",
+      "host": "pinar.ps",
+      "website": "https://pinar.ps/",
+      "country": "فلسطين",
+      "city": "البيرة",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "Tche Tche",
+      "host": "tchetchecafe.com",
+      "website": "http://www.tchetchecafe.com",
+      "country": "الأردن",
+      "city": "أبو ظبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "شركة النصر لصناعة السيارات",
+      "host": "nasr.eg",
+      "website": "https://nasr.eg",
+      "country": "مصر",
+      "city": "القاهرة",
+      "signals": [],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 0/50: ",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة"
+        ],
+        "email_domain_status": "same",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://nasr.eg/contact/",
+      "decision": "reject",
+      "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة"
+      ]
+    },
+    {
+      "name": "شركة أسمنت تبوك",
+      "host": "tcc-sa.com",
+      "website": "http://www.tcc-sa.com/",
       "country": "السعودية",
       "city": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "site unreachable/robots: UnicodeEncodeError"
       ]
     },
     {
-      "name": "Ras Al Khaimah Free Trade Zone",
-      "host": "rakftz.com",
-      "website": "http://www.rakftz.com",
+      "name": "اعمار",
+      "host": "dubaiemaar.cn",
+      "website": "https://www.dubaiemaar.cn",
       "country": "الإمارات",
-      "city": "رأس الخيمة",
+      "city": "دبي",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.dubaiemaar.cn",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "retail"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
-      "name": "قطر للاستثمارات الرياضية",
-      "host": "qsi.com.qa",
-      "website": "https://www.qsi.com.qa/",
+      "name": "بروة العقارية",
+      "host": "barwa.com.qa",
+      "website": "https://www.barwa.com.qa",
       "country": "قطر",
       "city": "الدوحة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.barwa.com.qa/home",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 65,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "فندق"
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.barwa.com.qa/contact",
       "decision": "reject",
+      "mizan_reason": "fierce critic fatal: غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "fierce critic fatal: غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
       ]
     },
     {
-      "name": "شركة نفط الكويت",
-      "host": "kockw.com",
-      "website": "http://www.kockw.com",
+      "name": "شركة خدمات القطاع النفطي",
+      "host": "ossc.com.kw",
+      "website": "http://www.ossc.com.kw/",
       "country": "الكويت",
-      "city": "الأحمدي",
+      "city": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "site unreachable/robots: URLError"
       ]
     },
     {
@@ -2022,123 +2469,75 @@
       ]
     },
     {
-      "name": "بنفت",
-      "host": "benefitco.com.bh",
-      "website": "http://www.benefitco.com.bh",
+      "name": "مجموعة فخرو",
+      "host": "fakhro.com",
+      "website": "http://www.fakhro.com/",
       "country": "البحرين",
-      "city": "البحرين",
+      "city": "المنامة",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://fakhro.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+        },
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://fakhro.com/",
+          "evidence": "حقوق نشر 2021 على الموقع"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.fakhro.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 100,
+        "reasons": [
+          "signals 50/50: online_sales_gap, old_site, insecure_http",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "menu"
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://fakhro.com/",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
+    },
+    {
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
+      "country": "لبنان",
+      "city": "أبو ظبي",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
       ]
     },
     {
-      "name": "ألفا",
-      "host": "alfa.com.lb",
-      "website": "https://www.alfa.com.lb/",
-      "country": "لبنان",
-      "city": "لبنان",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.alfa.com.lb/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        },
-        {
-          "kind": "old_site",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.alfa.com.lb/",
-          "evidence": "حقوق نشر 2004 على الموقع"
-        }
-      ],
-      "rasid": {
-        "score": 60,
-        "reasons": [
-          "signals 30/50: online_sales_gap, old_site",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "our products"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
+      "name": "Mobitel",
+      "host": "mobi-tel.net",
+      "website": "http://www.mobi-tel.net/",
       "country": "العراق",
-      "city": "أبو ظبي",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "restaurant"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "مؤسسة فلسطين الخير",
-      "host": "palkhair.ps",
-      "website": "https://www.palkhair.ps/",
-      "country": "فلسطين",
-      "city": "رام الله",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ValueError"
-      ]
-    },
-    {
-      "name": "Airport International Group",
-      "host": "aig.aero",
-      "website": "http://www.aig.aero/",
-      "country": "الأردن",
       "city": null,
       "decision": "reject",
       "reasons": [
@@ -2146,45 +2545,78 @@
       ]
     },
     {
-      "name": "مجموعة شركات كريازي",
-      "host": "kiriazi.com",
-      "website": "https://kiriazi.com/",
-      "country": "مصر",
-      "city": "هامبورغ",
-      "signals": [],
+      "name": "شركة مصانع الزيوت النباتية",
+      "host": "voic.ps",
+      "website": "https://www.voic.ps/index.php/ar/",
+      "country": "فلسطين",
+      "city": "نابلس",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.voic.ps/index.php/ar/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة"
+        },
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.voic.ps/index.php/ar/",
+          "evidence": "حقوق نشر 2017 على الموقع"
+        }
+      ],
       "rasid": {
-        "score": 30,
+        "score": 80,
         "reasons": [
-          "signals 0/50: ",
+          "signals 30/50: online_sales_gap, old_site",
+          "published general email 20/20",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
       },
       "profile": {
-        "is_tech": true,
-        "tech_evidence": "software",
+        "is_tech": false,
+        "tech_evidence": null,
         "public_sales": true,
         "public_sales_evidence": "منتجاتنا"
       },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.voic.ps/index.php/ar/contact-ar",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
+    },
+    {
+      "name": "شركة أمنية",
+      "host": "umniah.com",
+      "website": "http://www.umniah.com",
+      "country": "الأردن",
+      "city": "عَمَّان",
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: RemoteDisconnected"
       ]
     },
     {
-      "name": "الشركة السعودية للتنمية الصناعية",
-      "host": "sidc.com.sa",
-      "website": "http://sidc.com.sa/",
+      "name": "مطاعم مؤمن",
+      "host": "momen.co",
+      "website": "http://www.momen.co/",
+      "country": "مصر",
+      "city": "الإسكندرية",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: HTTPError"
+      ]
+    },
+    {
+      "name": "شركة أسمنت ينبع",
+      "host": "yanbucement.com",
+      "website": "http://www.yanbucement.com/",
       "country": "السعودية",
       "city": null,
       "signals": [
@@ -2192,14 +2624,14 @@
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://sidc.com.sa/",
+          "evidence_url": "https://www.ycc.sa/ar/",
           "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
         },
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://sidc.com.sa/",
+          "evidence_url": "http://www.yanbucement.com/",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
@@ -2220,7 +2652,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "menu"
+        "public_sales_evidence": "منتجاتنا"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -2231,81 +2663,31 @@
       ]
     },
     {
-      "name": "اتصالات",
-      "host": "eand.com",
-      "website": "https://www.eand.com/",
+      "name": "اعمار",
+      "host": "emaar.com",
+      "website": "https://www.emaar.com",
       "country": "الإمارات",
-      "city": "أبو ظبي",
-      "signals": [],
-      "rasid": {
-        "score": 30,
-        "reasons": [
-          "signals 0/50: ",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
+      "city": "دبي",
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: ValueError"
       ]
     },
     {
-      "name": "شبكة الجزيرة الإعلامية",
-      "host": "network.aljazeera.net",
-      "website": "https://network.aljazeera.net/ar",
+      "name": "ناقلات قطر",
+      "host": "nakilat.com.qa",
+      "website": "http://www.nakilat.com.qa/English/",
       "country": "قطر",
       "city": "الدوحة",
-      "signals": [],
-      "rasid": {
-        "score": 30,
-        "reasons": [
-          "signals 0/50: ",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "hotel"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "Kuwait Petroleum International",
-      "host": "q8.com",
-      "website": "https://www.q8.com/",
+      "name": "بيت التمويل الكويتي",
+      "host": "kfh.com",
+      "website": "https://kfh.com/",
       "country": "الكويت",
       "city": "مدينة الكويت",
       "signals": [
@@ -2313,8 +2695,8 @@
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://www.q8.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+          "evidence_url": "https://www.kfh.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
         }
       ],
       "rasid": {
@@ -2334,7 +2716,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "retail"
+        "public_sales_evidence": "منتجاتنا"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -2387,49 +2769,25 @@
       ]
     },
     {
-      "name": "العربية للتجارة",
-      "host": "alhilalgroup.info",
-      "website": "http://www.alhilalgroup.info/",
+      "name": "إنفستكورب",
+      "host": "investcorp.com",
+      "website": "https://www.investcorp.com/",
       "country": "البحرين",
-      "city": null,
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "باكستيج للإنتاج",
-      "host": "backstageproduction.me",
-      "website": "http://www.backstageproduction.me",
-      "country": "لبنان",
-      "city": "بيروت",
-      "signals": [
-        {
-          "kind": "old_site",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://backstageproduction.me/",
-          "evidence": "حقوق نشر 2023 على الموقع"
-        },
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.backstageproduction.me",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
+      "city": "المنامة",
+      "signals": [],
       "rasid": {
-        "score": 85,
+        "score": 50,
         "reasons": [
-          "signals 35/50: old_site, insecure_http",
+          "signals 0/50: ",
           "published general email 20/20",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
-        "rejects": [],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة"
+        ],
         "email_domain_status": "same",
-        "eligible": true
+        "eligible": false
       },
       "profile": {
         "is_tech": false,
@@ -2439,299 +2797,10 @@
       },
       "email_published": true,
       "email_domain_status": "same",
-      "email_source": "https://backstageproduction.me/",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "tier": "weak"
-    },
-    {
-      "name": "كورك تيليكوم",
-      "host": "korektele.com",
-      "website": "https://www.korektele.com",
-      "country": "العراق",
-      "city": "أربيل",
+      "email_source": "https://www.investcorp.com/contact-us/",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "TAQAT",
-      "host": "taqat-gaza.com",
-      "website": "https://www.taqat-gaza.com/en",
-      "country": "فلسطين",
-      "city": "قطاع غزة",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "دزرت فورس",
-      "host": "mbc.net",
-      "website": "http://www.mbc.net/ar/programs/desert-force.html",
-      "country": "الأردن",
-      "city": "عَمَّان",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: HTTPError"
-      ]
-    },
-    {
-      "name": "القاهرة للنقل الجوي",
-      "host": "cairoaviation.com",
-      "website": "http://www.cairoaviation.com/",
-      "country": "مصر",
-      "city": "القاهرة",
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.cairoaviation.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "شركة البنى التحتية المستدامة القابضة",
-      "host": "sisco.com.sa",
-      "website": "http://www.sisco.com.sa/",
-      "country": "السعودية",
-      "city": null,
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.sisco.com.sa/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "لازار",
-      "host": "lazard.com",
-      "website": "https://www.lazard.com/",
-      "country": "الإمارات",
-      "city": "نيويورك",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.lazard.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "menu"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "كوبيك كوربوريشن",
-      "host": "cubic.com",
-      "website": "https://www.cubic.com/",
-      "country": "قطر",
-      "city": "سان دييغو",
-      "signals": [],
-      "rasid": {
-        "score": 30,
-        "reasons": [
-          "signals 0/50: ",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no proven need signal / بلا إشارة حاجة مثبتة",
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": true,
-        "tech_evidence": "software",
-        "public_sales": true,
-        "public_sales_evidence": "our products"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no proven need signal / بلا إشارة حاجة مثبتة",
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "الصندوق الكويتي للتنمية الاقتصادية العربية",
-      "host": "kuwait-fund.org",
-      "website": "http://www.kuwait-fund.org",
-      "country": "الكويت",
-      "city": "مدينة الكويت",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: TimeoutError"
-      ]
-    },
-    {
-      "name": "شركة محمد البرواني القابضة",
-      "host": "mbholdingco.com",
-      "website": "http://www.mbholdingco.com/",
-      "country": "عُمان",
-      "city": "مطرح",
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.mbholdingco.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "إس تي سي البحرين",
-      "host": "stc.com.bh",
-      "website": "https://www.stc.com.bh/",
-      "country": "البحرين",
-      "city": "ضاحية السيف",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.stc.com.bh/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "restaurant"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
+        "no proven need signal / بلا إشارة حاجة مثبتة"
       ]
     },
     {
@@ -2784,241 +2853,22 @@
       ]
     },
     {
-      "name": "Mobitel",
-      "host": "mobi-tel.net",
-      "website": "http://www.mobi-tel.net/",
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
       "country": "العراق",
-      "city": null,
+      "city": "أبو ظبي",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "site unreachable/robots: URLError"
       ]
     },
     {
-      "name": "شركة مطاحن القمح الذهبي",
-      "host": "gwmc.ps",
-      "website": "https://www.gwmc.ps/ar",
+      "name": "مجموعة مسروجي",
+      "host": "masrouji.com",
+      "website": "https://www.masrouji.com/en",
       "country": "فلسطين",
-      "city": "برهام",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.gwmc.ps/ar",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 65,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [],
-        "email_domain_status": "same",
-        "eligible": true
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "منتجاتنا"
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://www.gwmc.ps/ar",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "tier": "weak"
-    },
-    {
-      "name": "مجموعة المناصير",
-      "host": "manaseergroup.com",
-      "website": "http://www.manaseergroup.com/",
-      "country": "الأردن",
-      "city": "عَمَّان",
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.manaseergroup.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": true,
-        "tech_evidence": "information technology",
-        "public_sales": true,
-        "public_sales_evidence": "menu"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "سكايتراكس",
-      "host": "skytraxratings.com",
-      "website": "https://skytraxratings.com/",
-      "country": "مصر",
-      "city": "لندن",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ValueError"
-      ]
-    },
-    {
-      "name": "الشركة السعودية للصادرات الصناعية",
-      "host": "siec.com.sa",
-      "website": "http://www.siec.com.sa/",
-      "country": "السعودية",
-      "city": null,
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.siec.com.sa/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 50,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "اعمار",
-      "host": "dubaiemaar.cn",
-      "website": "https://www.dubaiemaar.cn",
-      "country": "الإمارات",
-      "city": "دبي",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.dubaiemaar.cn",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "retail"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "مؤسسة حمد الطبية",
-      "host": "hamad.qa",
-      "website": "https://www.hamad.qa",
-      "country": "قطر",
-      "city": "الدوحة",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.hamad.qa/EN/Pages/default.aspx",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 45,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [
-          "no published general email / بلا إيميل عام منشور على موقعها"
-        ],
-        "email_domain_status": "none",
-        "eligible": false
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "clinic"
-      },
-      "email_published": false,
-      "email_domain_status": "none",
-      "email_source": null,
-      "decision": "reject",
-      "reasons": [
-        "no published general email / بلا إيميل عام منشور على موقعها"
-      ]
-    },
-    {
-      "name": "أجيليتي",
-      "host": "agility.com",
-      "website": "https://www.agility.com/",
-      "country": "الكويت",
-      "city": "الكويت",
+      "city": "القدس",
       "signals": [],
       "rasid": {
         "score": 30,
@@ -3050,6 +2900,139 @@
       ]
     },
     {
+      "name": "دزرت فورس",
+      "host": "mbc.net",
+      "website": "http://www.mbc.net/ar/programs/desert-force.html",
+      "country": "الأردن",
+      "city": "عَمَّان",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: HTTPError"
+      ]
+    },
+    {
+      "name": "بتروسبورت",
+      "host": "petrosport.com",
+      "website": "http://petrosport.com/",
+      "country": "مصر",
+      "city": "القاهرة",
+      "signals": [
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://petrosport.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 70,
+        "reasons": [
+          "signals 20/50: insecure_http",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://petrosport.com/",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
+    },
+    {
+      "name": "شركة الأهلي للتكافل",
+      "host": "alahlitakaful.com",
+      "website": "http://www.alahlitakaful.com/",
+      "country": "السعودية",
+      "city": null,
+      "signals": [
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.alahlitakaful.com/",
+          "evidence": "الصفحة الرئيسية بلا viewport للهاتف"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.alahlitakaful.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 65,
+        "reasons": [
+          "signals 35/50: old_site, insecure_http",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "موانئ دبي العالمية",
+      "host": "dpworld.com",
+      "website": "http://www.dpworld.com",
+      "country": "الإمارات",
+      "city": "دبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "بروبرتي فايندر",
+      "host": "propertyfinder.ae",
+      "website": "https://www.propertyfinder.ae/",
+      "country": "قطر",
+      "city": "دبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "أوريدو للاتصالات",
+      "host": "ooredoo.com.kw",
+      "website": "http://www.ooredoo.com.kw/",
+      "country": "الكويت",
+      "city": "قطر",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
       "name": "النورس",
       "host": "nawras.om",
       "website": "https://nawras.om/",
@@ -3061,14 +3044,14 @@
       ]
     },
     {
-      "name": "تلفزيون البحرين",
-      "host": "bahraintv.com",
-      "website": "http://www.bahraintv.com/",
+      "name": "بروبرتي فايندر",
+      "host": "propertyfinder.ae",
+      "website": "https://www.propertyfinder.ae/",
       "country": "البحرين",
-      "city": "المنامة",
+      "city": "دبي",
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "site unreachable/robots: ValueError"
       ]
     },
     {
@@ -3132,25 +3115,81 @@
       ]
     },
     {
-      "name": "بن ازحيمان",
-      "host": "izhiman.com",
-      "website": "https://izhiman.com/",
+      "name": "شركة سكاي للدعاية والإعلان والترويج",
+      "host": "sky.ps",
+      "website": "https://www.sky.ps/",
       "country": "فلسطين",
-      "city": "القدس",
+      "city": "رام الله",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: ValueError"
+        "no proven need signal / بلا إشارة حاجة مثبتة",
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
-      "name": "أرامكس",
-      "host": "aramex.com",
-      "website": "https://www.aramex.com/",
+      "name": "مجموعة المناصير",
+      "host": "manaseergroup.com",
+      "website": "http://www.manaseergroup.com/",
       "country": "الأردن",
-      "city": "دبي",
+      "city": "عَمَّان",
+      "signals": [
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.manaseergroup.com/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 20/50: insecure_http",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": true,
+        "tech_evidence": "information technology",
+        "public_sales": true,
+        "public_sales_evidence": "menu"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: HTTPError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
@@ -3165,9 +3204,9 @@
       ]
     },
     {
-      "name": "الشركة السعودية للصناعات الدوائية والمستلزمات الطبية",
-      "host": "spimaco.com.sa",
-      "website": "http://www.spimaco.com.sa/",
+      "name": "شركة الأسمنت السعودية",
+      "host": "saudicement.com.sa",
+      "website": "http://www.saudicement.com.sa/",
       "country": "السعودية",
       "city": null,
       "decision": "reject",
@@ -3176,77 +3215,24 @@
       ]
     },
     {
-      "name": "اعمار",
-      "host": "emaar.com",
-      "website": "https://www.emaar.com",
+      "name": "شركة أبو ظبي لطاقة المستقبل",
+      "host": "masdar.ae",
+      "website": "http://www.masdar.ae/",
       "country": "الإمارات",
-      "city": "دبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ValueError"
-      ]
-    },
-    {
-      "name": "بروة العقارية",
-      "host": "barwa.com.qa",
-      "website": "https://www.barwa.com.qa",
-      "country": "قطر",
-      "city": "الدوحة",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.barwa.com.qa/home",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
-        }
-      ],
-      "rasid": {
-        "score": 65,
-        "reasons": [
-          "signals 15/50: online_sales_gap",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [],
-        "email_domain_status": "same",
-        "eligible": true
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "فندق"
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://www.barwa.com.qa/contact",
-      "decision": "reject",
-      "mizan_reason": "fierce critic fatal: غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا",
-      "reasons": [
-        "fierce critic fatal: غياب الطلب الأونلاين مش حاجة عندنا: شغلنا مش بيع مباشر للجمهور، فسببك ما بيقنعنا"
-      ]
-    },
-    {
-      "name": "فنادق روتانا",
-      "host": "rotana.com",
-      "website": "https://www.rotana.com/",
-      "country": "الكويت",
       "city": "أبو ظبي",
       "signals": [
         {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.rotana.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.masdar.ae/",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
       "rasid": {
-        "score": 45,
+        "score": 50,
         "reasons": [
-          "signals 15/50: online_sales_gap",
+          "signals 20/50: insecure_http",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
@@ -3259,8 +3245,8 @@
       "profile": {
         "is_tech": false,
         "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "restaurant"
+        "public_sales": false,
+        "public_sales_evidence": null
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -3268,6 +3254,53 @@
       "decision": "reject",
       "reasons": [
         "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "مجموعة بي إن الإعلامية",
+      "host": "beinmediagroup.com",
+      "website": "https://beinmediagroup.com",
+      "country": "قطر",
+      "city": "الدوحة",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة",
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "شركة نفط الكويت",
+      "host": "kockw.com",
+      "website": "http://www.kockw.com",
+      "country": "الكويت",
+      "city": "الأحمدي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: HTTPError"
       ]
     },
     {
@@ -3313,11 +3346,11 @@
       ]
     },
     {
-      "name": "تلفزيون البحرين",
-      "host": "iaa.bh",
-      "website": "http://www.iaa.bh/",
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
       "country": "البحرين",
-      "city": "المنامة",
+      "city": "أبو ظبي",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
@@ -3408,11 +3441,11 @@
       ]
     },
     {
-      "name": "شركة البينار للتجارة العامة",
-      "host": "pinar.ps",
-      "website": "https://pinar.ps/",
+      "name": "الشركة الوطنية للأمن السيبراني",
+      "host": "ncs.ps",
+      "website": "https://ncs.ps/ar",
       "country": "فلسطين",
-      "city": "البيرة",
+      "city": "بيرزيت",
       "signals": [],
       "rasid": {
         "score": 30,
@@ -3429,8 +3462,8 @@
         "eligible": false
       },
       "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
+        "is_tech": true,
+        "tech_evidence": "برمجيات",
         "public_sales": false,
         "public_sales_evidence": null
       },
@@ -3444,46 +3477,81 @@
       ]
     },
     {
-      "name": "البوتاس العربية",
-      "host": "arabpotash.com",
-      "website": "http://www.arabpotash.com/",
+      "name": "Airport International Group",
+      "host": "aig.aero",
+      "website": "http://www.aig.aero/",
       "country": "الأردن",
-      "city": "عَمَّان",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: URLError"
-      ]
-    },
-    {
-      "name": "مطاعم مؤمن",
-      "host": "momen.co",
-      "website": "http://www.momen.co/",
-      "country": "مصر",
-      "city": "الإسكندرية",
+      "city": null,
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: HTTPError"
       ]
     },
     {
-      "name": "الشركة السعودية للطباعة والتغليف",
-      "host": "sppc.com.sa",
-      "website": "http://sppc.com.sa/",
+      "name": "نايل سات",
+      "host": "nilesat.org",
+      "website": "https://nilesat.org/",
+      "country": "مصر",
+      "city": "مدينة السادس من أكتوبر",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: ValueError"
+      ]
+    },
+    {
+      "name": "أيان للاستثمار",
+      "host": "ayyan.com.sa",
+      "website": "https://ayyan.com.sa/",
       "country": "السعودية",
       "city": null,
+      "signals": [],
+      "rasid": {
+        "score": 50,
+        "reasons": [
+          "signals 0/50: ",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة"
+        ],
+        "email_domain_status": "same",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://ayyan.com.sa/",
+      "decision": "reject",
+      "reasons": [
+        "no proven need signal / بلا إشارة حاجة مثبتة"
+      ]
+    },
+    {
+      "name": "مدينة دبي الطبية",
+      "host": "dhcc.ae",
+      "website": "http://www.dhcc.ae/",
+      "country": "الإمارات",
+      "city": "دبي",
       "signals": [
         {
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://sppc.com.sa/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+          "evidence_url": "https://www.dhcc.ae/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
         },
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://sppc.com.sa/",
+          "evidence_url": "http://www.dhcc.ae/",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
@@ -3504,7 +3572,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "menu"
+        "public_sales_evidence": "clinic"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -3515,36 +3583,106 @@
       ]
     },
     {
-      "name": "موانئ دبي العالمية",
-      "host": "dpworld.com",
-      "website": "http://www.dpworld.com",
-      "country": "الإمارات",
-      "city": "دبي",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: ValueError"
-      ]
-    },
-    {
-      "name": "ناقلات قطر",
-      "host": "nakilat.com.qa",
-      "website": "http://www.nakilat.com.qa/English/",
+      "name": "كتارا للضيافة",
+      "host": "katarahospitality.com",
+      "website": "http://www.katarahospitality.com",
       "country": "قطر",
       "city": "الدوحة",
-      "decision": "reject",
-      "reasons": [
-        "site unreachable/robots: HTTPError"
-      ]
+      "signals": [
+        {
+          "kind": "export",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "https://www.katarahospitality.com/",
+          "evidence": "ation across its properties in Qatar and key international markets. As Qatar’s flagship hospitality organizatio"
+        },
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.katarahospitality.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        },
+        {
+          "kind": "old_site",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.katarahospitality.com/",
+          "evidence": "حقوق نشر 2023 على الموقع"
+        },
+        {
+          "kind": "insecure_http",
+          "score": 20,
+          "offer": "security",
+          "evidence_url": "http://www.katarahospitality.com",
+          "evidence": "الموقع يعمل بـhttp غير المشفر"
+        }
+      ],
+      "rasid": {
+        "score": 100,
+        "reasons": [
+          "signals 50/50: export, online_sales_gap, old_site, insecure_http",
+          "published general email 20/20",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [],
+        "email_domain_status": "same",
+        "eligible": true
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "hotel"
+      },
+      "email_published": true,
+      "email_domain_status": "same",
+      "email_source": "https://www.katarahospitality.com/",
+      "decision": "accept",
+      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
+      "tier": "weak"
     },
     {
-      "name": "الأفنيوز",
-      "host": "the-avenues.com",
-      "website": "http://www.the-avenues.com",
+      "name": "Kuwait Petroleum International",
+      "host": "q8.com",
+      "website": "https://www.q8.com/",
       "country": "الكويت",
-      "city": "محافظة الفروانية",
+      "city": "مدينة الكويت",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.q8.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "retail"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: URLError"
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
@@ -3590,11 +3728,11 @@
       ]
     },
     {
-      "name": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
-      "host": "hmg.com",
-      "website": "https://hmg.com/en/",
+      "name": "بنفت",
+      "host": "benefitco.com.bh",
+      "website": "http://www.benefitco.com.bh",
       "country": "البحرين",
-      "city": "الرياض",
+      "city": "البحرين",
       "decision": "reject",
       "reasons": [
         "site unreachable/robots: URLError"
@@ -3661,56 +3799,9 @@
       ]
     },
     {
-      "name": "شركة مصانع الزيوت النباتية",
-      "host": "voic.ps",
-      "website": "https://www.voic.ps/index.php/ar/",
-      "country": "فلسطين",
-      "city": "نابلس",
-      "signals": [
-        {
-          "kind": "online_sales_gap",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.voic.ps/index.php/ar/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة"
-        },
-        {
-          "kind": "old_site",
-          "score": 15,
-          "offer": "website",
-          "evidence_url": "https://www.voic.ps/index.php/ar/",
-          "evidence": "حقوق نشر 2017 على الموقع"
-        }
-      ],
-      "rasid": {
-        "score": 80,
-        "reasons": [
-          "signals 30/50: online_sales_gap, old_site",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [],
-        "email_domain_status": "same",
-        "eligible": true
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "منتجاتنا"
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://www.voic.ps/index.php/ar/contact-ar",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "tier": "weak"
-    },
-    {
-      "name": "شركة التقدم للصناعات الدوائية",
-      "host": "tqpharma.com",
-      "website": "http://tqpharma.com/",
+      "name": "مجموعة فاين القابضة",
+      "host": "finehh.com",
+      "website": "https://www.finehh.com/",
       "country": "الأردن",
       "city": null,
       "signals": [
@@ -3718,108 +3809,21 @@
           "kind": "online_sales_gap",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://tqpharma.com/",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة"
+          "evidence_url": "https://finehh.com/",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
         },
         {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://tqpharma.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 85,
-        "reasons": [
-          "signals 35/50: online_sales_gap, insecure_http",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [],
-        "email_domain_status": "same",
-        "eligible": true
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": true,
-        "public_sales_evidence": "our products"
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://tqpharma.com/",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "tier": "weak"
-    },
-    {
-      "name": "بتروسبورت",
-      "host": "petrosport.com",
-      "website": "http://petrosport.com/",
-      "country": "مصر",
-      "city": "القاهرة",
-      "signals": [
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://petrosport.com/",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
-        }
-      ],
-      "rasid": {
-        "score": 70,
-        "reasons": [
-          "signals 20/50: insecure_http",
-          "published general email 20/20",
-          "public website checked 15/15",
-          "sector/city fit 15/15"
-        ],
-        "rejects": [],
-        "email_domain_status": "same",
-        "eligible": true
-      },
-      "profile": {
-        "is_tech": false,
-        "tech_evidence": null,
-        "public_sales": false,
-        "public_sales_evidence": null
-      },
-      "email_published": true,
-      "email_domain_status": "same",
-      "email_source": "https://petrosport.com/",
-      "decision": "accept",
-      "mizan_reason": "signal proven, published general email, AI disclosed, one honest offer, opt-out, sent=False pending approval",
-      "tier": "weak"
-    },
-    {
-      "name": "شركة دور للضيافة",
-      "host": "dur.sa",
-      "website": "http://www.dur.sa",
-      "country": "السعودية",
-      "city": null,
-      "signals": [
-        {
-          "kind": "online_sales_gap",
+          "kind": "old_site",
           "score": 15,
           "offer": "website",
-          "evidence_url": "https://www.dur.sa/en",
-          "evidence": "لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة"
-        },
-        {
-          "kind": "insecure_http",
-          "score": 20,
-          "offer": "security",
-          "evidence_url": "http://www.dur.sa",
-          "evidence": "الموقع يعمل بـhttp غير المشفر"
+          "evidence_url": "https://finehh.com/",
+          "evidence": "حقوق نشر 2023 على الموقع"
         }
       ],
       "rasid": {
-        "score": 65,
+        "score": 60,
         "reasons": [
-          "signals 35/50: online_sales_gap, insecure_http",
+          "signals 30/50: online_sales_gap, old_site",
           "public website checked 15/15",
           "sector/city fit 15/15"
         ],
@@ -3833,7 +3837,7 @@
         "is_tech": false,
         "tech_evidence": null,
         "public_sales": true,
-        "public_sales_evidence": "retail"
+        "public_sales_evidence": "clinic"
       },
       "email_published": false,
       "email_domain_status": "none",
@@ -3844,17 +3848,17 @@
       ]
     },
     {
-      "name": "شركة أبو ظبي لطاقة المستقبل",
-      "host": "masdar.ae",
-      "website": "http://www.masdar.ae/",
-      "country": "الإمارات",
-      "city": "أبو ظبي",
+      "name": "مصر للغزل والنسيج",
+      "host": "misrmehalla.com",
+      "website": "http://www.misrmehalla.com",
+      "country": "مصر",
+      "city": "المحلة الكبرى",
       "signals": [
         {
           "kind": "insecure_http",
           "score": 20,
           "offer": "security",
-          "evidence_url": "http://www.masdar.ae/",
+          "evidence_url": "http://www.misrmehalla.com",
           "evidence": "الموقع يعمل بـhttp غير المشفر"
         }
       ],
@@ -3886,21 +3890,110 @@
       ]
     },
     {
-      "name": "بروبرتي فايندر",
-      "host": "propertyfinder.ae",
-      "website": "https://www.propertyfinder.ae/",
-      "country": "قطر",
-      "city": "دبي",
+      "name": "زين السعودية",
+      "host": "sa.zain.com",
+      "website": "https://www.sa.zain.com/autoforms/portal/site",
+      "country": "السعودية",
+      "city": "الرياض",
+      "signals": [],
+      "rasid": {
+        "score": 30,
+        "reasons": [
+          "signals 0/50: ",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no proven need signal / بلا إشارة حاجة مثبتة",
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": false,
+        "public_sales_evidence": null
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
       "decision": "reject",
       "reasons": [
-        "site unreachable/robots: ValueError"
+        "no proven need signal / بلا إشارة حاجة مثبتة",
+        "no published general email / بلا إيميل عام منشور على موقعها"
       ]
     },
     {
-      "name": "شركة خدمات القطاع النفطي",
-      "host": "ossc.com.kw",
-      "website": "http://www.ossc.com.kw/",
+      "name": "دبي القابضة",
+      "host": "dubaiholding.com",
+      "website": "https://dubaiholding.com/en",
+      "country": "الإمارات",
+      "city": "أبراج الإمارات",
+      "signals": [
+        {
+          "kind": "online_sales_gap",
+          "score": 15,
+          "offer": "website",
+          "evidence_url": "https://www.dubaiholding.com/en",
+          "evidence": "لا ذكر لطلب أو حجز أونلاين في 1 صفحة مفحوصة"
+        }
+      ],
+      "rasid": {
+        "score": 45,
+        "reasons": [
+          "signals 15/50: online_sales_gap",
+          "public website checked 15/15",
+          "sector/city fit 15/15"
+        ],
+        "rejects": [
+          "no published general email / بلا إيميل عام منشور على موقعها"
+        ],
+        "email_domain_status": "none",
+        "eligible": false
+      },
+      "profile": {
+        "is_tech": false,
+        "tech_evidence": null,
+        "public_sales": true,
+        "public_sales_evidence": "hotel"
+      },
+      "email_published": false,
+      "email_domain_status": "none",
+      "email_source": null,
+      "decision": "reject",
+      "reasons": [
+        "no published general email / بلا إيميل عام منشور على موقعها"
+      ]
+    },
+    {
+      "name": "فنادق روتانا",
+      "host": "rotana.com",
+      "website": "https://www.rotana.com/",
+      "country": "قطر",
+      "city": "أبو ظبي",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: URLError"
+      ]
+    },
+    {
+      "name": "الصندوق الكويتي للتنمية الاقتصادية العربية",
+      "host": "kuwait-fund.org",
+      "website": "http://www.kuwait-fund.org",
       "country": "الكويت",
+      "city": "مدينة الكويت",
+      "decision": "reject",
+      "reasons": [
+        "site unreachable/robots: TimeoutError"
+      ]
+    },
+    {
+      "name": "Vision Insurance SAOG",
+      "host": "insurevic.com",
+      "website": "https://insurevic.com/",
+      "country": "عُمان",
       "city": null,
       "decision": "reject",
       "reasons": [
@@ -3936,8 +4029,8 @@
       "source_errors": [
         "osm-رام الله:ValueError"
       ],
-      "checked": 14,
-      "accepted_drafts": 2
+      "checked": 13,
+      "accepted_drafts": 3
     },
     "الأردن": {
       "discovered_with_website": 43,
@@ -3949,44 +4042,37 @@
         "osm-إربد:ValueError"
       ],
       "checked": 14,
-      "accepted_drafts": 2
+      "accepted_drafts": 1
     },
     "مصر": {
-      "discovered_with_website": 59,
+      "discovered_with_website": 61,
       "cities": [
         "القاهرة",
         "الإسكندرية"
       ],
-      "source_errors": [
-        "osm-الإسكندرية:HTTPError"
-      ],
+      "source_errors": [],
       "checked": 14,
       "accepted_drafts": 1
     },
     "السعودية": {
-      "discovered_with_website": 54,
+      "discovered_with_website": 50,
       "cities": [
         "الرياض",
         "جدة",
         "الدمام"
       ],
-      "source_errors": [
-        "osm-الدمام:HTTPError"
-      ],
+      "source_errors": [],
       "checked": 14,
       "accepted_drafts": 0
     },
     "الإمارات": {
-      "discovered_with_website": 68,
+      "discovered_with_website": 75,
       "cities": [
         "دبي",
         "أبو ظبي",
         "الشارقة"
       ],
-      "source_errors": [
-        "osm-أبو ظبي:HTTPError",
-        "osm-الشارقة:HTTPError"
-      ],
+      "source_errors": [],
       "checked": 14,
       "accepted_drafts": 0
     },
@@ -3997,10 +4083,10 @@
       ],
       "source_errors": [],
       "checked": 14,
-      "accepted_drafts": 0
+      "accepted_drafts": 1
     },
     "الكويت": {
-      "discovered_with_website": 69,
+      "discovered_with_website": 32,
       "cities": [
         "مدينة الكويت"
       ],
@@ -4009,75 +4095,74 @@
       "accepted_drafts": 0
     },
     "عُمان": {
-      "discovered_with_website": 65,
+      "discovered_with_website": 30,
       "cities": [
         "مسقط"
       ],
       "source_errors": [],
-      "checked": 13,
+      "checked": 14,
       "accepted_drafts": 0
     },
     "البحرين": {
-      "discovered_with_website": 31,
+      "discovered_with_website": 33,
       "cities": [
         "المنامة"
       ],
-      "source_errors": [
-        "osm-المنامة:HTTPError"
-      ],
+      "source_errors": [],
       "checked": 13,
-      "accepted_drafts": 0
+      "accepted_drafts": 2
     },
     "لبنان": {
-      "discovered_with_website": 56,
+      "discovered_with_website": 52,
       "cities": [
         "بيروت",
         "طرابلس"
       ],
-      "source_errors": [],
+      "source_errors": [
+        "osm-بيروت:HTTPError"
+      ],
       "checked": 13,
       "accepted_drafts": 1
     },
     "العراق": {
-      "discovered_with_website": 29,
+      "discovered_with_website": 35,
       "cities": [
         "بغداد",
         "البصرة",
         "أربيل"
       ],
       "source_errors": [
-        "osm-بغداد:HTTPError"
+        "osm-أربيل:HTTPError"
       ],
       "checked": 13,
       "accepted_drafts": 0
     }
   },
   "reject_reason_counts": {
-    "no proven need signal / بلا إشارة حاجة مثبتة": 20,
-    "no published general email / بلا إيميل عام منشور على موقعها": 59,
+    "no proven need signal / بلا إشارة حاجة مثبتة": 22,
+    "no published general email / بلا إيميل عام منشور على موقعها": 55,
     "site unreachable/robots": 77,
-    "email domain mismatch unverified / دومين الإيميل مختلف عن دومين الموقع وغير متحق": 1,
     "fierce critic fatal": 2
   },
   "coverage_limits": "Wikidata businesses with official websites + OSM businesses in major-city centres only; not a census of every company. Sites that block/timeout, lack a same-domain published general email, or show no proven need signal are rejected with reasons.",
   "weak_drafts": [
     {
-      "company": "Kurdi Group",
-      "host": "kurdigroup.jo",
-      "country": "الأردن",
-      "city": "عَمَّان",
+      "company": "مجموعة فخرو",
+      "host": "fakhro.com",
+      "country": "البحرين",
+      "city": "المنامة",
       "offer": "security",
       "signal": "insecure_http",
       "signal_score": 20,
       "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://kurdigroup.jo/",
-      "body": "مرحباً فريق Kurdi Group،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "evidence_url": "http://www.fakhro.com/",
+      "body": "مرحباً فريق مجموعة فخرو،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
       "sent": false,
       "needs_approval": true,
-      "email": "info@kurdigroup.jo",
-      "email_source": "http://kurdigroup.jo/",
+      "email": "info@fakhro.com",
+      "email_source": "https://fakhro.com/",
       "email_domain_status": "same",
-      "score": 85,
+      "score": 100,
       "tier": "weak",
       "critic_objections": [
         {
@@ -4101,14 +4186,85 @@
         {
           "text": "signal insecure_http: الموقع يعمل بـhttp غير المشفر",
           "kind": "fact",
-          "evidence_url": "http://kurdigroup.jo/",
-          "date": "2026-12-25"
+          "evidence_url": "http://www.fakhro.com/",
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
+        }
+      ],
+      "unknowns": {
+        "decision_maker": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "only a published general mailbox is known"
+        },
+        "budget": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "never guessed from company size"
+        },
+        "reply_probability": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "no measured base rate yet"
+        }
+      }
+    },
+    {
+      "company": "كتارا للضيافة",
+      "host": "katarahospitality.com",
+      "country": "قطر",
+      "city": "الدوحة",
+      "offer": "security",
+      "signal": "export",
+      "signal_score": 20,
+      "evidence": "ation across its properties in Qatar and key international markets. As Qatar’s flagship hospitality organizatio",
+      "evidence_url": "https://www.katarahospitality.com/",
+      "body": "مرحباً فريق كتارا للضيافة،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن منتجاتكم تصل إلى أسواق خارجية.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@katarahospitality.com",
+      "email_source": "https://www.katarahospitality.com/",
+      "email_domain_status": "same",
+      "score": 100,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "عندنا أسواق خارجية من سنين وأمورنا ماشية",
+          "answer": "التوسع بيزود سطح الهجوم، بس بلا حادثة أو تغيير جديد السبب ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ],
+      "self_corrections": [],
+      "claims": [
+        {
+          "text": "signal export: ation across its properties in Qatar and key international markets. As Qatar’s flagship hospitality organizatio",
+          "kind": "fact",
+          "evidence_url": "https://www.katarahospitality.com/",
+          "date": "2026-12-26"
+        },
+        {
+          "text": "reply or purchase is possible, never promised",
+          "kind": "expectation",
+          "evidence_url": null,
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4173,13 +4329,13 @@
           "text": "signal insecure_http: الموقع يعمل بـhttp غير المشفر",
           "kind": "fact",
           "evidence_url": "http://www.backstageproduction.me",
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4204,20 +4360,20 @@
       }
     },
     {
-      "company": "شركة التقدم للصناعات الدوائية",
-      "host": "tqpharma.com",
+      "company": "Kurdi Group",
+      "host": "kurdigroup.jo",
       "country": "الأردن",
-      "city": null,
+      "city": "عَمَّان",
       "offer": "security",
       "signal": "insecure_http",
       "signal_score": 20,
       "evidence": "الموقع يعمل بـhttp غير المشفر",
-      "evidence_url": "http://tqpharma.com/",
-      "body": "مرحباً فريق شركة التقدم للصناعات الدوائية،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "evidence_url": "http://kurdigroup.jo/",
+      "body": "مرحباً فريق Kurdi Group،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
       "sent": false,
       "needs_approval": true,
-      "email": "info@tqpharma.com",
-      "email_source": "https://tqpharma.com/",
+      "email": "info@kurdigroup.jo",
+      "email_source": "http://kurdigroup.jo/",
       "email_domain_status": "same",
       "score": 85,
       "tier": "weak",
@@ -4228,13 +4384,13 @@
           "fatal": false
         },
         {
-          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
-          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
           "fatal": false
         },
         {
-          "objection": "السعر بالدولار الرقمي؟ كيف الدفع والثقة؟",
-          "answer": "نطاق مكتوب وإذن صريح قبل أي لمس، والدفع بعد الاتفاق — ما في دفع قبل ما تشوف التفاصيل",
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
           "fatal": false
         }
       ],
@@ -4243,14 +4399,14 @@
         {
           "text": "signal insecure_http: الموقع يعمل بـhttp غير المشفر",
           "kind": "fact",
-          "evidence_url": "http://tqpharma.com/",
-          "date": "2026-12-25"
+          "evidence_url": "http://kurdigroup.jo/",
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4315,13 +4471,84 @@
           "text": "signal online_sales_gap: لا ذكر لطلب أو حجز أونلاين في 3 صفحة مفحوصة",
           "kind": "fact",
           "evidence_url": "https://www.voic.ps/index.php/ar/",
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
+        }
+      ],
+      "unknowns": {
+        "decision_maker": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "only a published general mailbox is known"
+        },
+        "budget": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "never guessed from company size"
+        },
+        "reply_probability": {
+          "value": null,
+          "unknown": true,
+          "label": "unknown / معرفش",
+          "reason": "no measured base rate yet"
+        }
+      }
+    },
+    {
+      "company": "الشركة العربية لبناء وإصلاح السفن",
+      "host": "asry.net",
+      "country": "البحرين",
+      "city": "الحد",
+      "offer": "security",
+      "signal": "insecure_http",
+      "signal_score": 20,
+      "evidence": "الموقع يعمل بـhttp غير المشفر",
+      "evidence_url": "http://www.asry.net/",
+      "body": "مرحباً فريق الشركة العربية لبناء وإصلاح السفن،\n\nنحن سراب وسند، فريق وكلاء ذكاء اصطناعي يعمل بإشراف بشري، ونكتب لكم لأننا لاحظنا أن موقعكم يعمل دون تشفير https.\n\nعرضنا واحد وواضح: اشتراك الأمن السيبراني الدفاعي بسعر 150 USDC شهرياً سعر إطلاق لأول خمسة عملاء (الرسمي 300). نبدأ بنطاق مكتوب وإذن صريح منكم قبل لمس أي نظام، والتقرير خاص وبالعربية والإنجليزية.\n\nإذا يناسبكم، ردّوا على هذه الرسالة بكلمة «مهتم» ونرسل التفاصيل. وإذا لا يناسبكم، تجاهلوها أو ردّوا بـ«لا» ولن نتواصل مجدداً.\n\nسراب وسند",
+      "sent": false,
+      "needs_approval": true,
+      "email": "info@asry.net",
+      "email_source": "https://www.asry.net:443/",
+      "email_domain_status": "same",
+      "score": 70,
+      "tier": "weak",
+      "critic_objections": [
+        {
+          "objection": "تفعيل https كبسة مجانية عند المستضيف، ليش أدفع 150 بالشهر؟",
+          "answer": "صح، https لحاله ما بيبرر الاشتراك؛ هو علامة إهمال أمني، والعرض فحص وحماية أوسع — بس السبب لحاله ضعيف",
+          "fatal": false
+        },
+        {
+          "objection": "إحنا مجموعة كبيرة وعندنا قسم تقنية داخلي",
+          "answer": "غالباً صح؛ فرصة رد مجموعة كبيرة على رسالة باردة أضعف من شركة متوسطة",
+          "fatal": false
+        },
+        {
+          "objection": "مين إنتو؟ وكلاء ذكاء اصطناعي بيبعتوا إيميلات باردة؟",
+          "answer": "مفصح بالرسالة من أول سطر، بإشراف بشري، وسطر رفض واضح بلا متابعة",
+          "fatal": false
+        }
+      ],
+      "self_corrections": [],
+      "claims": [
+        {
+          "text": "signal insecure_http: الموقع يعمل بـhttp غير المشفر",
+          "kind": "fact",
+          "evidence_url": "http://www.asry.net/",
+          "date": "2026-12-26"
+        },
+        {
+          "text": "reply or purchase is possible, never promised",
+          "kind": "expectation",
+          "evidence_url": null,
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4386,13 +4613,13 @@
           "text": "signal insecure_http: الموقع يعمل بـhttp غير المشفر",
           "kind": "fact",
           "evidence_url": "http://petrosport.com/",
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4457,13 +4684,13 @@
           "text": "signal online_sales_gap: لا ذكر لطلب أو حجز أونلاين في 4 صفحة مفحوصة",
           "kind": "fact",
           "evidence_url": "https://www.gwmc.ps/ar",
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         },
         {
           "text": "reply or purchase is possible, never promised",
           "kind": "expectation",
           "evidence_url": null,
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         }
       ],
       "unknowns": {
@@ -4489,5 +4716,5 @@
     }
   ],
   "fallen_drafts": [],
-  "quality_brief": "من 30 مسودة بقي 0 قوية فعلاً، 6 ضعيفة، وسقط 0 بالناقد الشرس؛ أُرسل 0.\n- http لحاله سبب ضعيف: تفعيل https كبسة مجانية ما بتبرر 150 بالشهر\n- غياب طلب أونلاين ما بيقنع شركة ذخائر/عقارية/أدوية/استثمار\n- القوي: توظيف تقني، توسع، أو بيع للجمهور بلا طلب\nالترشيح: اعرض القوية على محمد أولاً، والضعيفة ما تنبعت قبل سبب أقوى"
+  "quality_brief": "من 30 مسودة بقي 1 قوية فعلاً، 8 ضعيفة، وسقط 0 بالناقد الشرس؛ أُرسل 0.\n- http لحاله سبب ضعيف: تفعيل https كبسة مجانية ما بتبرر 150 بالشهر\n- غياب طلب أونلاين ما بيقنع شركة ذخائر/عقارية/أدوية/استثمار\n- القوي: توظيف تقني، توسع، أو بيع للجمهور بلا طلب\nالترشيح: اعرض القوية على محمد أولاً، والضعيفة ما تنبعت قبل سبب أقوى"
 }
