@@ -1,53 +1,12 @@
 {
-  "at": "2026-12-26T20:00:06.123811+00:00",
+  "at": "2026-12-26T23:30:19.960300+00:00",
   "integrity_ok": true,
   "advisors": {
     "groq_teacher": "selected",
     "gemini_judge": "selected",
     "fallback": "deterministic rules (knowledge.py)"
   },
-  "processed": [
-    {
-      "id": "github-135-3a6a69",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port open for weighted interval scheduling with a job",
-      "source": "github-radar",
-      "rasid": {
-        "score": 45,
-        "checks": {
-          "paid": true,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: yes (25/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 25.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 25.0,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    }
-  ],
+  "processed": [],
   "autonomous_prospecting": {
     "ran": false,
     "reason": "not due (age 0d, strong 1)",
@@ -66,11 +25,11 @@
     "submitted": 0,
     "accepted": 59
   },
-  "quality_brief": "دورة الدماغ: 0 مقبولة، 1 مرفوضة، أُرسل 0.\n- الصيد الذاتي: not due (age 0d, strong 1)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
+  "quality_brief": "دورة الدماغ: 0 مقبولة، 0 مرفوضة، أُرسل 0.\n- الصيد الذاتي: not due (age 0d, strong 1)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
   "summary": {
-    "intake": 1,
+    "intake": 0,
     "accepted": 0,
-    "rejected": 1,
+    "rejected": 0,
     "returned": 0
   }
 }
