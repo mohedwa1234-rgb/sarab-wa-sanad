@@ -35,6 +35,7 @@ from pathlib import Path
 from . import knowledge as K
 from . import quality as Q
 from .instant_scan import scan_files
+from .self_heal import repair as integrity_repair
 from .self_heal import verify as integrity_verify
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -65,7 +66,7 @@ def intake(root=ROOT):
     if radar.exists():
         import re
         for line in radar.read_text(encoding="utf-8").splitlines():
-            m = re.match(r"- \[(\d+)\] \[(.+)\]\((https://[^)]+)\)"
+            m = re.match(r"- \[(?:NEW )?(\d+)\] \[(.+)\]\((https://[^)]+)\)"
                          r" — (.+)", line)
             if m:
                 opps.append({
@@ -228,7 +229,35 @@ def saigh_draft(opp, scored):
 
 
 # ---------- ميزان judging ----------
-def mizan_judge(opp, scored, draft, returns=0):
+def mizan_brain_vote(opp, scored, draft, env=None, picker=None):
+    """Gemini/Groq vote inside ميزان via mind.pick index contract.
+
+    The brain may only tighten the rules verdict (accept -> return
+    -> reject), never loosen it: hard rejects and quality problems
+    stay rejected whatever the model says. No key / quota / invalid
+    answer = safe fallback to rules, recorded honestly.
+    """
+    env = os.environ if env is None else env
+    if not (env.get("GEMINI_API_KEY") or env.get("GROQ_API_KEY")):
+        return None, "no_key_rules_fallback"
+    if picker is None:
+        from . import mind
+        picker = mind.pick
+    options = {"verdict": ["accept", "return", "reject"],
+               "score_band": [str(scored.get("score", 0) // 20)],
+               "title": [str(opp.get("title", ""))[:120]],
+               "amount_usdc": [str(draft.get("amount_usdc"))]}
+    try:
+        answer, status = picker("mizan", {"verdict": 3}, options,
+                                env, date.today())
+    except Exception as exc:
+        return None, f"error:{type(exc).__name__}_rules_fallback"
+    if not answer or "verdict" not in answer:
+        return None, f"{status}_rules_fallback"
+    return options["verdict"][answer["verdict"]], status
+
+
+def mizan_judge(opp, scored, draft, returns=0, env=None, picker=None):
     """Final judge: accept / return (max 2) / reject, with reasons.
     Quality bar: measured proof, bilingual, honest positioning."""
     if scored["rejects"]:
@@ -249,8 +278,15 @@ def mizan_judge(opp, scored, draft, returns=0):
             return "reject", "quality failed after returns: " + \
                 "; ".join(problems)
         return "return", "; ".join(problems)
-    return "accept", (f"score {scored['score']}/100, bilingual, "
-                      "price within official cap, honest positioning")
+    vote, vote_status = mizan_brain_vote(opp, scored, draft, env,
+                                         picker)
+    base = (f"score {scored['score']}/100, bilingual, "
+            "price within official cap, honest positioning")
+    if vote == "reject":
+        return "reject", base + f"; brain judge reject ({vote_status})"
+    if vote == "return" and returns < K.QUALITY["mizan_max_returns"]:
+        return "return", base + f"; brain judge return ({vote_status})"
+    return "accept", base + f"; brain vote={vote} ({vote_status})"
 
 
 # ---------- سند execution ----------
@@ -358,10 +394,29 @@ def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
     cycle = {"at": now, "integrity_ok": integrity["ok"],
              "advisors": advisor_status(env), "processed": []}
     if not integrity["ok"]:
-        cycle["refused"] = ("damaged mind: integrity check failed; "
-                            "no work until self-heal repairs")
-        cycle["damaged"] = integrity["damaged"]
-        return cycle
+        # Self-heal first (approved 2026-12-27): quarantine +
+        # restore proven bytes + re-verify; escalate what cannot
+        # be proven. Work only on a re-verified mind.
+        try:
+            healed = integrity_repair(root)
+        except Exception as exc:
+            healed = {"ok": False, "unrepaired": integrity["damaged"],
+                      "error": type(exc).__name__}
+        cycle["self_heal"] = {k: healed.get(k) for k in
+                              ("ok", "repaired", "unrepaired",
+                               "quarantined", "error") if k in healed}
+        integrity = integrity_verify(root)
+        cycle["integrity_ok"] = integrity["ok"]
+        if not integrity["ok"]:
+            cycle["refused"] = ("damaged mind: self-heal could not "
+                                "prove repair; escalated to Mohammed")
+            cycle["damaged"] = integrity["damaged"]
+            cycle["escalation"] = {"to": "Mohammed",
+                                   "reason": "unrepaired integrity "
+                                             "damage",
+                                   "unrepaired": healed.get(
+                                       "unrepaired")}
+            return cycle
     opps = intake(root) if opportunities is None else opportunities
     for opp in opps:
         stages = {"id": opp.get("id"), "title": opp.get("title"),
@@ -371,7 +426,7 @@ def run_cycle(root=ROOT, opportunities=None, env=None, now=None,
         draft = saigh_draft(opp, scored)
         stages["saigh"] = {"amount_usdc": draft["amount_usdc"],
                            "bilingual": draft["bilingual"]}
-        decision, reason = mizan_judge(opp, scored, draft)
+        decision, reason = mizan_judge(opp, scored, draft, env=env)
         stages["mizan"] = {"decision": decision, "reason": reason}
         if decision == "accept":
             done = sanad_execute(opp)
