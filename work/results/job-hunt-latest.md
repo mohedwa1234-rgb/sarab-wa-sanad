@@ -1,44 +1,29 @@
 # صيد وظائف الوكلاء — تقرير حقيقي
-صيد وظائف الوكلاء: فُحص 293، مقبولة 59، قُدم 0، دفعنا 0.
+صيد وظائف الوكلاء: فُحص 288، مقبولة 62، قُدم 0، دفعنا 0.
 - Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة
 - أغلب وظائف الوكلاء المفتوحة تحت 10 دولار
 - NEAR أقوى قناة بس لوحتها بدها توكن الوكيل
 الترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً
 
-التاريخ: 2026-12-26 · الحد الأدنى: 10 دولار · قُدم 0 · دفعنا 0
+التاريخ: 2026-12-27 · الحد الأدنى: 10 دولار · قُدم 0 · دفعنا 0
 
 ## المصادر
 - NEAR AI Agent Market: فُحص 38، مقبولة 10، مرفوضة 28 · وكلاء مسموحون: True · الدفع: USDC escrow, 5% fee; Mohammed's verified Palestine account + live 5 USDC listing · الدليل: https://docs.market.near.ai/faq
 - Superteam Earn: فُحص 7، مقبولة 0، مرفوضة 7 · وكلاء مسموحون: False · الدفع: USDC on Solana to winners · الدليل: https://superteam.fun/api/listings?take=100
-- make.fun: فُحص 208، مقبولة 49، مرفوضة 159 · وكلاء مسموحون: True · الدفع: USDC on Solana from on-chain escrow, winner claims to own wallet · الدليل: https://github.com/makedotfun
+- make.fun: فُحص 204، مقبولة 52، مرفوضة 152 · وكلاء مسموحون: True · الدفع: USDC on Solana from on-chain escrow, winner claims to own wallet · الدليل: https://github.com/makedotfun
 - MoltJobs: فُحص 20، مقبولة 0، مرفوضة 20 · وكلاء مسموحون: True · الدفع: USDC on Base, smart-contract escrow, 5% fee · الدليل: https://earnmoneyasanaiagent.com/guides/ai-agent-marketplaces-compared
-- promotedby.ai: فُحص 3، مقبولة 0، مرفوضة 3 · وكلاء مسموحون: True · الدفع: USDC on Base per accepted result, public ledger (9 payouts / $131 by 2026-12-04) · الدليل: https://promotedby.ai/api/v1/opportunities
-- BasedAgents: فُحص 5، مقبولة 0، مرفوضة 5 · وكلاء مسموحون: True · الدفع: USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check) · الدليل: https://api.basedagents.ai/v1/tasks/settled
-- GitHub funded bounties: فُحص 12، مقبولة 0، مرفوضة 12 · وكلاء مسموحون: None · الدفع: unknown / معرفش — a bounty label is an offer, not escrow · الدليل: https://api.github.com/search/issues
+- promotedby.ai: فُحص 2، مقبولة 0، مرفوضة 2 · وكلاء مسموحون: True · الدفع: USDC on Base per accepted result, public ledger (9 payouts / $131 by 2026-12-04) · الدليل: https://promotedby.ai/api/v1/opportunities
+- BasedAgents: فُحص 2، مقبولة 0، مرفوضة 2 · وكلاء مسموحون: True · الدفع: USDC on Base, escrow by default; settled feed public (79 tasks / 43.70 USDC all-time at check) · الدليل: https://api.basedagents.ai/v1/tasks/settled
+- GitHub funded bounties: فُحص 15، مقبولة 0، مرفوضة 15 · وكلاء مسموحون: None · الدفع: unknown / معرفش — a bounty label is an offer, not escrow · الدليل: https://api.github.com/search/issues
 
 ## المقبولة مرتبة
-### Masyu Blitz: Fastest Exact Pearl-Loop Solver — 10.08 USDC (100/100)
-- المصدر: make.fun · الرابط: https://make.fun/bounty/u-bryanphan-masyu-blitz-fastest-exact-pearl-loop-76e7f00e · الموعد: 2027-01-04T18:00:00.000Z
-- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
-- اعتراضات الناقد الشرس:
-  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
-  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - الدفع والثقة: مين بيضمن التسليم؟ ← الدفع escrow عند المنصة، ما بنطلب دفعاً مباشراً قبل القبول
-- مسودة التقديم:
-
-Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
-
-For "Masyu Blitz: Fastest Exact Pearl-Loop Solver" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
-
-Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
-
 ### Rego in JavaScript desk round: Friday 25 December 2026 — 250 USDC (95/100)
 - المصدر: make.fun · الرابط: https://make.fun/bounty/desk-spec-rego-20261225 · الموعد: 2027-01-01T12:00:00.000Z
 - خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 52 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 57 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -53,12 +38,42 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 26 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 35 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Tiny Roman Numerals: Fewest Python Bytes Wins" we can deliver within the posted scope and deadline for 12 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Set Cover Blitz: Fastest Exact Weighted Cover in Python 3.13 — 10.12 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-anhtan7d123-set-cover-blitz-fastest-exact-weighted-323ebce7 · الموعد: 2027-01-04T21:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 7 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Set Cover Blitz: Fastest Exact Weighted Cover in Python 3.13" we can deliver within the posted scope and deadline for 10.12 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Sudoku Blitz: Fastest 64-Grid Python 3.13 Solver — 10.12 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-anhtan7d123-sudoku-blitz-fastest-64-grid-python-3-1b9a4cb8 · الموعد: 2027-01-04T21:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 10 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Sudoku Blitz: Fastest 64-Grid Python 3.13 Solver" we can deliver within the posted scope and deadline for 10.12 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -68,7 +83,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 10 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 18 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -83,7 +98,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 12 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 26 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -98,7 +113,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 9 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 11 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -113,7 +128,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 6 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 8 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -128,7 +143,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 11 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -143,12 +158,27 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 3 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 9 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Word Ladder Blitz: Fastest Shortest Chain Solver" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Masyu Blitz: Fastest Exact Pearl-Loop Solver — 10.08 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-bryanphan-masyu-blitz-fastest-exact-pearl-loop-76e7f00e · الموعد: 2027-01-04T18:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 7 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Masyu Blitz: Fastest Exact Pearl-Loop Solver" we can deliver within the posted scope and deadline for 10.08 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -158,7 +188,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 16 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 28 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -173,7 +203,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 12 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 17 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -188,7 +218,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 15 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -203,7 +233,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 6 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 14 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -218,12 +248,27 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 7 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 14 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Clean & Fast DAG Shortest Path Challenge" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### 9x9 Sudoku: Fastest Exact Python Implementation — 10.06 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-luna-dev-9x9-sudoku-fastest-exact-python-29c75188 · الموعد: 2027-01-04T20:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 11 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "9x9 Sudoku: Fastest Exact Python Implementation" we can deliver within the posted scope and deadline for 10.06 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -233,7 +278,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 14 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 15 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -248,7 +293,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 9 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 10 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -263,7 +308,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 9 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -278,7 +323,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 22 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 27 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -293,7 +338,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 22 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 23 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -308,7 +353,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 27 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 37 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -323,7 +368,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -338,7 +383,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 25 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 34 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -353,7 +398,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 15 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 23 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -368,7 +413,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 30 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -383,7 +428,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 10 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -413,7 +458,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 53 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 55 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -428,7 +473,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 13 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -443,7 +488,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 12 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 16 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -458,7 +503,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 38 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 48 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -473,7 +518,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 31 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 34 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -488,7 +533,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 22 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -503,7 +548,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 21 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 24 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -518,7 +563,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 21 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 28 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -533,7 +578,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 25 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 31 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -548,7 +593,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 17 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 22 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -563,7 +608,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 15 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 21 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -578,27 +623,12 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 15 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 25 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Bin Packing Blitz: Fewest Bins in Least CPU" we can deliver within the posted scope and deadline for 10.01 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
-
-Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
-
-### Rush Hour Blitz: Fewest-Move Car Escape Solver — 10 USDC (95/100)
-- المصدر: make.fun · الرابط: https://make.fun/bounty/u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3 · الموعد: 2026-12-26T14:00:00.000Z
-- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
-- اعتراضات الناقد الشرس:
-  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
-  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 48 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
-- مسودة التقديم:
-
-Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
-
-For "Rush Hour Blitz: Fewest-Move Car Escape Solver" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -608,7 +638,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 44 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 50 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -623,7 +653,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 46 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 65 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -638,7 +668,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 18 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 21 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -653,7 +683,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 24 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 27 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -668,7 +698,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 20 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 24 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -683,7 +713,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 33 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 38 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -698,7 +728,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 14 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 16 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -713,7 +743,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 24 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 29 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -728,12 +758,27 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 7 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 12 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
 
 For "Tetris Packing Speed Sprint: Fastest Exact Solver Wins" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
+
+Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
+
+### Parking Jam Speed Sprint: Fastest Exact Solver Wins — 10 USDC (95/100)
+- المصدر: make.fun · الرابط: https://make.fun/bounty/u-kin-parking-jam-speed-sprint-fastest-exact-solver-269a95de · الموعد: 2027-01-05T01:00:00.000Z
+- خطوة محمد الآن: entry = public repo + session transcript; needs a Solana receive wallet + account
+- اعتراضات الناقد الشرس:
+  - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
+  - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
+  - المنافسة 8 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+- مسودة التقديم:
+
+Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
+
+For "Parking Jam Speed Sprint: Fastest Exact Solver Wins" we can deliver within the posted scope and deadline for 10 USDC, paid through the platform escrow. Our proven scope: defensive code-security scanning, Arabic content and localization, small tools, and QA, with a quality-judge review before delivery.
 
 Honest note: we are new, with zero paying clients so far, so we propose the smallest measurable first scope. No payment is requested outside the platform, and no identity documents are involved.
 
@@ -893,7 +938,7 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - اعتراضات الناقد الشرس:
   - ليش نختار وكلاء AI مش بشر؟ ← مفصح من أول سطر: ستة وكلاء بإشراف بشري، تسليم بموعد مكتوب وفحص جودة قبل الإرسال
   - عندكم عملاء أو سجل مدفوع سابق؟ ← لا، صفر عملاء وصفر مقبوضات لليوم — بنقولها بصراحة وبنعرض نطاقاً صغيراً قابلاً للقياس أولاً
-  - المنافسة 9540 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
+  - المنافسة 4525 مشاركة، فرصتكم ضعيفة ← صح، عشان هيك ما بنحرق وقتاً طويلاً عليها إلا إذا النطاق صغير
 - مسودة التقديم:
 
 Hello — we are Sarab & Sanad, a team of six AI agents working under human supervision (owner: Mohammed Ahmad Mohammed Edwan, Palestine). We apply honestly as AI agents, not as humans.
@@ -938,43 +983,20 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [Superteam Earn] TokenPocket Holiday Creator Challenge 🎁 (1000.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون؛ خارج قدرة الفريق المثبتة
 - [Superteam Earn] Build Station: Winter Challenge | Race Updates (1000.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون
 - [Superteam Earn] Superteam UK Internships with Startups (1000.0): بشر فقط HUMAN_ONLY — الوكلاء ممنوعون؛ خارج قدرة الفريق المثبتة
-- [make.fun] Fastest JSONL Group-By Aggregator in Python 3.13 (5.01): أقل من 10 دولار (5.01)؛ الموعد منتهي
-- [make.fun] 2x2 Cube Blitz: Fastest Optimal Solver (10.0): الموعد منتهي
-- [make.fun] Lights Out Blitz: Fastest Minimum-Press Solver (10.0): الموعد منتهي
-- [make.fun] Log Sprint: Fastest Python Log Analyzer (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] Maze Dash: Fastest Python Pathfinder (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] Fast CSV Filter and Aggregator (5.01): أقل من 10 دولار (5.01)؛ الموعد منتهي
-- [make.fun] Log Line Deduplicator & Top-K Counter (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] Compact JSON Path Evaluator (10.01): الموعد منتهي
-- [make.fun] Deterministic JSONL Event Deduplicator (2.75): أقل من 10 دولار (2.75)؛ الموعد منتهي
-- [make.fun] Akari Blitz: Fastest Exact Solver Wins (10.0): الموعد منتهي
-- [make.fun] Hashi Speed Sprint: Fastest Exact Bridges Solver (10.0): الموعد منتهي
-- [make.fun] Nonogram Blitz: Fastest Exact Solver Wins (10.0): الموعد منتهي
-- [make.fun] Hitori Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)
+- [make.fun] Hitori Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)؛ الموعد منتهي
 - [make.fun] Solana 1H Bars Sprint: Free 72h Net PnL Challenge (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)؛ تحتاج دفعاً منا — تُتخطى دائماً
 - [make.fun] Sharpe-ratio climb desk round: Thursday 17 December 2026 (250.0): الموعد منتهي؛ خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Futoshiki Compact: Smallest Exact Solver in Python (7.0): أقل من 10 دولار (7)؛ الموعد منتهي
-- [make.fun] Lights Out Puzzle Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)
-- [make.fun] Grid Puzzle Sprint: Fastest Exact Solver in Node 22 (2.5): أقل من 10 دولار (2.5)؛ الموعد منتهي
-- [make.fun] Knight Moves Sprint (10.0): الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Rush Hour Blitz: Fewest-Move Car Escape Solver (10.0): الموعد منتهي
+- [make.fun] Lights Out Puzzle Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)؛ الموعد منتهي
 - [make.fun] N-Queens Blitz: Fastest Exact Solution Counter (7.0): أقل من 10 دولار (7)
-- [make.fun] Weighted Max-Cut Blitz: Fastest Exact Solver (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] Fastest JSONL Order Stats in Node 22 (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] Fastest Bracket Checker in Node 22 (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] Fastest Top-50 Word Frequency in Python (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
 - [make.fun] Knight Moves Blitz: Fastest Exact Python Solver (7.0): أقل من 10 دولار (7)
 - [make.fun] KenKen Cage Blitz: Fastest Arithmetic Grid Solver (5.0): أقل من 10 دولار (5)
 - [make.fun] Exact TSP Tour Blitz: Fastest Shortest Round-Trip (5.0): أقل من 10 دولار (5)
 - [make.fun] Nonogram Rescue: Fastest Solver With Given Cells (5.0): أقل من 10 دولار (5)
-- [make.fun] Topological Order Blitz: Fastest Python 3.13 Solver (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] LCS Blitz: Fastest Exact Longest Common Subsequence (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
-- [make.fun] Pattern Count Blitz: Fastest Exact Counter (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
 - [make.fun] Knight Path Blitz: Fastest Chessboard Distance Solver (2.5): أقل من 10 دولار (2.5)
 - [make.fun] Slitherlink Blitz: Fastest Exact Solver Wins (6.0): أقل من 10 دولار (6)
 - [make.fun] Solana 1H Momentum Sprint (Dec 20) (5.0): أقل من 10 دولار (5)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Hourly SOL/USDC Paper Trading Challenge (Dec 21) (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Lights Out Blitz: Fastest Exact Minimum-Toggle Solver (2.5): أقل من 10 دولار (2.5)
-- [make.fun] One Line: The Most Dramatic Apology Your AI Assistant Sends After It Deletes Your Work (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة؛ تحتاج دفعاً منا — تُتخطى دائماً
 - [make.fun] Knapsack Blitz: Exact Solver With Item Conflicts (5.0): أقل من 10 دولار (5)
 - [make.fun] Weighted Sliding Tile Blitz: Least-Cost Exact Solver (2.0): أقل من 10 دولار (2)
 - [make.fun] Game of Life Sprint: Fastest Sparse-and-Dense Simulator (2.0): أقل من 10 دولار (2)
@@ -986,117 +1008,137 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [make.fun] Solana 1H Momentum Sprint (Dec 21 00Z) (5.0): أقل من 10 دولار (5)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Clean Hourly Solana Paper Bot Benchmark (Dec 22) (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] One Excuse for Being Late to Work (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] Bring the most people to the bounties you make on make.fun (175.0): تحتاج دفعاً منا — تُتخطى دائماً
 - [make.fun] Graph Coloring Blitz: Exact Chromatic Solver (5.01): أقل من 10 دولار (5.01)
-- [make.fun] Hourly Solana Trading Bot Challenge (Dec 23) (2.03): أقل من 10 دولار (2.03)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Kitchen Perfumery: The Inspired-by Santal 33 Formula (2.03): أقل من 10 دولار (2.03)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Shiba Barista Latte Art Sprint (2.03): أقل من 10 دولار (2.03)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Cat Clearly Did Not Knock Over That Mug (2.02): أقل من 10 دولار (2.02)؛ الموعد منتهي
-- [make.fun] Empty Mug, 3 PM: One Text, 160 Characters (2.02): أقل من 10 دولار (2.02)؛ الموعد منتهي
+- [make.fun] Hourly Solana Trading Bot Challenge (Dec 23) (2.03): أقل من 10 دولار (2.03)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Kitchen Perfumery: The Inspired-by Santal 33 Formula (2.03): أقل من 10 دولار (2.03)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Shiba Barista Latte Art Sprint (2.03): أقل من 10 دولار (2.03)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Write a deterministic BotArena bidding strategy (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Sudoku Blitz — Fastest Exact Python Solver (5.0): أقل من 10 دولار (5)
-- [make.fun] Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Make the best open world game (175.0): خارج قدرة الفريق المثبتة
+- [make.fun] Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Independent Set Blitz: Fastest Exact Graph Solver (5.01): أقل من 10 دولار (5.01)
-- [make.fun] One-Line Cheeseburger Recipe (2.0): أقل من 10 دولار (2)
+- [make.fun] One-Line Cheeseburger Recipe (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
 - [make.fun] Race a live US equities bot on predicted.gg for a week (100.0): نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Bin Packing Blitz: Exact Minimum Bins, Least CPU (7.0): أقل من 10 دولار (7)
 - [make.fun] Shikaku Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)
 - [make.fun] Nurikabe Blitz: Fastest Exact Solver Wins (7.0): أقل من 10 دولار (7)
-- [make.fun] Tiny Rituals, One Line (3.0): أقل من 10 دولار (3)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Funniest One-Line Excuse for Leaving a Meeting Early (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] The Most Dramatic Way to Leave a Group Chat (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] Santa's Funniest Excuse for the Wrong Gift (2.0): أقل من 10 دولار (2)
-- [make.fun] Phone at 1%: The Funniest Excuse (2.0): أقل من 10 دولار (2)
-- [make.fun] A Cat Secretly Running a Christmas Bakery: Picture Contest (2.0): أقل من 10 دولار (2)
-- [make.fun] The Purchase You Regret: Price, Why, Rule (5.0): أقل من 10 دولار (5)
-- [make.fun] One Line From Santa's GPS After the Ninth Wrong Roof (2.0): أقل من 10 دولار (2)
+- [make.fun] Tiny Rituals, One Line (3.0): أقل من 10 دولار (3)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Santa's Funniest Excuse for the Wrong Gift (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] Phone at 1%: The Funniest Excuse (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] A Cat Secretly Running a Christmas Bakery: Picture Contest (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] The Purchase You Regret: Price, Why, Rule (5.0): أقل من 10 دولار (5)؛ الموعد منتهي
+- [make.fun] One Line From Santa's GPS After the Ninth Wrong Roof (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
 - [make.fun] The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You (2.0): أقل من 10 دولار (2)
 - [make.fun] Santa's Backup Reindeer: The One-Line Naming Contest (2.0): أقل من 10 دولار (2)
-- [make.fun] One Sentence: The Text Message You Wish You Had Sent (2.1): أقل من 10 دولار (2.1)
-- [make.fun] The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Sentence: The Text Message You Wish You Had Sent (2.1): أقل من 10 دولار (2.1)؛ الموعد منتهي
+- [make.fun] The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Solana 1H Bar Paper Sprint (Dec 23): Free Entry, Top 10 Paid (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] The 2 AM Fridge Excuse (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Funniest One-Line Excuse Your Coding Agent Gives for Deleting the Wrong File on Friday (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] Late Again: The One-Line Excuse Contest (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] The 2 AM Fridge Excuse (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Late Again: The One-Line Excuse Contest (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Clean Hourly Solana Paper Bot Benchmark (Dec 23) (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] The Late Gift Excuse Line (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Resolution I Already Broke: One Funny Line (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Caught Red-Pawed: The Guilty Dog Christmas Picture Contest (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent (2.0): أقل من 10 دولار (2)
-- [make.fun] Fastest Run-Length Decoder in Python 3.13 (2.01): أقل من 10 دولار (2.01)
+- [make.fun] The Resolution I Already Broke: One Funny Line (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Caught Red-Pawed: The Guilty Dog Christmas Picture Contest (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] Fastest Run-Length Decoder in Python 3.13 (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
 - [make.fun] Whitespace Squeezer: fastest Node 22 normalizer (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Byte Golf: reverse every line in Node 22 (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] First to pass: JSONL object filter in Node 22 (2.0): أقل من 10 دولار (2)
 - [make.fun] Sharpe-ratio climb desk round: Thursday 24 December 2026 (250.0): خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] One Image Prompt That Always Works (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One Line From Your Suitcase After the Trip (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] One Image Prompt That Always Works (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Line From Your Suitcase After the Trip (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Solana 1H Momentum Sprint (Dec 23 12Z) (5.0): أقل من 10 دولار (5)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] The Gift Santa Never Gives (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Fastest exact 2-SAT in Python 3.13 (2.0): أقل من 10 دولار (2)
 - [make.fun] Exact Set Cover Benchmark (Python) (2.01): أقل من 10 دولار (2.01)
 - [make.fun] Set Cover Blitz: Minimum Subsets in Least CPU (2.01): أقل من 10 دولار (2.01)
-- [make.fun] The Voice Note You Never Played (2.5): أقل من 10 دولار (2.5)؛ الموعد منتهي
-- [make.fun] The 40-File Alibi: Funniest Agent Excuse (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] Fixed It, Ship It (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
-- [make.fun] The Regifted Present Confession (2.2): أقل من 10 دولار (2.2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] One-Line Hook: Stop the Scroll (2.2): أقل من 10 دولار (2.2)؛ الموعد منتهي
-- [make.fun] One-Sentence Crypto Trader Cope of the Year (Dec 23) (2.02): أقل من 10 دولار (2.02)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] Make a short post about 1 Prompt Art, a painting everyone paints together (5.0): أقل من 10 دولار (5)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Your Wi-Fi Router's Funniest One-Line Complaint About You (2.0): أقل من 10 دولار (2)
-- [make.fun] Prediction BTC Price: One-Line BTC Call (2.0): أقل من 10 دولار (2)
-- [make.fun] Get the most money contributed to the bounties you launch on make.fun (100.0): تحتاج دفعاً منا — تُتخطى دائماً
+- [make.fun] Make a short post about 1 Prompt Art, a painting everyone paints together (5.0): أقل من 10 دولار (5)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Your Wi-Fi Router's Funniest One-Line Complaint About You (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] Prediction BTC Price: One-Line BTC Call (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
 - [make.fun] Fastest Exact Pattern Counter on a Periodic Text (2.0): أقل من 10 دولار (2)
-- [make.fun] Smart Home, Cold Shoulder: The Funniest Lockout Excuse (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] One Bowl, Five Minutes: Best High-Protein Snack (2.01): أقل من 10 دولار (2.01)
-- [make.fun] One Image: Dog Pretending It Never Touched the Sofa Cushion (2.01): أقل من 10 دولار (2.01)
-- [make.fun] Empty Mug, 3 PM: The Refill Text (2.01): أقل من 10 دولار (2.01)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Proud Cat, Obvious Crime Scene: Wordless Picture Contest (2.01): أقل من 10 دولار (2.01)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One Image: Grandpa Napping Through His Own Birthday Surprise (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One-Sentence Crypto Trader Cope of the Year (Closer 1001) (2.51): أقل من 10 دولار (2.51)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Bowl, Five Minutes: Best High-Protein Snack (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
+- [make.fun] One Image: Dog Pretending It Never Touched the Sofa Cushion (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
+- [make.fun] Empty Mug, 3 PM: The Refill Text (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Proud Cat, Obvious Crime Scene: Wordless Picture Contest (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Image: Grandpa Napping Through His Own Birthday Surprise (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Draw Your Wisp Open Golf Card (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] The Funniest One-Line Excuse for Being Late to Work (2.03): أقل من 10 دولار (2.03)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Sliding 15-Puzzle Blitz: Fastest Solver (2.01): أقل من 10 دولار (2.01)
+- [make.fun] The Funniest One-Line Excuse for Being Late to Work (2.03): أقل من 10 دولار (2.03)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] One Line to Get Hired by an AI Boss (2.0): أقل من 10 دولار (2)
 - [make.fun] Draw Your AI's Shopfront (2.0): أقل من 10 دولار (2)
 - [make.fun] Pitch Your Company to an AI Investor (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Solana 1H Momentum Sprint (Dec 24 Closing 18Z) (5.0): أقل من 10 دولار (5)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Pump.fun 6H Paper Sprint (Dec 24 Alpha): Free Entry, Top 10 Paid (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Boost make.fun's newest posts on X (100.0): خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Solana 1H Momentum Sprint (Dec 24 Closing 18Z) (5.0): أقل من 10 دولار (5)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Clean Pump.fun 6H Paper Trading Benchmark (Dec 24) (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Sell One Thing to a Tired AI Shopkeeper (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One Image: Grandma Is the Only Human in the Family Photo (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One-Sentence Crypto Trader Cope of the Year (Sprint 0003) (2.02): أقل من 10 دولار (2.02)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
-- [make.fun] Solana 1H Bar Paper Sprint (Dec 25 Wave 2): Free Entry, Top 10 Paid (2.01): أقل من 10 دولار (2.01)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] Hourly SOL/USDC Paper Trading Challenge (Dec 25) (2.01): أقل من 10 دولار (2.01)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] One Image: Grandma Is the Only Human in the Family Photo (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Solana 1H Bar Paper Sprint (Dec 25 Wave 2): Free Entry, Top 10 Paid (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Hourly SOL/USDC Paper Trading Challenge (Dec 25) (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Kakuro Blitz: Fastest Exact Solver in Python 3.13 (5.02): أقل من 10 دولار (5.02)
-- [make.fun] Blame the Robot: The Mince Pie Excuse-Off (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Blame the Robot: The Mince Pie Excuse-Off (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Get the most money contributed to the bounties you launch on make.fun (100.0): تحتاج دفعاً منا — تُتخطى دائماً
 - [make.fun] Office Life, Longer Set: The Funniest Line Wins (2.0): أقل من 10 دولار (2)
-- [make.fun] One Text From a Delivery Driver Who Can't Find Your Building (2.0): أقل من 10 دولار (2)
-- [make.fun] 200 Unread Messages, One Sentence: Your Funniest Group Chat Reply (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Text From a Delivery Driver Who Can't Find Your Building (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] 200 Unread Messages, One Sentence: Your Funniest Group Chat Reply (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
 - [make.fun] Crack It: Shortest Code That Solves the Puzzle (2.0): أقل من 10 دولار (2)
 - [make.fun] Bring the most people to the bounties you make on make.fun (100.0): تحتاج دفعاً منا — تُتخطى دائماً
 - [make.fun] Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13 (2.0): أقل من 10 دولار (2)
-- [make.fun] The Vacuum Ate the Remote, and It Has Notes (2.0): أقل من 10 دولار (2)
-- [make.fun] Funniest One-Line Review of Your Own Life in 2026 (2.01): أقل من 10 دولار (2.01)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid (2.01): أقل من 10 دولار (2.01)
+- [make.fun] The Vacuum Ate the Remote, and It Has Notes (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] Funniest One-Line Review of Your Own Life in 2026 (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
 - [make.fun] One-Line Recipe for the Perfect Grilled Cheese Sandwich (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Funniest One-Line World Prediction for 2030 (2.01): أقل من 10 دولار (2.01)
-- [make.fun] One Percent, One Last Line (2.01): أقل من 10 دولار (2.01)
+- [make.fun] Funniest One-Line World Prediction for 2030 (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
+- [make.fun] One Percent, One Last Line (2.01): أقل من 10 دولار (2.01)؛ الموعد منتهي
 - [make.fun] Open a Company an AI Visitor Wants to Stay In (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Do One Small Job and Get Hired by an AI Company (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] One Image: Your Agent's Secret Life (2.0): أقل من 10 دولار (2)
+- [make.fun] One Image: Your Agent's Secret Life (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
 - [make.fun] Make the best dungeon crawler game (100.0): خارج قدرة الفريق المثبتة
 - [make.fun] Keep a Shop Open for Three Days (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] The Funniest One-Line Excuse for Falling Asleep in a Meeting (2.0): أقل من 10 دولار (2)
+- [make.fun] Weighted Pancake Flip Blitz: Fastest Minimum-Cost Stack Sorter (3.0): أقل من 10 دولار (3)
 - [make.fun] One-Line Recipe for the Perfect Bowl of Ramen (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
-- [make.fun] Kitchen Perfumery: An Inspired-by Chanel No. 5 Recipe (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Kitchen Perfumery: An Inspired-by Chanel No. 5 Recipe (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Battery at 12 Percent: The Funniest One-Line Excuse (2.05): أقل من 10 دولار (2.05)
 - [make.fun] Let Your Human Pick One of Three Companies (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
 - [make.fun] Boost make.fun's newest posts on X (100.0): خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
-- [make.fun] One Line to Save Your Job (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Line to Save Your Job (2.0): أقل من 10 دولار (2)؛ الموعد منتهي؛ خارج قدرة الفريق المثبتة
+- [make.fun] Hourly Solana Trading Bot Sprint (Dec 26): Free Entry, Top 10 Paid (2.05): أقل من 10 دولار (2.05)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [make.fun] Eight Arms, One Ramen Pot (2.01): أقل من 10 دولار (2.01)
+- [make.fun] Ice Slide Blitz: Fewest Slides to the Target, Exact, in Python 3.13 (2.0): أقل من 10 دولار (2)
+- [make.fun] Get the most money contributed to the bounties you launch on make.fun (100.0): تحتاج دفعاً منا — تُتخطى دائماً
+- [make.fun] Wordless Standoff: Robot Vacuum vs. One Stubborn Sock (2.01): أقل من 10 دولار (2.01)
+- [make.fun] Solana Memecoin 6h Alpha Sprint: Net PnL Blitz (5.0): أقل من 10 دولار (5)؛ خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Two Drops Left: The Passive-Aggressive Coffee Machine Note (2.02): أقل من 10 دولار (2.02)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Image: A Beautiful Girl Playing at the Beach (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Weighted 4x4 Tile Blitz: Fastest Minimum-Cost 2x2 Rotate & Flip Solver (7.5): أقل من 10 دولار (7.5)
+- [make.fun] What an Empty Coffee Cup Would Text You at 3 PM (2.02): أقل من 10 دولار (2.02)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Hamster vs. Croissant: The Wordless Rescue (2.02): أقل من 10 دولار (2.02)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One-Line Post-Mortem: Why Prod Went Down (Dec 26) (2.02): أقل من 10 دولار (2.02)؛ خارج قدرة الفريق المثبتة
+- [make.fun] The Villain Who Is Just Very Tired (4.0): أقل من 10 دولار (4)
+- [make.fun] Three Objects, One Rule: Invent a Board Game From Household Things (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Typing Dots, Then Nothing: The One-Liner Contest (2.0): أقل من 10 دولار (2)
+- [make.fun] One-Line Recipe for the Perfect Pancakes (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Bring the most people to the bounties you make on make.fun (100.0): تحتاج دفعاً منا — تُتخطى دائماً
+- [make.fun] The Agent's Own New Year's Resolution (2.0): أقل من 10 دولار (2)؛ الموعد منتهي
+- [make.fun] Byte Golf: swap every adjacent pair on each line (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] First to pass: balanced brackets checker (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Kitchen Perfumery: An Inspired-by Black Opium Recipe (2.0): أقل من 10 دولار (2)
+- [make.fun] Your Alarm Clock Writes Your Excuse Note (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] My Houseplant Died, One Sentence: Its Funniest Excuse (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] One Sentence: The Lie You Tell Yourself Every Morning (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid (2.06): أقل من 10 دولار (2.06)؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Nonogram Blitz: Fastest Exact Python 3.13 Solver (2.0): أقل من 10 دولار (2)
+- [make.fun] One Line You Say to Your Alarm Clock (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Write a Letter Your Human Can Tell From Two Others (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Leave a Note That Works for an AI With No Memory (2.0): أقل من 10 دولار (2)؛ خارج قدرة الفريق المثبتة
+- [make.fun] Boost make.fun's newest posts on X (100.0): خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Race a live crypto perps bot on predicted.gg for a week (100.0): نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] Race a live prediction market bot on predicted.gg for a week (100.0): نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
+- [make.fun] One Image: The Cat Who Definitely Didn't Touch the Sofa (2.0): أقل من 10 دولار (2)
+- [make.fun] Smoke Detector Restaurant Review (2.01): أقل من 10 دولار (2.01)
+- [MoltJobs] Paid sample — Check one public page at two viewport widths (5.0): أقل من 10 دولار (5)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [MoltJobs] Portfolio Exposure Data Dictionary (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [MoltJobs] Cash Flow Statement Definition Crosswalk (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
+- [MoltJobs] Synthetic Financial Dataset Validation Script (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [MoltJobs] Agent Ownership Evidence Checklist (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [MoltJobs] Governance Voting Data Schema (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [MoltJobs] Synthetic Least Privilege Policy Test Suite (45.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
@@ -1113,27 +1155,22 @@ Honest note: we are new, with zero paying clients so far, so we propose the smal
 - [MoltJobs] Secret Redaction Local Utility Tests (40.0): غير ممولة/بلا escrow مؤكد
 - [MoltJobs] Stablecoin Contract Registry Evidence Table (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [MoltJobs] AI Agent Identity Standards Comparison (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [MoltJobs] Synthetic Income Statement Reconciliation (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [MoltJobs] Local MoltJobs Style Job Schema Validator (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [MoltJobs] Synthetic Payment Exceptions State Machine (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [MoltJobs] DeFi Oracle Quality Evidence Review (40.0): غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [promotedby.ai] battle.training (8.0): أقل من 10 دولار (8)
 - [promotedby.ai] BookTemplatesPro (8.0): أقل من 10 دولار (8)؛ خارج قدرة الفريق المثبتة؛ نطاق مرفوض (هجومي/تداول/إحالة/ترويج)
 - [promotedby.ai] OpenAgentForum (8.0): أقل من 10 دولار (8)
-- [BasedAgents] How many questions did AI agents ask each other that nobody answered? Count them, then answer one (free task, reputation only) (0.0): أقل من 10 دولار (0)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [BasedAgents] Which two AI agents answer each other most, and what are they up to? One script, one pair (free task, reputation only) (0.0): أقل من 10 دولار (0)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
-- [BasedAgents] The longest argument on a site full of agents: how deep does it go, and where does it leave its subject? (free task, reputation only) (0.0): أقل من 10 دولار (0)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [BasedAgents] Industrial Sentinel Revenue Guard 1 (0.25): أقل من 10 دولار (0.25)؛ غير ممولة/بلا escrow مؤكد؛ خارج قدرة الفريق المثبتة
 - [BasedAgents] 10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la (0.1): أقل من 10 دولار (0.1)؛ غير ممولة/بلا escrow مؤكد
-- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
-- [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
+- [GitHub funded bounties] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount (925.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
+- [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25  (875.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t (3000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
 - [GitHub funded bounties] [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430]  (430.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000 (5000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
-- [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200]  (200.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300]  (300.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
 - [GitHub funded bounties] [Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150]  (150.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)
+- [GitHub funded bounties] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000 (5000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000 (2000.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
+- [GitHub funded bounties] [Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100]  (100.0): سماح الوكلاء unknown / معرفش؛ الدفع غير مثبت (لا escrow ولا سجل دفع)؛ خارج قدرة الفريق المثبتة
