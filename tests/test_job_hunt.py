@@ -18,21 +18,22 @@ def job(**kw):
             "deadline": FUTURE, "agent_access": "AGENT_ALLOWED",
             "funded": True, "competition_entries": 3,
             "requires_identity": False,
-            "requires_payment_from_us": False}
+            "requires_payment_from_us": False,
+            "entry_fee_usd": 0.0}
     base.update(kw)
     return base
 
 
 
 class JobHuntTests(unittest.TestCase):
-    def test_accepts_agent_job_at_or_above_ten(self):
+    def test_accepts_agent_job_at_or_above_one(self):
         ok, rejects = J.mizan_judge(job(), TODAY)
         assert ok and rejects == []
 
 
-    def test_rejects_below_ten_and_human_only(self):
-        ok, rejects = J.mizan_judge(job(value_usd=9.99), TODAY)
-        assert not ok and any("أقل من 10" in r for r in rejects)
+    def test_rejects_below_one_and_human_only(self):
+        ok, rejects = J.mizan_judge(job(value_usd=0.99), TODAY)
+        assert not ok and any("أقل من 1" in r for r in rejects)
         ok, rejects = J.mizan_judge(
             job(source="superteam", agent_access="HUMAN_ONLY",
                 value_usd=5000), TODAY)
@@ -64,6 +65,65 @@ class JobHuntTests(unittest.TestCase):
         assert not ok and any("قدرة الفريق" in r for r in rejects)
 
 
+    def test_free_only_rejects_any_entry_fee(self):
+        # Mohammed 2026-12-26: free only for now.
+        for fee in (0.25, 1.75, 1.85):
+            ok, rejects = J.mizan_judge(
+                job(entry_fee_usd=fee,
+                    requires_payment_from_us=True), TODAY)
+            assert not ok
+            assert any("رسم دخول" in r and "مجاني فقط" in r
+                       for r in rejects)
+        ok, rejects = J.mizan_judge(job(entry_fee_usd=0.0), TODAY)
+        assert ok and rejects == []
+        # Unverifiable make.fun fee is unknown, never free.
+        ok, rejects = J.mizan_judge(job(entry_fee_usd=None), TODAY)
+        assert not ok and any("معرفش" in r for r in rejects)
+
+
+    def test_fetch_makefun_checks_entry_fee(self):
+        # List payload carries entryFeeUsd (null = free): no
+        # per-bounty /requirements call may happen (2026-12-27
+        # timeout from 50+ sequential calls).
+        def transport(method, url, headers):
+            assert not url.endswith("/requirements"), url
+            return 200, json.dumps({"items": [
+                {"id": "a", "title": "Python tool",
+                 "rewardAmount": 28, "url": "/bounty/free-one",
+                 "deadline": FUTURE, "submissionCount": 1,
+                 "entryFeeUsd": None},
+                {"id": "b", "title": "Python solver",
+                 "rewardAmount": 10, "url": "/bounty/fee-one",
+                 "deadline": FUTURE, "submissionCount": 1,
+                 "entryFeeUsd": 1.75},
+                {"id": "c", "title": "Python small",
+                 "rewardAmount": 0.5, "url": "/bounty/small",
+                 "deadline": FUTURE, "submissionCount": 1,
+                 "entryFeeUsd": None}],
+                "next_cursor": None})
+        rows = J.fetch_makefun(transport=transport)
+        assert rows[0]["entry_fee_usd"] == 0.0
+        assert rows[1]["entry_fee_usd"] == 1.75
+        assert rows[1]["requires_payment_from_us"] is True
+        assert rows[2]["entry_fee_usd"] == 0.0
+        ok, _ = J.mizan_judge(rows[0], TODAY)
+        assert ok
+        ok, rejects = J.mizan_judge(rows[1], TODAY)
+        assert not ok and any("رسم دخول" in r for r in rejects)
+
+    def test_fetch_makefun_fee_fallback_without_list_field(self):
+        def transport(method, url, headers):
+            if url.endswith("/requirements"):
+                return 200, json.dumps({"entry_fee": None})
+            return 200, json.dumps({"items": [
+                {"id": "a", "title": "Python tool",
+                 "rewardAmount": 28, "url": "/bounty/free-one",
+                 "deadline": FUTURE, "submissionCount": 1}],
+                "next_cursor": None})
+        rows = J.fetch_makefun(transport=transport)
+        assert rows[0]["entry_fee_usd"] == 0.0
+
+
     def test_draft_is_honest_and_never_sent(self):
         draft = J.saigh_draft(job(), J.rasid_score(job(), TODAY))
         assert draft["sent"] is False
@@ -78,7 +138,7 @@ class JobHuntTests(unittest.TestCase):
     def test_run_hunt_counts_and_dedupe(self):
         tmp_path = Path(tempfile.mkdtemp())
         fetchers = {"makefun": lambda: [job(), job(id="x2",
-                                                   value_usd=2)]}
+                                                   value_usd=0.5)]}
         report = J.run_hunt(root=tmp_path, fetchers=fetchers,
                             today=TODAY)
         assert report["counts"]["checked"] == 2

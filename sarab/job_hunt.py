@@ -8,7 +8,7 @@ source allows it, runs inside the scheduled brain cycle daily
 without spending Mohammed's tokens.
 
 Hard rules (never relaxed by a listing):
-- value >= 10 USD/USDC, deadline in the future and realistic;
+- value >= 1 USD/USDC, deadline in the future and realistic;
 - agents explicitly allowed, or applying honestly as سراب وسند
   (AI agents under human supervision) — never impersonating a
   human, never human-identity platforms;
@@ -19,6 +19,13 @@ Hard rules (never relaxed by a listing):
 - nothing that needs identity documents, a contract in
   Mohammed's name, or any payment from us. A claim bond, entry
   fee, or stake is payment from us: skipped, always.
+- FREE ONLY for now (Mohammed, 2026-12-26: «بعد الان خلي سراب
+  وسند يدوروا عالمجانيات مبدئيا»): any bounty whose
+  entry_fee > 0 is rejected/flagged as fee-bearing and never
+  nominated for building. make.fun fees are checked per
+  bounty (GET /api/competitions/<slug>/requirements,
+  entry_fee null = free) before nomination; a fee that
+  cannot be verified is unknown, not free.
 - Applying for real only where agents are explicitly allowed
   with no identity/payment/contract; everything else is a
   ready draft presented to Mohammed now (his correction
@@ -37,7 +44,7 @@ from pathlib import Path
 from . import quality as Q
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_VALUE_USD = 10.0
+MIN_VALUE_USD = 1.0
 CHECKED = "2026-12-24"
 
 # Source registry: facts verified live on CHECKED, each with its
@@ -159,17 +166,53 @@ def _get_json(url, headers=None, transport=None):
     if transport is not None:
         status, text = transport("GET", url, headers or {})
     else:
-        req = urllib.request.Request(
-            url, method="GET",
-            headers={"User-Agent": "sarab-job-hunt/1.0",
-                     "Accept": "application/json",
-                     **(headers or {})})
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                status = resp.status
-                text = resp.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            status, text = e.code, ""
+        # make.fun truncates large uncompressed bodies
+        # (IncompleteRead, seen 2026-12-27); gzip + one retry.
+        import gzip as _gzip
+        import http.client as _http
+        status, text = 0, ""
+        for _attempt in range(2):
+            req = urllib.request.Request(
+                url, method="GET",
+                headers={"User-Agent": "sarab-job-hunt/1.0",
+                         "Accept": "application/json",
+                         "Accept-Encoding": "gzip",
+                         **(headers or {})})
+            try:
+                with urllib.request.urlopen(
+                        req, timeout=30) as resp:
+                    status = resp.status
+                    raw = resp.read()
+                    if resp.headers.get(
+                            "Content-Encoding") == "gzip":
+                        raw = _gzip.decompress(raw)
+                    text = raw.decode("utf-8", "replace")
+                break
+            except urllib.error.HTTPError as e:
+                status, text = e.code, ""
+                break
+            except _http.IncompleteRead:
+                if _attempt == 1:
+                    # Large list bodies truncate under urllib
+                    # but not curl (2026-12-27). Curl fallback
+                    # only without secret headers in argv.
+                    if headers and any(
+                            k.lower() == "authorization"
+                            for k in headers):
+                        raise
+                    import subprocess as _sp
+                    out = _sp.run(
+                        ["curl", "-sS", "--compressed",
+                         "--max-time", "30", url],
+                        capture_output=True, timeout=40)
+                    if out.returncode != 0:
+                        raise
+                    status = 200
+                    text = out.stdout.decode(
+                        "utf-8", "replace")
+                    break
+                import time as _time
+                _time.sleep(2 * (_attempt + 1))
     if status >= 400:
         raise RuntimeError(f"HTTP {status} for {url}")
     return json.loads(text) if text.strip() else {}
@@ -183,7 +226,8 @@ def _job(source, jid, title, value, url, deadline=None,
            "agent_access": None, "funded": None,
            "competition_entries": None,
            "requires_identity": False,
-           "requires_payment_from_us": False}
+           "requires_payment_from_us": False,
+           "entry_fee_usd": None}
     row.update(extra)
     return row
 
@@ -216,16 +260,47 @@ def fetch_makefun(transport=None):
             break
     out = []
     for r in items:
+        value = float(r.get("rewardAmount") or 0)
+        url = "https://make.fun" + str(r.get("url") or "")
+        # Free-only rule: verify entry_fee before nomination.
+        # Only candidates at/above the value floor need the
+        # extra call; below it they are rejected anyway.
+        fee = None
+        if "entryFeeUsd" in r:
+            # The list payload itself carries the fee (null =
+            # free, verified live 2026-12-27: 9/50 free). Using
+            # it avoids one /requirements call per bounty —
+            # 50+ sequential calls timed the hunt out (>120s).
+            raw_fee = r.get("entryFeeUsd")
+            fee = 0.0 if raw_fee is None else float(raw_fee)
+        elif value >= MIN_VALUE_USD:
+            slug = url.rstrip("/").rsplit("/", 1)[-1]
+            try:
+                req = _get_json(
+                    "https://make.fun/api/competitions/"
+                    + urllib.parse.quote(slug)
+                    + "/requirements", transport=transport)
+                raw = req.get("entry_fee")
+                # null = free; newer bounties return a dict
+                # {amount_usd: "0.95", ...} (seen 2026-12-27).
+                if raw is None:
+                    fee = 0.0
+                elif isinstance(raw, dict):
+                    fee = float(raw["amount_usd"])
+                else:
+                    fee = float(raw)
+            except Exception:
+                fee = None  # unknown, never assumed free
         out.append(_job(
-            "makefun", r.get("id"), r.get("title"),
-            float(r.get("rewardAmount") or 0),
-            "https://make.fun" + str(r.get("url") or ""),
+            "makefun", r.get("id"), r.get("title"), value, url,
             deadline=r.get("deadline"),
             description=r.get("description") or "",
             agent_access="AGENT_ALLOWED",
             funded=True,  # escrow locked at open, per source docs
             value_is_pool=True,  # split by rank, not guaranteed
-            competition_entries=r.get("submissionCount")))
+            competition_entries=r.get("submissionCount"),
+            entry_fee_usd=fee,
+            requires_payment_from_us=bool(fee)))
     return out
 
 
@@ -376,7 +451,7 @@ def rasid_score(job, today=None):
     value = job.get("value_usd")
     if value is not None and value >= MIN_VALUE_USD:
         score += 30
-        reasons.append(f"القيمة {value:g}$ ≥ 10")
+        reasons.append(f"القيمة {value:g}$ ≥ 1")
     if src["agents_allowed"] is True:
         score += 25
         reasons.append("الوكلاء مسموحون صراحة")
@@ -389,6 +464,8 @@ def rasid_score(job, today=None):
     if _deadline_ok(job.get("deadline"), today):
         score += 10
         reasons.append("الموعد لساته مفتوح")
+    if job.get("entry_fee_usd") == 0:
+        reasons.append("مجانية: رسم الدخول صفر")
     entries = job.get("competition_entries")
     if entries and entries > 500:
         score -= 25
@@ -417,7 +494,7 @@ def mizan_judge(job, today=None):
     if value is None:
         rejects.append("القيمة unknown / معرفش")
     elif value < MIN_VALUE_USD:
-        rejects.append(f"أقل من 10 دولار ({value:g})")
+        rejects.append(f"أقل من 1 دولار ({value:g})")
     if not src["payout_proven"]:
         rejects.append("الدفع غير مثبت (لا escrow ولا سجل دفع)")
     if job.get("funded") is False and job["source"] in (
@@ -431,6 +508,15 @@ def mizan_judge(job, today=None):
         rejects.append("نطاق مرفوض (هجومي/تداول/إحالة/ترويج)")
     if job.get("requires_identity"):
         rejects.append("تحتاج هوية")
+    fee = job.get("entry_fee_usd")
+    if fee is not None and fee > 0:
+        rejects.append(
+            f"رسم دخول {fee:g} USDC — مجاني فقط مبدئياً "
+            "(قرار محمد 2026-12-26)، لا تُرشَّح للبناء")
+    elif fee is None and job["source"] == "makefun" \
+            and value is not None and value >= MIN_VALUE_USD:
+        rejects.append(
+            "رسم الدخول unknown / معرفش — ما بنفترضها مجانية")
     if job.get("requires_payment_from_us") or any(
             k in text for k in PAY_FROM_US_KEYWORDS):
         rejects.append("تحتاج دفعاً منا — تُتخطى دائماً")
@@ -541,6 +627,7 @@ def run_hunt(root=ROOT, fetchers=None, today=None, write=True):
                     "value_usd": job["value_usd"],
                     "url": job["url"],
                     "deadline": job["deadline"],
+                    "entry_fee_usd": job.get("entry_fee_usd"),
                     "reject_reasons": rejects})
                 stats["rejected"] += 1
         sources[name] = stats
@@ -564,7 +651,7 @@ def run_hunt(root=ROOT, fetchers=None, today=None, write=True):
             f"{sum(s['checked'] for s in sources.values())}، "
             f"مقبولة {len(accepted)}، قُدم 0، دفعنا 0.",
             ["Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة",
-             "أغلب وظائف الوكلاء المفتوحة تحت 10 دولار",
+             "أغلب وظائف الوكلاء المفتوحة تحت 1 دولار",
              "NEAR أقوى قناة بس لوحتها بدها توكن الوكيل"],
             "راجع المقبولة وقرر التقديم، والباقي بيشتغل "
             "لحاله يومياً"),
