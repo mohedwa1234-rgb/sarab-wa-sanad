@@ -297,3 +297,5 @@ without Mizan review and Mohammed's approval for identity/payment steps.
   مفعّلة عند زبون. لسا ناقص ربطها بخط الفحص الفعلي
   (instant scan / defense pipeline)، وواجهة موافقة الزبون،
   وتجربة كاملة على مشروع اختباري قبل أي استخدام مدفوع.
+- تقرير نموذجي للزبون بمشروع وهمي واضح الوهمية، عربي وإنجليزي:
+  `docs/SAMPLE-REPORT.md` — يورجي شكل التقرير بدون أي بيانات حقيقية.
