@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-28T08:45:37.684697+00:00",
+  "at": "2026-12-28T19:55:52.963768+00:00",
   "integrity_ok": true,
   "advisors": {
     "groq_teacher": "selected",
-    "gemini_judge": "unavailable_or_invalid",
+    "gemini_judge": "selected",
     "fallback": "deterministic rules (knowledge.py)"
   },
   "processed": [
@@ -810,16 +810,18 @@
     "strong": 1
   },
   "prospecting": {
-    "checked": 16,
-    "eligible_drafts": 1,
-    "rejected": 15,
-    "sent": 1
+    "checked": 0,
+    "eligible_drafts": 0,
+    "rejected": 0,
+    "sent": 0
   },
   "autonomous_job_hunt": {
-    "ran": false,
-    "reason": "انصاد اليوم أصلاً",
+    "ran": true,
+    "reason": "أول تشغيل",
     "submitted": 0,
-    "accepted": 30
+    "accepted": 25,
+    "new_accepted": 25,
+    "brief": "صيد وظائف الوكلاء: فُحص 256، مقبولة 25، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 1 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
   },
   "quality_brief": "دورة الدماغ: 1 مقبولة، 19 مرفوضة، أُرسل 0.\n- الصيد الذاتي: not due (age 0d, strong 1)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
   "summary": {
