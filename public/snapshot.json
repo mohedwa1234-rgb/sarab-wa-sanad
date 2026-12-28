@@ -2,9 +2,9 @@
   "checked": {
     "Algora": "2026-12-21T23:00:41+00:00",
     "Devpost": "2026-12-21T23:00:41+00:00",
-    "Grants.gov": "2026-12-28T06:31:29+00:00",
+    "Grants.gov": "2026-12-28T14:50:24+00:00",
     "Grants.gov RSS": "2026-12-21T23:00:41+00:00",
-    "Remotive": "2026-12-28T06:31:29+00:00"
+    "Remotive": "2026-12-28T14:50:24+00:00"
   },
   "episodes": [
     {
@@ -105,6 +105,17 @@
       "id": "2026-12-27/morning",
       "mode": "deterministic",
       "n": 9
+    },
+    {
+      "choices": {
+        "cat": 3,
+        "dream": 1,
+        "sanad": 1,
+        "sarab": 0
+      },
+      "id": "2026-12-28/morning",
+      "mode": "deterministic",
+      "n": 10
     }
   ],
   "feed": {
@@ -131,7 +142,7 @@
       "status": "failed"
     },
     "Remotive": {
-      "examined": 11,
+      "examined": 10,
       "qualified": 0,
       "status": "ok"
     }
@@ -847,6 +858,26 @@
       "sources": {},
       "story": "disabled_or_review_expired",
       "utc": "2026-12-27T12:04:26+00:00"
+    },
+    {
+      "critique": "disabled_or_review_expired",
+      "id": "2026-12-28/morning",
+      "mode": "deterministic",
+      "n": 10,
+      "sources": {
+        "Grants.gov": {
+          "examined": 25,
+          "qualified": 2,
+          "status": "ok"
+        },
+        "Remotive": {
+          "examined": 10,
+          "qualified": 0,
+          "status": "ok"
+        }
+      },
+      "story": "disabled_or_review_expired",
+      "utc": "2026-12-28T14:50:24+00:00"
     }
   ],
   "seen": {
@@ -864,14 +895,14 @@
     "fb6be0ee02777f466cd40a93d94b47d6dc84016f63280f1181ab2d72f34367ad": "2026-12-22"
   },
   "start": "2026-12-20",
-  "total": 9,
+  "total": 10,
   "totals": {
-    "examined": 1003,
+    "examined": 1038,
     "new": 12,
     "pulses": 34,
-    "qualified": 132,
-    "sweeps": 58
+    "qualified": 134,
+    "sweeps": 60
   },
-  "updated": "2026-12-28T06:31:29+00:00",
+  "updated": "2026-12-28T14:50:24+00:00",
   "version": 1
 }
