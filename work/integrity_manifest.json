@@ -29,7 +29,7 @@
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
     ".github/workflows/check.yml": "7f98870f37cbe2a89dbb1f9beb2cac6dfd97bdb0b3389a0aa35691ebc165087f",
-    ".github/workflows/brain.yml": "766f7f389be0a03d450aac93a7080ffcf7228bdc4a4d5b0278dc80cf96ad19bd",
+    ".github/workflows/brain.yml": "0ac813ccdeef57cbaede418f04cd670a71dc1538fc701db0385ba8333e506035",
     ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7"
   },
   "standards": {

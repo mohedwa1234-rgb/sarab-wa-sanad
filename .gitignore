@@ -9,3 +9,15 @@ private/
 *.tar.gz
 work/access_keys.json
 work/access_keys.json.lock
+
+# Private contact/job-hunt state — never commit (public repo)
+work/prospecting_contacted.json
+work/job_hunt_seen.json
+work/job_hunt_state.json
+work/results/prospecting-latest.json
+work/results/prospecting-latest.md
+work/results/prospecting-middle-east-latest.json
+work/results/prospecting-middle-east-latest.md
+work/results/job-hunt-latest.json
+work/results/job-hunt-latest.md
+handoff/
