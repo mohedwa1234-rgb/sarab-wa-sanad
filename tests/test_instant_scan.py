@@ -128,3 +128,23 @@ class BilingualCommentTests(unittest.TestCase):
         self.assertIn('أوقف الدمج', bad)
         self.assertIn('blocked the merge', bad)
         self.assertIn('Rotate any exposed secret', bad)
+
+
+class PublicIdentifierTests(unittest.TestCase):
+    def test_public_mint_addresses_pass(self):
+        lines = [
+            'USDC_MINT = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"',
+            'USDT_MINT = "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"',
+        ]
+        for line in lines:
+            self.assertEqual(
+                instant_scan.scan_files(
+                    [('sarab/payment_verify.py', line)])['verdict'],
+                'PASS', line)
+
+    def test_unknown_high_entropy_still_fails(self):
+        line = 'value = "Xk9Qm2Zp7Rv4Tn8Wb3Yc6Hs1Jd5Fg0La"'
+        result = instant_scan.scan_files([('src/app.py', line)])
+        self.assertEqual(result['verdict'], 'FAIL')
+        self.assertEqual(result['findings'][0]['rule'],
+                         'high_entropy_string')
