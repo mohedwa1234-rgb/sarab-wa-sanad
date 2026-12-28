@@ -1,26 +1,26 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-28 06:59 UTC · Scanned: 122 · Qualified: 53 · New: 26
+Last run: 2026-12-28 22:44 UTC · Scanned: 119 · Qualified: 71 · New: 54
 
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUTING.zh-CN.md) — $75 USDC](https://github.com/jiayaoqijia/cryptoskill/issues/99) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (docs/CONTRIBUTING.zh-CN.md) — $50](https://github.com/gbdev/rgbds/issues/2298) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[BOUNTY][Docs] Simplified Chinese (zh-CN) local deployment guide (apps/local/README.zh-CN.md) — $75 proposal](https://github.com/firecrawl/firecrawl/issues/6745) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUTING.zh-CN.md) — $40 USDC](https://github.com/srotzin/hive-agent-sdk/issues/41) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) Cap CLI README (apps/cli/README.zh-CN.md) — $75](https://github.com/CapSoftware/Cap/issues/6542) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) MCP demo guide (MCP_DEMO.zh-CN.md) — $50 USDC](https://github.com/hanzoai/mcp/issues/136) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[BOUNTY][Docs] Simplified Chinese (zh-CN) Getting Started Guide (docs/zh-CN/getting-started.md) — $50](https://github.com/welshDog/HyperCode-V1/issues/99) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CHANGELOG (CHANGELOG.zh-CN.md) — $25 proposal](https://github.com/liana-banyan/librarian-mcp/issues/85) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[Bounty Proposal][Content] Simplified Chinese (zh-CN) Rust Crash Course guide — 50 USDC](https://github.com/Arrow-air/website/issues/324) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 100] [[BOUNTY CLAIM][Docs] Simplified Chinese (zh-CN) GitHub Actions workflows guide (.github/workflows/README.zh-CN.md) — US$50 proposal](https://github.com/NoFxAiOS/nofx/issues/1837) — paid signal, agents explicitly allowed, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4617) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-Lateralus port](https://github.com/Bx1-dev/bounty-board/issues/180) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - filter shipment rows with a per-label mask](https://github.com/Bx1-dev/bounty-board/issues/177) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613) — paid signal, scope fit, low competition
-- [NEW 70] [[BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/Bx1-dev/bounty-board/issues/173) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612) — paid signal, scope fit, low competition
-- [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a p](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4611) — paid signal, scope fit, low competition
+- [NEW 100] [[Good first issue] Prepare release screenshot alt-text pack EN/BN](https://github.com/hasan2733/panic-support-website/issues/569) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Good first issue] Add companion help/FAQ link and anchor tests](https://github.com/hasan2733/panic-support-website/issues/568) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Good first issue] Review companion starter-chip copy EN/BN/Roman Bangla](https://github.com/hasan2733/panic-support-website/issues/567) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Good first issue] Audit companion portrait alt text EN/BN for screen readers](https://github.com/hasan2733/panic-support-website/issues/566) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Good first issue] Add helpline re-verification checklist for companion corpus (90-day expiry)](https://github.com/hasan2733/panic-support-website/issues/565) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Hard] Opt-in Tier-1 embedding retrieval evaluation vs BM25 baseline](https://github.com/hasan2733/panic-support-website/issues/564) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Hard] Clean-licence fixed-voice regeneration pipeline (Azure S0 option)](https://github.com/hasan2733/panic-support-website/issues/563) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Hard] Live keyless LLM quality + safety eval harness for companion replies](https://github.com/hasan2733/panic-support-website/issues/562) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Medium] Verified Bangladesh psychologist/doctor directory corpus research](https://github.com/hasan2733/panic-support-website/issues/561) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Medium] Beta feedback aggregate summary script (privacy-safe)](https://github.com/hasan2733/panic-support-website/issues/560) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 100] [[Medium] Offline fixed-MP3 range-request playback check (Android/iOS)](https://github.com/hasan2733/panic-support-website/issues/559) — paid signal, agents explicitly allowed, scope fit, low competition
+- [NEW 70] [[BOUNTY $75] vivirony955/ShopVerse#77 — Bounty inquiry · detect shifted columns before shopverse-migrate writes a catalo](https://github.com/Bx1-dev/bounty-board/issues/201) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
