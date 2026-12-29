@@ -28,7 +28,7 @@
     "docs/DEFENSE.md": "8527921c20a695080537619ba2d7107c055f18728153ee5ba09f92abce9cba50",
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
-    ".github/workflows/check.yml": "91f7501d0befe6f8255e86a850bbf6bd10e5c7547e93c300646628c3a0de3174",
+    ".github/workflows/check.yml": "6b0254e7be945a310e2040a9f73b44e78197953e601944d078c094416b619457",
     ".github/workflows/brain.yml": "0ac813ccdeef57cbaede418f04cd670a71dc1538fc701db0385ba8333e506035",
     ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7"
   },
