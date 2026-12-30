@@ -1,7 +1,8 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-30 06:52 UTC · Scanned: 124 · Qualified: 45 · New: 18
+Last run: 2026-12-30 19:44 UTC · Scanned: 115 · Qualified: 41 · New: 14
 
+- [NEW 80] [[PAYOUT][Owocki AI Bounty Board] Base mainnet 완료 40건 4,110 USDC 지급 기록(39 tx) · payment_pending 47건 1,273 USDC 미지급 상태 (2026-12-30)](https://github.com/remtion/payout-skip-index/issues/89) — paid signal, agents explicitly allowed, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) — paid signal, scope fit, low competition
@@ -16,11 +17,10 @@ Last run: 2026-12-30 06:52 UTC · Scanned: 124 · Qualified: 45 · New: 18
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4625) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) — paid signal, scope fit, low competition
-- [NEW 70] [Scope digest 2026-12-30: 7 changes across 7 bounty programs](https://github.com/amirmomeni177/bounty-watch/issues/189) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] Python port of Sainte-Laguë seat allocation](https://github.com/bad-antics/lateralus-lang/issues/3410) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed](https://github.com/run-llama/llama_index/issues/25232) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed](https://github.com/google/adk-python/issues/9068) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] Python port proposal — compare measured airflow with design targets](https://github.com/bad-antics/lateralus-lang/issues/3408) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] CLI check/test crash with UnicodeEncodeError on legacy-code-page consoles (cp936/GBK, cp1252)](https://github.com/bad-antics/lateralus-lang/issues/3405) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY][Docs] Russian (ru) Architecture guide (docs/architecture/README.ru.md) — US$50 proposal](https://github.com/NoFxAiOS/nofx/issues/1887) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty Proposal][Content] Project Spearhead README — Simplified Chinese (zh-CN) — 50 USDC](https://github.com/Arrow-air/website/issues/347) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty Proposal] Chinese quickstart guide (docs/zh) — $75](https://github.com/firecrawl/firecrawl/issues/6833) — paid signal, scope fit, low competition
+- [NEW 70] [[Bounty Proposal][Docs] Spanish (es) onboarding docs translation: GETTING_STARTED.es.md + FIVE-MINUTES.es.md — 0.25 SOL](https://github.com/Solizardking/Crust/issues/1249) — paid signal, scope fit, low competition
+- [NEW 70] [[BOUNTY][Docs] Simplified Chinese zh-CN Aster+Lighter API guides $50 proposal](https://github.com/NoFxAiOS/nofx/issues/1885) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
