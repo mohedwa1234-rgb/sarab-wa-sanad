@@ -25,12 +25,14 @@
     "sarab/knowledge.py": "07d3712ebe40169ea2e66084b44815af1a49a5449b840b47e6fe0c1e30f01efa",
     "sarab/workqueue.py": "2ad8d63ff14f5f202bbb9e4e88f2ef235cd6e3bf9983e81f667a0bccbe864491",
     "sarab/mind.py": "cd348814e9e09c2691f4ac528ac6068ac92bc9aa2271c3cd94f144eaa4cc4533",
-    "docs/DEFENSE.md": "8527921c20a695080537619ba2d7107c055f18728153ee5ba09f92abce9cba50",
+    "docs/DEFENSE.md": "c3f79ec9e88254b3023d26a8b516f20d6089ac70da1696a8a812b53d2229da3c",
+    "sarab/defense_checklist.py": "183a0f81a8f2e719c32288f501b5bc881e38ce61e5f81ccd06cd6fb09ab69195",
     ".github/workflows/work.yml": "347bbadcc4aef2163d5b3b11927597dfee5fded02938cd4798df8dcf912cb69e",
     ".github/workflows/wake.yml": "539ce2876db18377954def743e8edd77da8471f0e270ff0a8c20bb82aa14bff9",
     ".github/workflows/check.yml": "6b0254e7be945a310e2040a9f73b44e78197953e601944d078c094416b619457",
     ".github/workflows/brain.yml": "0ac813ccdeef57cbaede418f04cd670a71dc1538fc701db0385ba8333e506035",
-    ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7"
+    ".github/workflows/near-monitor.yml": "42af43d750102d462cabf066805b660bae07fc909c67ae18cf8852a7b6dc05c7",
+    "docs/SAMPLE-REPORT.md": "aaafed579b277f085add5009c568df0de18152efe6a5bf64d61a9bed84b1958d"
   },
   "standards": {
     "nist_csf": "DE.CM integrity monitoring; RS.MA/RS.AN incident handling; RC.RP recovery execution and verification",
