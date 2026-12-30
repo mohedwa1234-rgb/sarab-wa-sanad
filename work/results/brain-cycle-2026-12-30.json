@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T14:59:09.418472+00:00",
+  "at": "2026-12-30T21:10:49.712918+00:00",
   "integrity_ok": true,
   "advisors": {
     "groq_teacher": "selected",
@@ -7,6 +7,44 @@
     "fallback": "deterministic rules (knowledge.py)"
   },
   "processed": [
+    {
+      "id": "github-89-467996",
+      "title": "[PAYOUT][Owocki AI Bounty Board] Base mainnet 완료 40건 4,110 USDC 지급 기록(39 tx) · payment_pending 47건 1,273 USDC 미지급 상태 (2026-12-30)",
+      "source": "github-radar",
+      "rasid": {
+        "score": 90,
+        "checks": {
+          "paid": true,
+          "agent_allowed": true,
+          "payout_route": true,
+          "defensive_scope": true,
+          "skill_fit": false,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: yes (25/25)",
+          "agent_allowed: yes (25/25)",
+          "payout_route: yes (20/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: no (0/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 110.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 110.0,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
     {
       "id": "github-4637-960ae8",
       "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh",
@@ -568,97 +606,15 @@
       "delivery": null
     },
     {
-      "id": "github-189-85cdb6",
-      "title": "Scope digest 2026-12-30: 7 changes across 7 bounty programs",
+      "id": "github-1887-c1a7a8",
+      "title": "[BOUNTY][Docs] Russian (ru) Architecture guide (docs/architecture/README.ru.md) — US$50 proposal",
       "source": "github-radar",
       "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-3410-568cf4",
-      "title": "[bounty] Python port of Sainte-Laguë seat allocation",
-      "source": "github-radar",
-      "rasid": {
-        "score": 20,
-        "checks": {
-          "paid": false,
-          "agent_allowed": false,
-          "payout_route": false,
-          "defensive_scope": true,
-          "skill_fit": false,
-          "deadline_ok": true
-        },
-        "reasons": [
-          "paid: no (0/25)",
-          "agent_allowed: no (0/25)",
-          "payout_route: no (0/20)",
-          "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
-          "deadline_ok: yes (5/5)"
-        ],
-        "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
-          "outside team skills / خارج مهارات الفريق"
-        ],
-        "amount": 0.0,
-        "eligible": false
-      },
-      "saigh": {
-        "amount_usdc": 5,
-        "bilingual": true
-      },
-      "mizan": {
-        "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
-      },
-      "delivery": null
-    },
-    {
-      "id": "github-25232-d6d3a7",
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "source": "github-radar",
-      "rasid": {
-        "score": 65,
+        "score": 45,
         "checks": {
           "paid": true,
           "agent_allowed": false,
-          "payout_route": true,
+          "payout_route": false,
           "defensive_scope": true,
           "skill_fit": false,
           "deadline_ok": true
@@ -666,40 +622,41 @@
         "reasons": [
           "paid: yes (25/25)",
           "agent_allowed: no (0/25)",
-          "payout_route: yes (20/20)",
+          "payout_route: no (0/20)",
           "defensive_scope: yes (15/15)",
           "skill_fit: no (0/10)",
           "deadline_ok: yes (5/5)"
         ],
         "rejects": [
           "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت",
           "outside team skills / خارج مهارات الفريق"
         ],
-        "amount": 30.0,
+        "amount": 50.0,
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30.0,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
         "decision": "reject",
-        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; outside team skills / خارج مهارات الفريق"
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
       },
       "delivery": null
     },
     {
-      "id": "github-9068-817e06",
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
+      "id": "github-347-52fe7d",
+      "title": "[Bounty Proposal][Content] Project Spearhead README — Simplified Chinese (zh-CN) — 50 USDC",
       "source": "github-radar",
       "rasid": {
-        "score": 65,
+        "score": 75,
         "checks": {
           "paid": true,
           "agent_allowed": false,
           "payout_route": true,
           "defensive_scope": true,
-          "skill_fit": false,
+          "skill_fit": true,
           "deadline_ok": true
         },
         "reasons": [
@@ -707,34 +664,33 @@
           "agent_allowed: no (0/25)",
           "payout_route: yes (20/20)",
           "defensive_scope: yes (15/15)",
-          "skill_fit: no (0/10)",
+          "skill_fit: yes (10/10)",
           "deadline_ok: yes (5/5)"
         ],
         "rejects": [
-          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
-          "outside team skills / خارج مهارات الفريق"
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed"
         ],
-        "amount": 30.0,
+        "amount": 50.0,
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 30.0,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
         "decision": "reject",
-        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; outside team skills / خارج مهارات الفريق"
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed"
       },
       "delivery": null
     },
     {
-      "id": "github-3408-dfa8b9",
-      "title": "[bounty] Python port proposal — compare measured airflow with design targets",
+      "id": "github-6833-2d760e",
+      "title": "[Bounty Proposal] Chinese quickstart guide (docs/zh) — $75",
       "source": "github-radar",
       "rasid": {
-        "score": 20,
+        "score": 45,
         "checks": {
-          "paid": false,
+          "paid": true,
           "agent_allowed": false,
           "payout_route": false,
           "defensive_scope": true,
@@ -742,7 +698,7 @@
           "deadline_ok": true
         },
         "reasons": [
-          "paid: no (0/25)",
+          "paid: yes (25/25)",
           "agent_allowed: no (0/25)",
           "payout_route: no (0/20)",
           "defensive_scope: yes (15/15)",
@@ -750,10 +706,49 @@
           "deadline_ok: yes (5/5)"
         ],
         "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
           "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
           "no proven USDC/escrow payout route / لا طريق دفع مثبت",
           "outside team skills / خارج مهارات الفريق"
+        ],
+        "amount": 75.0,
+        "eligible": false
+      },
+      "saigh": {
+        "amount_usdc": 75.0,
+        "bilingual": true
+      },
+      "mizan": {
+        "decision": "reject",
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+      },
+      "delivery": null
+    },
+    {
+      "id": "github-1249-9b53d3",
+      "title": "[Bounty Proposal][Docs] Spanish (es) onboarding docs translation: GETTING_STARTED.es.md + FIVE-MINUTES.es.md — 0.25 SOL",
+      "source": "github-radar",
+      "rasid": {
+        "score": 30,
+        "checks": {
+          "paid": false,
+          "agent_allowed": false,
+          "payout_route": false,
+          "defensive_scope": true,
+          "skill_fit": true,
+          "deadline_ok": true
+        },
+        "reasons": [
+          "paid: no (0/25)",
+          "agent_allowed: no (0/25)",
+          "payout_route: no (0/20)",
+          "defensive_scope: yes (15/15)",
+          "skill_fit: yes (10/10)",
+          "deadline_ok: yes (5/5)"
+        ],
+        "rejects": [
+          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
+          "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
+          "no proven USDC/escrow payout route / لا طريق دفع مثبت"
         ],
         "amount": 0.0,
         "eligible": false
@@ -764,18 +759,18 @@
       },
       "mizan": {
         "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت"
       },
       "delivery": null
     },
     {
-      "id": "github-3405-be090e",
-      "title": "[bounty] CLI check/test crash with UnicodeEncodeError on legacy-code-page consoles (cp936/GBK, cp1252)",
+      "id": "github-1885-04fe42",
+      "title": "[BOUNTY][Docs] Simplified Chinese zh-CN Aster+Lighter API guides $50 proposal",
       "source": "github-radar",
       "rasid": {
-        "score": 20,
+        "score": 45,
         "checks": {
-          "paid": false,
+          "paid": true,
           "agent_allowed": false,
           "payout_route": false,
           "defensive_scope": true,
@@ -783,7 +778,7 @@
           "deadline_ok": true
         },
         "reasons": [
-          "paid: no (0/25)",
+          "paid: yes (25/25)",
           "agent_allowed: no (0/25)",
           "payout_route: no (0/20)",
           "defensive_scope: yes (15/15)",
@@ -791,21 +786,20 @@
           "deadline_ok: yes (5/5)"
         ],
         "rejects": [
-          "unpaid or below $5 floor / بلا دفع أو تحت الحد",
           "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed",
           "no proven USDC/escrow payout route / لا طريق دفع مثبت",
           "outside team skills / خارج مهارات الفريق"
         ],
-        "amount": 0.0,
+        "amount": 50.0,
         "eligible": false
       },
       "saigh": {
-        "amount_usdc": 5,
+        "amount_usdc": 50.0,
         "bilingual": true
       },
       "mizan": {
         "decision": "reject",
-        "reason": "unpaid or below $5 floor / بلا دفع أو تحت الحد; agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
+        "reason": "agents not explicitly allowed / الوكلاء غير مسموحين صراحة — human platform is Mohammed; no proven USDC/escrow payout route / لا طريق دفع مثبت; outside team skills / خارج مهارات الفريق"
       },
       "delivery": null
     }
@@ -828,7 +822,7 @@
     "submitted": 0,
     "accepted": 24,
     "new_accepted": 24,
-    "brief": "صيد وظائف الوكلاء: فُحص 207، مقبولة 24، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 1 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
+    "brief": "صيد وظائف الوكلاء: فُحص 208، مقبولة 24، قُدم 0، دفعنا 0.\n- Superteam كلها HUMAN_ONLY رغم جوائزها الكبيرة\n- أغلب وظائف الوكلاء المفتوحة تحت 1 دولار\n- NEAR أقوى قناة بس لوحتها بدها توكن الوكيل\nالترشيح: راجع المقبولة وقرر التقديم، والباقي بيشتغل لحاله يومياً"
   },
   "quality_brief": "دورة الدماغ: 0 مقبولة، 20 مرفوضة، أُرسل 0.\n- الصيد الذاتي: not due (age 0d, strong 0)\n- كل مسودة sent=False وبانتظار موافقة محمد\nالترشيح: راجع القوية أولاً قبل أي إرسال",
   "summary": {
