@@ -5,7 +5,7 @@ needs (never all three by default), so the free Gemini quota is spent only
 on real work at deep wakes. Mizan always has the last word before anything
 is presented as done.
 """
-from . import defense, defense_school, self_heal
+from . import defense, defense_school, engineer, expertise, self_heal
 
 TEAM = (
     {
@@ -112,6 +112,8 @@ def formal_section(member):
     lines.append(defense.section(member['id']).rstrip())
     lines.append(defense_school.section(member['id']).rstrip())
     lines.append(self_heal.section(member['id']).rstrip())
+    lines.append(expertise.section(member['id']).rstrip())
+    lines.append(engineer.section(member['id']).rstrip())
     if member['id'] == 'mizan':
         lines.append(f"- حق الرفض: يرفض ويرجع الشغل لمرحلة مسماة بأسباب مكتوبة، "
                      f"حد أقصى {MAX_RETURNS} إرجاعين ثم تتوقف المهمة ويقرر ميزان إغلاقها.")
@@ -132,7 +134,7 @@ HARD_LIMITS = (
 ) + defense.HARD_LIMITS
 
 
-def mizan_decide(artifact, returns=0):
+def mizan_decide(artifact, returns=0, evidence=None):
     """Mizan's final decision without Mohammed's approval.
 
     Returns (decision, reasons): 'send' when the handoff is complete and
@@ -144,6 +146,11 @@ def mizan_decide(artifact, returns=0):
         return ('return', 'قرار الجودة ناقص الحقول الإلزامية.')
     verdict = artifact['الحكم: قبول أو رفض وإرجاع']
     if 'قبول' in verdict:
+        # بوابة الخبرة: قبول بلا دليل اختبار يُرجَع (2026-12-26)
+        if evidence is not None:
+            ok, reasons = expertise.mizan_gate(evidence)
+            if not ok:
+                return ('return', 'بوابة ميزان: ' + '؛ '.join(reasons))
         return ('send', artifact['الأسباب'])
     if returns >= MAX_RETURNS:
         return ('close', artifact['الأسباب'])

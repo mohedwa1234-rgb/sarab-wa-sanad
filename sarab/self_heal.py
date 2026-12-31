@@ -53,6 +53,8 @@ CRITICAL_FILES = (
     'sarab/prospecting.py',
     'sarab/job_hunt.py',
     'sarab/quality.py',
+    'sarab/expertise.py',
+    'sarab/engineer.py',
     'sarab/knowledge.py',
     'sarab/workqueue.py',
     'sarab/mind.py',
