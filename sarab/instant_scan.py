@@ -109,6 +109,12 @@ DANGEROUS_SUFFIXES = ('.pem', '.key', '.db', '.sqlite', '.sqlite3',
 SAFE_ENV_SUFFIXES = ('.example', '.sample', '.template', '.dist')
 ALLOWLIST_SEGMENTS = {'tests', 'test', 'examples', 'example', 'docs',
                       'doc', 'fixtures', '__tests__'}
+# Exact public on-chain identifiers (Solana USDC/USDT mint addresses).
+# Public by design, not secrets; exempt ONLY from high_entropy_string.
+PUBLIC_IDENTIFIERS = frozenset({
+    'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v',  # USDC mint
+    'Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB',  # USDT mint
+})
 PLACEHOLDERS = ('example', 'placeholder', 'your_', 'your-', 'xxxx',
                 'changeme', 'dummy', 'canary', 'test-only', 'fake',
                 'sample', 'redacted', 'masked', 'insert_', '<', '>',
@@ -219,7 +225,8 @@ def _scan_line(path, number, line, allowlisted, findings, seen):
         value = m.group(1)
         classes = sum(bool(re.search(c, value)) for c in
                       (r'[a-z]', r'[A-Z]', r'[0-9]', r'[+/=_\-]'))
-        if (classes >= 3 and _shannon(value) >= 4.2
+        if (value not in PUBLIC_IDENTIFIERS
+                and classes >= 3 and _shannon(value) >= 4.2
                 and not re.fullmatch(r'[0-9a-fA-F]+', value)
                 and not re.fullmatch(
                     r'[0-9a-fA-F]{8}-[0-9a-fA-F-]{27,}', value)):

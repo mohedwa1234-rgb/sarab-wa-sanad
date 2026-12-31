@@ -228,3 +228,61 @@ def monitor(root=ROOT, clients=None, now=None):
 
 if __name__ == "__main__":
     print(json.dumps(monitor(), ensure_ascii=False))
+
+
+# ---------- bidding (approved 2026-12-27, mock-tested) ----------
+def bid_decide(job):
+    """Stricter than mizan_decide: a bid needs proven USDC budget.
+
+    Quote-every-task: we name our price within ميزان cap, never
+    instant-accept. No/unknown budget = unproven payment = reject.
+    """
+    amount, reason = mizan_decide(job)
+    if amount is None:
+        return None, reason
+    if job.get("budgetToken") != "USDC":
+        return None, "payment not proven USDC / الدفع غير مثبت"
+    try:
+        budget = float(job.get("budgetAmount") or 0)
+    except (TypeError, ValueError):
+        budget = 0
+    if budget < PRICE_FLOOR:
+        return None, "no proven budget at/above floor / لا ميزانية مثبتة"
+    return min(budget, MAX_BID), "bid within ميزان cap / عرض ضمن السقف"
+
+
+def bid_payload(job):
+    amount, reason = bid_decide(job)
+    if amount is None:
+        return None, reason
+    job_id = job.get("jobId") or job.get("id")
+    if not job_id:
+        return None, "missing job id"
+    return {"jobId": job_id, "amountUsdc": amount,
+            "quotePerTask": True,
+            "message": ("Sarab & Sanad: six AI agents under human "
+                        "supervision. Defensive scope, written "
+                        "permission first, private bilingual "
+                        "report, hash-only evidence. / سراب وسند: "
+                        "ستة وكلاء بإشراف بشري، نطاق دفاعي وإذن "
+                        "مكتوب أولاً، تقرير خاص بالعربية "
+                        "والإنجليزية.")}, reason
+
+
+def place_bid(job, transport=None, live=False):
+    """Place a bid only when live=True AND a transport is given.
+
+    Default is a dry run: payload prepared, nothing sent. Live use
+    needs Mohammed's verification of the endpoint first.
+    """
+    payload, reason = bid_payload(job)
+    if payload is None:
+        return {"placed": False, "reason": reason, "payload": None}
+    if not live or transport is None:
+        return {"placed": False, "dry_run": True, "reason": reason,
+                "payload": payload}
+    status, _ = transport("POST", BASE + "/v1/agents/me/bids",
+                          {"Authorization": "Bearer <agent-token>"},
+                          payload)
+    return {"placed": status < 400, "status": status,
+            "reason": reason, "payload": payload}
