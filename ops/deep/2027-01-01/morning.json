@@ -1,7 +1,49 @@
 {
   "claim_id": "53148205521",
   "claimed_at": "2027-01-01T13:56:34+00:00",
-  "result": null,
+  "result": {
+    "mode": "claimed",
+    "observation": {
+      "model": {
+        "mode": "deterministic",
+        "selection": {
+          "critique": null,
+          "story": null
+        },
+        "tasks": {
+          "critique": [
+            {
+              "provider": "gemini",
+              "requested_model": "gemini-3.5-flash-lite",
+              "result": "disabled"
+            },
+            {
+              "provider": "groq",
+              "requested_model": "openai/gpt-oss-120b",
+              "result": "disabled"
+            }
+          ],
+          "story": [
+            {
+              "provider": "groq",
+              "requested_model": "openai/gpt-oss-120b",
+              "result": "disabled"
+            },
+            {
+              "provider": "gemini",
+              "requested_model": "gemini-3.8-flash",
+              "result": "disabled"
+            }
+          ]
+        }
+      },
+      "slot": "2027-01-01/morning",
+      "status": "written",
+      "work": null
+    },
+    "recorded_at": "2027-01-01T13:56:50+00:00",
+    "run_id": "53148205521"
+  },
   "schema": 1,
   "slot": "2027-01-01/morning",
   "source_sha": "f2c8c143c8af12f87bdf56ab451d4c5ddf3d46bb"
