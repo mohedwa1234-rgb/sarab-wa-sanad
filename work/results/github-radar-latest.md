@@ -1,7 +1,8 @@
 # راصد — GitHub opportunities radar / رادار فرص GitHub
 
-Last run: 2026-12-31 20:00 UTC · Scanned: 117 · Qualified: 52 · New: 25
+Last run: 2027-01-01 07:17 UTC · Scanned: 115 · Qualified: 64 · New: 37
 
+- [NEW 100] [[Listing] WorldMoney Board](https://github.com/X402blockchains/x402-registry/issues/146) — paid signal, agents explicitly allowed, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) — paid signal, scope fit, low competition
@@ -16,11 +17,10 @@ Last run: 2026-12-31 20:00 UTC · Scanned: 117 · Qualified: 52 · New: 25
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4625) — paid signal, scope fit, low competition
 - [70] [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty Proposal $100] Python example: broken-link checker with Map + Scrape and JSON/Markdown reports](https://github.com/firecrawl/firecrawl/issues/6883) — paid signal, scope fit, low competition
-- [NEW 70] [Security report sent through the bug bounty form](https://github.com/scylladb/scylla-manager/issues/5050) — paid signal, scope fit, low competition
-- [NEW 70] [[Bounty Proposal $100] Python example: docs-site crawler to searchable offline knowledge base (SQLite FTS5)](https://github.com/firecrawl/firecrawl/issues/6882) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] LQL outer join loses optional columns when unrelated rows are reordered](https://github.com/bad-antics/lateralus-lang/issues/3554) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] stdlib.compress tutorial](https://github.com/bad-antics/lateralus-lang/issues/3550) — paid signal, scope fit, low competition
-- [NEW 70] [[bounty] graph.dijkstra raises TypeError on equal costs for integer and string vertex IDs](https://github.com/bad-antics/lateralus-lang/issues/3548) — paid signal, scope fit, low competition
+- [NEW 70] [Bug bounty reports ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@wahyu779)](https://github.com/MinervaQuantum/minerva/issues/208) — paid signal, scope fit, low competition
+- [NEW 70] [🎯 Bounty Alert: 6 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/78) — paid signal, scope fit, low competition
+- [NEW 70] [Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@Bluusecure)](https://github.com/MinervaQuantum/minerva/issues/206) — paid signal, scope fit, low competition
+- [NEW 70] [[bounty] Playground Format adds a false indent after a comment ending in a delimiter](https://github.com/bad-antics/lateralus-lang/issues/3585) — paid signal, scope fit, low competition
+- [NEW 70] [[bounty] LSP document symbols select the declaration prefix instead of the identifier](https://github.com/bad-antics/lateralus-lang/issues/3584) — paid signal, scope fit, low competition
 
 Read-only monitoring. No applying/commenting without ميزان + Mohammed approval for identity/payment steps.
