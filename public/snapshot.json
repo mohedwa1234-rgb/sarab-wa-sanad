@@ -2,9 +2,9 @@
   "checked": {
     "Algora": "2026-12-21T23:00:41+00:00",
     "Devpost": "2026-12-21T23:00:41+00:00",
-    "Grants.gov": "2027-01-02T03:29:50+00:00",
+    "Grants.gov": "2027-01-02T11:29:34+00:00",
     "Grants.gov RSS": "2026-12-21T23:00:41+00:00",
-    "Remotive": "2027-01-02T03:29:50+00:00"
+    "Remotive": "2027-01-02T11:29:34+00:00"
   },
   "episodes": [
     {
@@ -1057,6 +1057,23 @@
           "status": "ok"
         }
       }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02T11",
+      "new": 0,
+      "sources": {
+        "Grants.gov": {
+          "examined": 25,
+          "qualified": 2,
+          "status": "ok"
+        },
+        "Remotive": {
+          "examined": 9,
+          "qualified": 0,
+          "status": "ok"
+        }
+      }
     }
   ],
   "runs": [
@@ -1285,12 +1302,12 @@
   "start": "2026-12-20",
   "total": 18,
   "totals": {
-    "examined": 1453,
+    "examined": 1487,
     "new": 12,
-    "pulses": 50,
-    "qualified": 158,
-    "sweeps": 84
+    "pulses": 51,
+    "qualified": 160,
+    "sweeps": 86
   },
-  "updated": "2027-01-02T03:29:50+00:00",
+  "updated": "2027-01-02T11:29:34+00:00",
   "version": 1
 }
